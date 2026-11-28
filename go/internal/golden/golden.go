@@ -217,6 +217,11 @@ func load(path string) pyjson.Value {
 // and compares the encoded result with the golden file.
 func RunFunc(t *testing.T, module, function string, fn func(c Case) pyjson.Value) {
 	t.Helper()
+	t.Run(function, func(t *testing.T) { runFunc(t, module, function, fn) })
+}
+
+func runFunc(t *testing.T, module, function string, fn func(c Case) pyjson.Value) {
+	t.Helper()
 	funcDir := filepath.Join(Dir(), "func")
 	dir := filepath.Join(funcDir, module, function)
 	inputs, err := filepath.Glob(filepath.Join(dir, "*.input"))

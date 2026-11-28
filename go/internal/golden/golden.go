@@ -18,6 +18,7 @@ import (
 	"slices"
 	"strings"
 	"testing"
+	"time"
 
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/pydate"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/pyjson"
@@ -277,3 +278,7 @@ func Diff(want, got string) string {
 	}
 	return b.String()
 }
+
+// UseUTC makes the local time zone UTC, as in the capture (TZ=UTC). Call
+// it from TestMain of packages whose results depend on the time zone.
+func UseUTC() { time.Local = time.UTC }

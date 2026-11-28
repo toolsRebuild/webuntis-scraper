@@ -26,7 +26,9 @@ func HomeworkDate(hw *pyjson.Object, byDueDate bool) string {
 	return pyjson.OrStr(pyjson.Or(hw.Get(primary), hw.Get(fallback)))
 }
 
-func valueErr(format string, a ...any) error { return &config.ValueError{Msg: fmt.Sprintf(format, a...)} }
+func valueErr(format string, a ...any) error {
+	return &config.ValueError{Msg: fmt.Sprintf(format, a...)}
+}
 
 func atoi(s string) int {
 	n, _ := pytext.ParseInt(s)

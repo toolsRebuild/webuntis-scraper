@@ -24,6 +24,26 @@ type Row struct {
 	IsEvent     bool
 	IsRemoved   bool
 	NoTeacher   bool
+	fromGrid    bool // built by _rows_from_grid (which has the last three keys)
+}
+
+// Value is the row as the Python dict (for golden comparisons).
+func (r *Row) Value() *pyjson.Object {
+	list := func(l []pyjson.Value) []pyjson.Value {
+		if l == nil {
+			return []pyjson.Value{}
+		}
+		return l
+	}
+	o := pyjson.Obj("start", r.Start, "end", r.End, "status", r.Status, "is_cancelled", r.IsCancelled,
+		"is_exam", r.IsExam, "subject", r.Subject, "title", r.Title, "teachers", list(r.Teachers),
+		"rooms", list(r.Rooms), "note", r.Note)
+	if r.fromGrid {
+		o.Set("is_event", r.IsEvent)
+		o.Set("is_removed", r.IsRemoved)
+		o.Set("no_teacher", r.NoTeacher)
+	}
+	return o
 }
 
 // Day is a day key and its rows.
@@ -94,6 +114,7 @@ func rowsFromGrid(tt *pyjson.Object) Days {
 				IsEvent:     pyjson.Truthy(e.Get("is_event")),
 				IsRemoved:   pyjson.Truthy(e.Get("is_removed")),
 				NoTeacher:   pyjson.Truthy(e.Get("no_teacher")),
+				fromGrid:    true,
 			})
 		}
 		key := day.Get("date")

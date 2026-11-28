@@ -9,25 +9,6 @@ import (
 
 func obj(c golden.Case, i int) *pyjson.Object { return pyjson.AsObject(c.Arg(i)) }
 
-func rowValue(r *Row, grid bool) pyjson.Value {
-	o := pyjson.Obj("start", r.Start, "end", r.End, "status", r.Status, "is_cancelled", r.IsCancelled,
-		"is_exam", r.IsExam, "subject", r.Subject, "title", r.Title, "teachers", nonNil(r.Teachers),
-		"rooms", nonNil(r.Rooms), "note", r.Note)
-	if grid {
-		o.Set("is_event", r.IsEvent)
-		o.Set("is_removed", r.IsRemoved)
-		o.Set("no_teacher", r.NoTeacher)
-	}
-	return o
-}
-
-func nonNil(l []pyjson.Value) []pyjson.Value {
-	if l == nil {
-		return []pyjson.Value{}
-	}
-	return l
-}
-
 func TestGolden(t *testing.T) {
 	golden.RunFunc(t, "summary", "tr", func(c golden.Case) pyjson.Value {
 		var kv []string
@@ -87,7 +68,7 @@ func TestGolden(t *testing.T) {
 		for _, d := range DaysRows(tt) {
 			rows := []pyjson.Value{}
 			for _, r := range d.Rows {
-				rows = append(rows, rowValue(r, tt.Has("days")))
+				rows = append(rows, r.Value())
 			}
 			out.Set(pyjson.Str(d.Date), rows)
 		}

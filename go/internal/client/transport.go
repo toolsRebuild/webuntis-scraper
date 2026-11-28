@@ -381,8 +381,9 @@ func (t *HTTPTransport) loadCookies() {
 		if p, ok := c.Lookup("path"); ok {
 			path = pyjson.Str(p)
 		}
+		// httpx's Cookies.set() marks every cookie HttpOnly (rest={"HttpOnly": None}).
 		t.Jar.set(&Cookie{Name: pyjson.Str(c.Get("name")), Value: pyjson.Str(c.Get("value")),
-			Domain: domain, Path: path})
+			Domain: domain, Path: path, HTTPOnly: true})
 	}
 }
 

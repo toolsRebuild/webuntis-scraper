@@ -43,11 +43,14 @@ func (e *LoginError) Error() string { return e.Msg }
 func (e *LoginError) PyClass() string { return "LoginError" }
 
 // BrowserUnavailableError is returned where the Python version would
-// start Chromium through Playwright: the Go port has no browser transport.
+// start Chromium through Playwright. The Go port has no browser
+// transport, so it behaves like the Python version on a machine without
+// Playwright's Chromium (see PORTING.md). Reason says why a browser was
+// needed (for -v logs).
 type BrowserUnavailableError struct{ Reason string }
 
 func (e *BrowserUnavailableError) Error() string {
-	return "the browser transport (Playwright) is not available in the Go version; " + e.Reason
+	return "Executable doesn't exist (no browser transport in the Go version; " + e.Reason + ")"
 }
 
 type authError struct {

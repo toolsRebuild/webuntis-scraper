@@ -287,3 +287,46 @@ func Diff(want, got string) string {
 // UseUTC makes the local time zone UTC, as in the capture (TZ=UTC). Call
 // it from TestMain of packages whose results depend on the time zone.
 func UseUTC() { time.Local = time.UTC }
+
+// CaptureNow is the fixed clock of the capture (date.today() / datetime.now()).
+var CaptureNow = pydate.NewDateTime(2026, 10, 6, 10, 5, 0)
+
+// KwBool returns a bool keyword argument (def when absent or None).
+func (c Case) KwBool(name string, def bool) bool {
+	if v, ok := c.Kw(name); ok && v != nil {
+		return pyjson.Truthy(v)
+	}
+	return def
+}
+
+// KwInt returns an int keyword argument (def when absent or None).
+func (c Case) KwInt(name string, def int) int {
+	if v, ok := c.Kw(name); ok && v != nil {
+		return Int(v)
+	}
+	return def
+}
+
+// KwStr returns a string keyword argument (def when absent or None).
+func (c Case) KwStr(name, def string) string {
+	if v, ok := c.Kw(name); ok && v != nil {
+		return pyjson.AsString(v)
+	}
+	return def
+}
+
+// KwDate returns a date keyword argument (the capture's today by default).
+func (c Case) KwDate(name string) pydate.Date {
+	if v, ok := c.Kw(name); ok && v != nil {
+		return Date(v)
+	}
+	return CaptureNow.Date()
+}
+
+// KwDateTime returns a datetime keyword argument (the capture's now by default).
+func (c Case) KwDateTime(name string) pydate.DateTime {
+	if v, ok := c.Kw(name); ok && v != nil {
+		return DateTime(v)
+	}
+	return CaptureNow
+}

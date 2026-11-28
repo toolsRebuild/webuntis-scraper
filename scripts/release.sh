@@ -13,7 +13,7 @@
 # Archive names: untis-VERSION-GOOS-ARCH.tar.gz (.zip on Windows), ARCH
 # being the Go name plus "v7"/"v6" for 32-bit ARM, e.g.
 # untis-1.1.0-linux-armv7.tar.gz. Each archive holds one folder with the
-# untis binary and a README.txt. webuntis-frontend downloads these files,
+# untis binary, README.txt and LICENSE. webuntis-frontend downloads these files,
 # so keep the names stable.
 set -euo pipefail
 export LC_ALL=C
@@ -68,6 +68,7 @@ build() {
   mkdir -p "$stage/$name" "$OUT"
   (cd "$ROOT/go" && CGO_ENABLED=0 GOOS=$goos GOARCH=$goarch GOARM=$goarm \
     go build -trimpath -ldflags "-s -w" -o "$stage/$name/$bin" ./cmd/untis)
+  cp "$ROOT/LICENSE" "$stage/$name/LICENSE"
   cat >"$stage/$name/README.txt" <<TXT
 untis $v ($goos/$suffix), the Go version of the untis command line tool.
 
@@ -79,6 +80,8 @@ Put $bin somewhere in your PATH, then run:
 The Go version talks to WebUntis over plain HTTP only. Accounts that
 need the browser login (2FA, SSO) need the Python version:
 https://github.com/toolsRebuild/webuntis-scraper
+
+License: GNU General Public License v2.0 (GPL-2.0-only), see LICENSE.
 TXT
   if [[ $goos == windows ]]; then
     (cd "$stage" && zip -qr "$OUT/$name.zip" "$name")

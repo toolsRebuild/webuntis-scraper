@@ -4,6 +4,14 @@ All notable changes to this project. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- The project is licensed under the GNU General Public License v2.0
+  (`GPL-2.0-only`, see `LICENSE`). The release archives and the Python
+  package include the license.
+
 ## [1.1.0] - 2026-11-28
 
 The first release with downloads. Besides the Python package, `untis` now

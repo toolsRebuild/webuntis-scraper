@@ -3,6 +3,7 @@
 ![Made With:vibecoding](https://img.shields.io/badge/made%20with-vibecoding-blueviolet?style=plastic) [![Tests](https://github.com/seesee010/webuntis-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/seesee010/webuntis-scraper/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![pipx](https://img.shields.io/badge/install-pipx-2A6DB2)
+[![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue)](LICENSE)
 ![Platforms](https://img.shields.io/badge/platform-linux%20%7C%20macos%20%7C%20windows-informational)
 
 🇬🇧 [English](README.md) · 🇩🇪 [Deutsch](README.de.md) · 🇫🇷 [Français](README.fr.md) · 🇨🇳 [中文](README.zh.md)
@@ -593,3 +594,7 @@ src/untis/
 ```
 
 </details>
+
+## Lizenz
+
+[GNU General Public License v2.0](LICENSE) (GPL-2.0-only).

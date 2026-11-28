@@ -30,8 +30,8 @@ from untis.untis_client import (  # noqa: E402
 def cfg() -> Any:
     from untis.config import ScraperConfig
     return ScraperConfig(
-        server="htbla-wels",
-        school="htbla-wels",
+        server="demo-htl",
+        school="demo-htl",
         username="h.gre",
         password="s3cret",
         headless=True,
@@ -112,7 +112,7 @@ class TestRpcViaBrowser:
         # Verify the JS got the right URL and body shape
         args = fake_page.evaluate.call_args
         assert "jsonrpc.do" in args[0][1]["url"]
-        assert "school=htbla-wels" in args[0][1]["url"]
+        assert "school=demo-htl" in args[0][1]["url"]
         assert args[0][1]["body"]["method"] == "test"
         assert args[0][1]["body"]["jsonrpc"] == "2.0"
 

@@ -261,15 +261,15 @@ def test_search_single_multiple_and_invalid(tmp_path):
 
 def test_list_prints_the_schools_as_json_and_saves_nothing(tmp_path):
     schools = [SCHOOL, {"server": "x.org", "loginName": "odd"},
-               {"server": "Nese.webuntis.com", "loginName": "HTL Wels/2", "address": "Wels"}]
+               {"server": "Nese.webuntis.com", "loginName": "Muster Schule/2", "address": "Beispielstadt"}]
     code, out, calls = run(tmp_path, ["--search", "demo", "--list"], search=lambda t: schools)
     assert code == 0 and not calls.get("verify")
     found = json.loads(out)
-    assert [s["school"] for s in found] == ["demo-school", "HTL Wels/2"]
-    assert found[1] == {"name": "HTL Wels/2", "address": "Wels", "server": "nese",
-                        "school": "HTL Wels/2",
-                        "url": "https://nese.webuntis.com/WebUntis/?school=HTL%20Wels%2F2"}
-    assert sw.parse_webuntis_url(found[1]["url"]) == ("nese", "HTL Wels/2")
+    assert [s["school"] for s in found] == ["demo-school", "Muster Schule/2"]
+    assert found[1] == {"name": "Muster Schule/2", "address": "Beispielstadt", "server": "nese",
+                        "school": "Muster Schule/2",
+                        "url": "https://nese.webuntis.com/WebUntis/?school=Muster%20Schule%2F2"}
+    assert sw.parse_webuntis_url(found[1]["url"]) == ("nese", "Muster Schule/2")
     assert not (tmp_path / "config.json").exists()
     code, out, _ = run(tmp_path, ["--list"])
     assert code == 2 and "--list needs --search" in out

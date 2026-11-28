@@ -34,7 +34,6 @@ type Logger struct {
 	level      int
 	out        io.Writer
 	clock      func() time.Time
-	quietNames map[string]bool
 }
 
 // Setup is logging.basicConfig(level=...) writing to out. Like Python, only

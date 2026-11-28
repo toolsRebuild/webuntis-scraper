@@ -136,36 +136,36 @@ type ScraperConfig struct {
 
 	DaysBack, DaysForward int
 	// Set by the CLI date shortcuts; HasStart/HasEnd say whether they are set.
-	StartDate, EndDate   pydate.Date
-	HasStart, HasEnd     bool
-	PickDay              string // "tomorrow" | "next" | ""
-	CalendarDays         bool
-	UntilSchoolYearEnd   bool
-	FromSchoolYearStart  bool
-	HomeworkByDueDate    bool
-	ScrapeTimetable      bool
-	ScrapeExams          bool
-	ScrapeHomework       bool
-	ScrapeAbsences       bool
-	ScrapeMessages       bool
-	ScrapeHolidays       bool
-	Transport            string
-	transportRaw         pyjson.Value
-	BrowserNoSandbox     bool
-	DefaultArgs          pyjson.Value
-	Language             string
-	languageRaw          pyjson.Value
-	Headless             bool
-	SlowMoMS, TimeoutMS  int
-	Locale, Timezone     string
-	UserAgent            string
-	Viewport             pyjson.Value
-	OutputDir            string
-	PrettyJSON           bool
-	IncludeRaw           bool
-	WriteJSON            bool
-	KeepJSON             *int // nil: keep all
-	StorageStatePath     string
+	StartDate, EndDate  pydate.Date
+	HasStart, HasEnd    bool
+	PickDay             string // "tomorrow" | "next" | ""
+	CalendarDays        bool
+	UntilSchoolYearEnd  bool
+	FromSchoolYearStart bool
+	HomeworkByDueDate   bool
+	ScrapeTimetable     bool
+	ScrapeExams         bool
+	ScrapeHomework      bool
+	ScrapeAbsences      bool
+	ScrapeMessages      bool
+	ScrapeHolidays      bool
+	Transport           string
+	transportRaw        pyjson.Value
+	BrowserNoSandbox    bool
+	DefaultArgs         pyjson.Value
+	Language            string
+	languageRaw         pyjson.Value
+	Headless            bool
+	SlowMoMS, TimeoutMS int
+	Locale, Timezone    string
+	UserAgent           string
+	Viewport            pyjson.Value
+	OutputDir           string
+	PrettyJSON          bool
+	IncludeRaw          bool
+	WriteJSON           bool
+	KeepJSON            *int // nil: keep all
+	StorageStatePath    string
 }
 
 // Defaults returns ScraperConfig() for the given paths.

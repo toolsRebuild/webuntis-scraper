@@ -8,8 +8,10 @@ import (
 // ErrNoClosingQuotation and ErrNoEscapedChar are the ValueErrors of
 // shlex.split.
 var (
+	//lint:ignore ST1005 the text of Python's exception
 	ErrNoClosingQuotation = errors.New("No closing quotation")
-	ErrNoEscapedChar      = errors.New("No escaped character")
+	//lint:ignore ST1005 the text of Python's exception
+	ErrNoEscapedChar = errors.New("No escaped character")
 )
 
 // ShlexSplit is shlex.split(s) (POSIX mode, no comments).

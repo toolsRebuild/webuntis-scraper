@@ -100,6 +100,7 @@ func MaxDate(a, b Date) Date {
 }
 
 func invalid(s string) error {
+	//lint:ignore ST1005 the text of Python's exception
 	return fmt.Errorf("Invalid isoformat string: %s", pyjson.StrRepr(s))
 }
 

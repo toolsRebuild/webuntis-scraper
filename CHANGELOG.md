@@ -1,0 +1,43 @@
+# Changelog
+
+All notable changes to this project. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
+follow [Semantic Versioning](https://semver.org/).
+
+## [1.1.0] - 2026-11-28
+
+The first release with downloads. Besides the Python package, `untis` now
+comes as a single Go binary for every common platform: no Python, no
+virtualenv and no Chromium needed.
+
+### Added
+
+- Go version of the whole CLI (`go/`). It behaves exactly like the Python
+  version: same options, output, exit codes and files, checked by golden
+  tests generated from the Python code (see `go/PORTING.md`).
+- Release downloads `untis-VERSION-OS-ARCH.tar.gz` (`.zip` on Windows) for
+  Linux, Windows, macOS, the BSDs, illumos and Solaris, with `SHA256SUMS`.
+  `scripts/release.sh` builds them; pushing a `v*` tag publishes them.
+- The Go version is also installable with
+  `go install github.com/toolsRebuild/webuntis-scraper/go/cmd/untis@latest`.
+- `--long` shows full names instead of short codes, `--who CODE` explains
+  a short code (subject, teacher, room or class).
+- `untis init` finds your school while you type.
+- `--completion bash|zsh|fish` prints a shell completion script.
+- `--lang de|en` for the day view, `--only` / `--except` to filter the
+  views by subject, `--holidays` with a countdown to the next holiday.
+
+### Not in the Go version
+
+- The browser transport (Playwright). `--transport browser`,
+  `--no-headless` and the browser fallback of `--transport auto` stop
+  with the same "Chromium is not installed" error the Python version
+  shows without Chromium. Accounts with 2FA or SSO need the Python
+  version.
+
+## [1.0.0]
+
+The Python package as it was before the first tagged release (never
+published as a download).
+
+[1.1.0]: https://github.com/toolsRebuild/webuntis-scraper/releases/tag/v1.1.0

@@ -30,6 +30,15 @@ WebUntis-URL deiner Schule, Benutzername und Passwort, prüft den Login für dic
 die Config-Dateien. Kein händisches Bearbeiten von JSON nötig. Details dazu in
 [Installation](#installation) und [Konfiguration](#konfiguration).
 
+### Ohne Python: das Go-Binary
+
+Jedes [Release](https://github.com/toolsRebuild/webuntis-scraper/releases/latest) hat
+`untis` als einzelnes Binary für Linux, Windows, macOS und die BSDs
+(`untis-VERSION-OS-ARCH.tar.gz`, `.zip` unter Windows). Entpacken, `untis` in den
+`PATH` legen und `untis init` ausführen. Es verhält sich wie die Python-Version, spricht
+aber nur über normales HTTP mit WebUntis: Konten mit Browser-Login (2FA, SSO) brauchen
+die Python-Version.
+
 ## Was du bekommst
 
 - Deinen **Stundenplan**, mit hervorgehobenen Entfällen, Raum-/Lehrer-Supplierungen und Prüfungen

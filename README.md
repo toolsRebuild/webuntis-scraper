@@ -30,6 +30,14 @@ school's WebUntis URL, your username and password, verifies the login for you, a
 the config files. No manual editing of JSON required. See [Installation](#installation) and
 [Configuration](#configuration) for the details.
 
+### Without Python: the Go binary
+
+Every [release](https://github.com/toolsRebuild/webuntis-scraper/releases/latest) has
+`untis` as a single binary for Linux, Windows, macOS and the BSDs
+(`untis-VERSION-OS-ARCH.tar.gz`, `.zip` on Windows). Unpack it, put `untis` in your
+`PATH` and run `untis init`. It works like the Python version, but only over plain
+HTTP: accounts that need the browser login (2FA, SSO) need the Python version.
+
 ## What you get
 
 - Your **timetable**, with cancellations, room/teacher substitutions and exams highlighted

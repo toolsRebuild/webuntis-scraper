@@ -1,0 +1,2 @@
+untis init: couldn't reach WebUntis: Server error '503 Service Unavailable' for url 'https://mobile.webuntis.com/ms/schoolquery2'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503. Nothing was saved.

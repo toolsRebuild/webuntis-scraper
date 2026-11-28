@@ -270,6 +270,9 @@ func Parser(xdgConfigDir string) *argparse.Parser {
 		Help: "Overwrite server/school/username of an existing config without asking."})
 	add(&argparse.Action{Flags: []string{"--no-verify"}, Kind: argparse.StoreTrue, Default: argparse.NoDefault,
 		Help: "Save without testing the login (e.g. for 2FA/SSO accounts)."})
+	add(&argparse.Action{Flags: []string{"--list"}, Kind: argparse.StoreTrue, Default: argparse.NoDefault,
+		Help: "With --search: print the matching schools as JSON and exit, without changing " +
+			"anything (for scripts and GUIs)."})
 	return p
 }
 
@@ -311,7 +314,12 @@ func Run(argv []string, x IO) int {
 	dir := strArg(ns, "dir")
 	force, noVerify := ns.Get("force") == true, ns.Get("no_verify") == true
 	interactive := (urlArg == "" && search == "") || username == ""
-	code, err := run(x, urlArg, search, username, dir, force, noVerify, interactive)
+	var code int
+	if ns.Get("list") == true {
+		code, err = list(x, search)
+	} else {
+		code, err = run(x, urlArg, search, username, dir, force, noVerify, interactive)
+	}
 	if err == nil {
 		return code
 	}
@@ -437,6 +445,64 @@ func run(x IO, urlArg, search, username, dir string, force, noVerify, interactiv
 	}
 	x.Out("Saved to " + dir + "/ (config.json, .env with mode 600). Try: untis -s --today")
 	return ExitOK, nil
+}
+
+// list is `untis init --search NAME --list`.
+func list(x IO, search string) (int, error) {
+	if search == "" {
+		return 0, &SetupError{"--list needs --search NAME"}
+	}
+	schools, err := x.Search(search)
+	if err != nil {
+		return 0, err
+	}
+	found := []pyjson.Value{}
+	for _, s := range schools {
+		if e := SchoolEntry(s); e != nil {
+			found = append(found, e)
+		}
+	}
+	x.Out(pyjson.Dumps(found, pyjson.Pretty))
+	return ExitOK, nil
+}
+
+// SchoolEntry is a search result as `untis init --list` prints it, nil if
+// unusable. "url" is the login page, ready for `untis init --url`.
+func SchoolEntry(s *pyjson.Object) *pyjson.Object {
+	server, school, err := SchoolTarget(s)
+	if err != nil || !pyjson.Truthy(school) {
+		return nil
+	}
+	name := s.Get("displayName")
+	if !pyjson.Truthy(name) {
+		name = school
+	}
+	address := s.Get("address")
+	if !pyjson.Truthy(address) {
+		address = ""
+	}
+	return pyjson.Obj("name", name, "address", address, "server", server, "school", school,
+		"url", "https://"+server+webuntisDomain+"/WebUntis/?school="+QuoteAll(pyjson.Str(school)))
+}
+
+// QuoteAll is urllib.parse.quote(s, safe=""): every byte of the UTF-8
+// encoding except letters, digits and "_.-~" is percent-encoded.
+func QuoteAll(s string) string {
+	const hex = "0123456789ABCDEF"
+	var b strings.Builder
+	for i := 0; i < len(s); i++ {
+		c := s[i]
+		switch {
+		case 'a' <= c && c <= 'z', 'A' <= c && c <= 'Z', '0' <= c && c <= '9',
+			c == '_', c == '.', c == '-', c == '~':
+			b.WriteByte(c)
+		default:
+			b.WriteByte('%')
+			b.WriteByte(hex[c>>4])
+			b.WriteByte(hex[c&15])
+		}
+	}
+	return b.String()
 }
 
 func pickFromSearch(term string, x IO, interactive bool) (string, pyjson.Value, error) {

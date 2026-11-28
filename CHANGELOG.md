@@ -4,10 +4,14 @@ All notable changes to this project. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.2.0] - 2026-11-28
 
 ### Added
 
+- `untis init --search NAME --list` prints the matching schools as JSON
+  (`name`, `address`, `server`, `school` and `url`, the login page for
+  `untis init --url`) and exits without changing anything. GUIs use it
+  to show a school list to pick from (webuntis-frontend's login).
 - The project is licensed under the GNU General Public License v2.0
   (`GPL-2.0-only`, see `LICENSE`). The release archives and the Python
   package include the license.
@@ -48,4 +52,5 @@ virtualenv and no Chromium needed.
 The Python package as it was before the first tagged release (never
 published as a download).
 
+[1.2.0]: https://github.com/toolsRebuild/webuntis-scraper/releases/tag/v1.2.0
 [1.1.0]: https://github.com/toolsRebuild/webuntis-scraper/releases/tag/v1.1.0

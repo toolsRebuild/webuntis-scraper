@@ -352,6 +352,10 @@ def _base() -> dict:
             "y": {"json": {"result": {"schools": [
                 {"server": "y.webuntis.com", "loginName": "a"},
                 {"server": "y.webuntis.com", "loginName": "b"}]}}},
+            "Space": {"json": {"result": {"schools": [
+                {"server": "Z.webuntis.com", "loginName": "HTL Wels+1/ä",
+                 "displayName": "HTL Wels", "address": "Wels, Österreich"},
+                {"server": "z.webuntis.com", "displayName": "No login name"}]}}},
             "Too": {"json": {"error": {"code": -6003, "message": "too many results"}}},
             "Err": {"json": {"error": {"code": -1, "message": "server says no"}}},
             "Bad": {"json": {"result": {"schools": [{"server": "evil.example.com",

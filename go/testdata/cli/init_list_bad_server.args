@@ -1,0 +1,8 @@
+{
+  "argv": [
+    "init",
+    "--search",
+    "Bad",
+    "--list"
+  ]
+}

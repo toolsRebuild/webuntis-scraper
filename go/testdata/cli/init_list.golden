@@ -1,0 +1,23 @@
+[
+  {
+    "name": "HTL A",
+    "address": "Wien",
+    "server": "x",
+    "school": "htl_a",
+    "url": "https://x.webuntis.com/WebUntis/?school=htl_a"
+  },
+  {
+    "name": "HTL B",
+    "address": "",
+    "server": "y",
+    "school": "htl_b",
+    "url": "https://y.webuntis.com/WebUntis/?school=htl_b"
+  },
+  {
+    "name": "htl_c",
+    "address": "",
+    "server": "x",
+    "school": "htl_c",
+    "url": "https://x.webuntis.com/WebUntis/?school=htl_c"
+  }
+]

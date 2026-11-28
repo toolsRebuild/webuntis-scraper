@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "init",
+    "--search",
+    "Demo",
+    "--list"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "old"
+    }
+  }
+}

@@ -374,4 +374,15 @@ def cases() -> dict[str, dict]:
     add("init_teacher", ["init", "--url", login_url, "--username", "erika"], stdin="s3cret\n",
         scenario="teacher")
     add("init_missing_password", ["init", "--url", login_url, "--username", "erika"])
+    add("init_list", ["init", "--search", "HTL", "--list"])
+    add("init_list_one", ["init", "--search", "Demo", "--list"])
+    add("init_list_quoted", ["init", "--search", "Space", "--list"])
+    add("init_list_none", ["init", "--search", "Nothing", "--list"])
+    add("init_list_bad_server", ["init", "--search", "Bad", "--list"])
+    add("init_list_too_many", ["init", "--search", "Too", "--list"])
+    add("init_list_down", ["init", "--search", "Down", "--list"])
+    add("init_list_no_search", ["init", "--list"])
+    add("init_list_url", ["init", "--url", login_url, "--list"])
+    add("init_list_exists", ["init", "--search", "Demo", "--list"],
+        files={CFG: {"server": "old"}})
     return c

@@ -35005,6 +35005,24 @@
     }
    }
   },
+  "Space": {
+   "json": {
+    "result": {
+     "schools": [
+      {
+       "server": "Z.webuntis.com",
+       "loginName": "HTL Wels+1/ä",
+       "displayName": "HTL Wels",
+       "address": "Wels, Österreich"
+      },
+      {
+       "server": "z.webuntis.com",
+       "displayName": "No login name"
+      }
+     ]
+    }
+   }
+  },
   "Too": {
    "json": {
     "error": {

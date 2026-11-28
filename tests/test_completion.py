@@ -82,7 +82,8 @@ def test_options_of_the_real_parsers_cover_every_flag():
     assert flags["--lang"].choices == ["en", "de"]
     assert flags["--completion"].choices == list(completion.SHELLS)
     init = _by_flag(completion.options(setup_wizard._parser()))
-    assert set(init) == {"--url", "--search", "--username", "--dir", "--force", "--no-verify"}
+    assert set(init) == {"--url", "--search", "--username", "--dir", "--force", "--no-verify",
+                         "--list"}
 
 
 # --- bash ------------------------------------------------------------------------------

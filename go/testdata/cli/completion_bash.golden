@@ -9,7 +9,7 @@ _untis() {
         --username) return 0;;
         --dir) COMPREPLY=($(compgen -d -- "$cur")); return 0;;
         esac
-        COMPREPLY=($(compgen -W "--url --search --username --dir --force --no-verify --help" -- "$cur"))
+        COMPREPLY=($(compgen -W "--url --search --username --dir --force --no-verify --list --help" -- "$cur"))
         return 0
     fi
     case "$prev" in

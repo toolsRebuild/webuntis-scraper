@@ -1,5 +1,5 @@
 usage: untis init [-h] [--url URL] [--search NAME] [--username USERNAME] [--dir DIR] [--force]
-                  [--no-verify]
+                  [--no-verify] [--list]
 
 Set up ~/.config/untis/config.json and .env from any WebUntis URL of your school. The login is
 tested before anything is saved.
@@ -13,3 +13,5 @@ options:
   --dir DIR            Where to write config.json and .env (default: /home/user/.config/untis).
   --force              Overwrite server/school/username of an existing config without asking.
   --no-verify          Save without testing the login (e.g. for 2FA/SSO accounts).
+  --list               With --search: print the matching schools as JSON and exit, without
+                       changing anything (for scripts and GUIs).

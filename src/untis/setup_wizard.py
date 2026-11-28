@@ -2,6 +2,7 @@
 
     untis init                                   # interactive: type to find your school
     untis init --url URL --username NAME < pw    # non-interactive
+    untis init --search NAME --list              # matching schools as JSON
 
 The login is tested (plain HTTP, with a throwaway session file) before
 anything is saved. Existing config files are updated, not replaced, and
@@ -17,7 +18,7 @@ import sys
 import tempfile
 from pathlib import Path
 from typing import Any, Callable, Optional
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, quote, urlsplit
 
 import httpx
 
@@ -75,6 +76,24 @@ def search_schools(term: str, transport: Optional[httpx.BaseTransport] = None) -
 def schools_on_server(schools: list[dict], server: str) -> list[dict]:
     host = f"{server}{WEBUNTIS_DOMAIN}"
     return [s for s in schools if (s.get("server") or "").lower() == host]
+
+
+def school_entry(s: dict) -> Optional[dict]:
+    """A search result as `untis init --list` prints it, None if unusable.
+    `url` is the login page, ready for `untis init --url`."""
+    try:
+        server, school = school_target(s)
+    except SetupError:
+        return None
+    if not school:
+        return None
+    return {
+        "name": s.get("displayName") or school,
+        "address": s.get("address") or "",
+        "server": server,
+        "school": school,
+        "url": f"https://{server}{WEBUNTIS_DOMAIN}/WebUntis/?school={quote(school, safe='')}",
+    }
 
 
 def describe_school(s: dict) -> str:
@@ -142,6 +161,9 @@ def _parser() -> argparse.ArgumentParser:
                     help="Overwrite server/school/username of an existing config without asking.")
     ap.add_argument("--no-verify", action="store_true",
                     help="Save without testing the login (e.g. for 2FA/SSO accounts).")
+    ap.add_argument("--list", action="store_true",
+                    help="With --search: print the matching schools as JSON and exit, "
+                         "without changing anything (for scripts and GUIs).")
     return ap
 
 
@@ -166,6 +188,13 @@ def run(
     from .untis_client import LoginError, WebUntisError
 
     try:
+        if args.list:
+            if not args.search:
+                raise SetupError("--list needs --search NAME")
+            found = [e for e in map(school_entry, search(args.search)) if e]
+            out(json.dumps(found, ensure_ascii=False, indent=2))
+            return EXIT_OK
+
         # --- school --------------------------------------------------------
         # Live search on a terminal (#76): without --url, and with --search
         # only when the user can still choose (no --username).

@@ -40,6 +40,15 @@ Jedes [Release](https://github.com/toolsRebuild/webuntis-scraper/releases/latest
 aber nur über normales HTTP mit WebUntis: Konten mit Browser-Login (2FA, SSO) brauchen
 die Python-Version.
 
+### Als Go-Bibliothek
+
+Die Go-Version ist auch eine Bibliothek: `github.com/toolsRebuild/webuntis-scraper/go/untis`.
+Programme binden sie ein, statt ein eigenes `untis`-Binary mitzuliefern (so macht es
+[webuntis-frontend](https://github.com/toolsRebuild/webuntis-frontend)). `untis.SearchSchools`,
+`untis.Login` (= `untis init` ohne Terminal), `untis.Fetch` (= `untis --json -`) und
+`untis.Run` (beliebige Kommandozeile) laufen mit demselben Code, denselben Config-Dateien
+und Exit-Codes wie das Programm.
+
 ## Was du bekommst
 
 - Deinen **Stundenplan**, mit hervorgehobenen Entfällen, Raum-/Lehrer-Supplierungen und Prüfungen

@@ -39,6 +39,27 @@ Every [release](https://github.com/toolsRebuild/webuntis-scraper/releases/latest
 `PATH` and run `untis init`. It works like the Python version, but only over plain
 HTTP: accounts that need the browser login (2FA, SSO) need the Python version.
 
+### As a Go library
+
+The Go version is also a library, for programs that want WebUntis data
+without shipping a separate `untis` binary (the
+[webuntis-frontend](https://github.com/toolsRebuild/webuntis-frontend) app
+uses it):
+
+```go
+import "github.com/toolsRebuild/webuntis-scraper/go/untis"
+
+schools, err := untis.SearchSchools(ctx, "Musterschule")            // untis init --search … --list
+who, err := untis.Login(ctx, untis.Account{URL: schools[0].URL,      // untis init, password via stdin
+	Username: "max", Password: pw})
+payload, err := untis.Fetch(ctx, untis.Options{}, monday, friday)  // untis --json -
+res, err := untis.Run(ctx, []string{"--short", "--today"}, nil)    // any command line
+```
+
+It runs the same code as the command, with the same config files, cache
+and exit codes; errors are `*untis.Error` values with a kind (`config`,
+`login`, `unreachable`, …).
+
 ## What you get
 
 - Your **timetable**, with cancellations, room/teacher substitutions and exams highlighted

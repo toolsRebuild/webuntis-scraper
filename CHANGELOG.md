@@ -4,6 +4,22 @@ All notable changes to this project. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] - 2026-11-28
+
+### Added
+
+- The Go version is now also a library: `github.com/toolsRebuild/webuntis-scraper/go/untis`.
+  Programs import it instead of shipping and running a separate `untis`
+  binary; it runs the same code as the command, in-process, with the
+  same options, output, files and exit codes.
+  - `untis.Run(ctx, args, stdin)` runs any untis command line and returns
+    its output and exit code.
+  - `untis.Fetch`, `untis.Who`, `untis.SearchSchools` and `untis.Login`
+    (`untis init` without a terminal) return typed results and an
+    `*untis.Error` with a kind (config, login, unreachable, …).
+  - Network requests follow the caller's context, so cancelling it stops
+    a run.
+
 ## [1.2.0] - 2026-11-28
 
 ### Added
@@ -52,5 +68,6 @@ virtualenv and no Chromium needed.
 The Python package as it was before the first tagged release (never
 published as a download).
 
+[1.3.0]: https://github.com/toolsRebuild/webuntis-scraper/releases/tag/v1.3.0
 [1.2.0]: https://github.com/toolsRebuild/webuntis-scraper/releases/tag/v1.2.0
 [1.1.0]: https://github.com/toolsRebuild/webuntis-scraper/releases/tag/v1.1.0

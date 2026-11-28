@@ -18,7 +18,7 @@ import (
 )
 
 // Version is untis.__version__.
-const Version = "1.2.0"
+const Version = "1.3.0"
 
 // Exit codes, so scripts and status bars can tell failures apart.
 const (

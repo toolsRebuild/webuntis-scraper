@@ -1,0 +1,85 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-12-23T16:30:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-12-23\", \"window\": {\"start\": \"2026-12-23\", \"end\": \"2026-12-23\", \"note\": \"no lessons in the next 21 days\"}}, \"timetable\": {\"source\": \"rest_v1\", \"start\": \"2026-12-23\", \"end\": \"2026-12-23\", \"own_classes\": [\"4AHIF\"], \"time_grid\": [{\"start\": \"07:50\", \"end\": \"08:40\"}, {\"start\": \"08:45\", \"end\": \"09:35\"}, {\"start\": \"09:40\", \"end\": \"10:30\"}, {\"start\": \"10:45\", \"end\": \"11:35\"}, {\"start\": \"11:40\", \"end\": \"12:30\"}, {\"start\": \"12:35\", \"end\": \"13:25\"}, {\"start\": \"13:30\", \"end\": \"14:20\"}, {\"start\": \"14:20\", \"end\": \"15:10\"}, {\"start\": \"15:10\", \"end\": \"16:00\"}], \"days\": [{\"date\": \"2026-12-23\", \"status\": \"REGULAR\", \"entries\": [{\"start\": \"2026-12-23T07:50\", \"end\": \"2026-12-23T08:40\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"SYP\", \"long\": \"System Planning\"}], \"teachers\": [{\"short\": \"TCH6\", \"long\": \"Fritz Zeta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R205\", \"long\": \"Room 205\"}]}, {\"start\": \"2026-12-23T08:45\", \"end\": \"2026-12-23T09:35\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"SYP\", \"long\": \"System Planning\"}], \"teachers\": [{\"short\": \"TCH6\", \"long\": \"Fritz Zeta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R205\", \"long\": \"Room 205\"}]}, {\"start\": \"2026-12-23T09:40\", \"end\": \"2026-12-23T10:30\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"SYP\", \"long\": \"System Planning\"}], \"teachers\": [{\"short\": \"TCH6\", \"long\": \"Fritz Zeta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R205\", \"long\": \"Room 205\"}]}, {\"start\": \"2026-12-23T10:45\", \"end\": \"2026-12-23T11:35\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"MATH\", \"long\": \"Mathematics\"}], \"teachers\": [{\"short\": \"TCH1\", \"long\": \"Anna Alpha\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R101\", \"long\": \"Room 101\"}]}, {\"start\": \"2026-12-23T14:20\", \"end\": \"2026-12-23T15:10\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"PROG\", \"long\": \"Programming\"}], \"teachers\": [{\"short\": \"TCH6\", \"long\": \"Fritz Zeta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R201\", \"long\": \"Lab 201\"}]}, {\"start\": \"2026-12-23T15:10\", \"end\": \"2026-12-23T16:00\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"PROG\", \"long\": \"Programming\"}], \"teachers\": [{\"short\": \"TCH6\", \"long\": \"Fritz Zeta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R201\", \"long\": \"Lab 201\"}]}]}]}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

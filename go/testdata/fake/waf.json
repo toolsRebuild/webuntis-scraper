@@ -1,0 +1,4 @@
+{
+ "extends": "school",
+ "login_status": 403
+}

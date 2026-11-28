@@ -1,0 +1,57 @@
+{
+  "2026-10-05": [
+    {
+      "start": "07:50",
+      "end": "08:40",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "MATH",
+      "title": "Unterricht",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": null
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R1",
+          "long": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": "08:45",
+      "end": "09:35",
+      "status": "CANCELLED",
+      "is_cancelled": true,
+      "is_exam": false,
+      "subject": "ENG",
+      "title": "Unterricht",
+      "teachers": [],
+      "rooms": [],
+      "note": "lstext"
+    }
+  ],
+  "2026-10-06": [
+    {
+      "start": "09:40",
+      "end": "10:30",
+      "status": "CHANGED",
+      "is_cancelled": false,
+      "is_exam": true,
+      "subject": "D",
+      "title": "Klausur",
+      "teachers": [
+        {
+          "short": "TCH2",
+          "long": null
+        }
+      ],
+      "rooms": [],
+      "note": "Supplierung"
+    }
+  ]
+}

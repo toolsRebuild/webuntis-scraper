@@ -1,0 +1,9 @@
+{
+  "long": [
+    "short",
+    "no-short"
+  ],
+  "short": [
+    "s"
+  ]
+}

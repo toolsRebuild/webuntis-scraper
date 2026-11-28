@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "school": "demo_school",
+    "server": "x",
+    "user": "Erika Beispiel",
+    "generated_at": "2026-10-06",
+    "window": {
+      "start": "2026-10-06",
+      "end": "2026-10-06"
+    },
+    "cached_at": "s"
+  },
+  "timetable": {
+    "error": "e"
+  },
+  "exams": {},
+  "homework": {
+    "error": 1
+  }
+}

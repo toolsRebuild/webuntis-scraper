@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "--oneline",
+    "--week"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika",
+      "language": "auto",
+      "locale": "de-AT"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+[
+  "{\"text\": \"next: Thu 13:30 PROG\", \"tooltip\": \"next  PROG  TCH1  R101   Thu 08.10. 13:30–14:20   substitution\", \"class\": \"idle\"}",
+  {
+    "now": null,
+    "next": {
+      "subject": "PROG",
+      "teachers": "TCH1",
+      "rooms": "R101",
+      "start": "13:30",
+      "end": "14:20",
+      "status": "substitution",
+      "date": "2026-10-08"
+    }
+  }
+]

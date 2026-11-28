@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "id": 1,
+      "startDate": 20260915,
+      "endDate": 20260915,
+      "startTime": 800,
+      "endTime": 1240,
+      "createDate": 1757923200000,
+      "lastUpdate": 1757923200000,
+      "createdUser": "TCH1",
+      "reasonId": 2,
+      "reason": "",
+      "text": "Arzttermin",
+      "interruptions": [],
+      "studentName": "Beispiel Erika",
+      "excuseStatus": null,
+      "isExcused": true,
+      "excuse": {
+        "id": 3,
+        "text": "note from parents",
+        "excuseDate": 20260916,
+        "excuseStatus": "entsch."
+      }
+    }
+  ],
+  "kwargs": {}
+}

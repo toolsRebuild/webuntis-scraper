@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "date": "2026-06-01",
+  "due_date": "2026-06-10",
+  "text": "Old homework from last year",
+  "remark": "",
+  "completed": false,
+  "lesson_type": "Unterricht",
+  "subjects": [
+    {
+      "short": "ENG",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH3",
+      "long": null
+    }
+  ],
+  "attachments": [],
+  "raw": {
+    "id": 6,
+    "lessonId": 11,
+    "date": 20260601,
+    "dueDate": 20260610,
+    "text": "Old homework from last year",
+    "remark": "",
+    "completed": false,
+    "attachments": [],
+    "lesson": {
+      "subject": "ENG",
+      "lessonType": "Unterricht"
+    },
+    "teacher": {
+      "name": "TCH3"
+    }
+  }
+}

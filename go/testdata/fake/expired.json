@@ -1,0 +1,6 @@
+{
+ "extends": "school",
+ "expired": [
+  "auth-old"
+ ]
+}

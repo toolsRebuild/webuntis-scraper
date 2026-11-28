@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "init",
+    "--url",
+    "https://y.webuntis.com/today",
+    "--username",
+    "erika"
+  ],
+  "stdin": "s3cret\n"
+}

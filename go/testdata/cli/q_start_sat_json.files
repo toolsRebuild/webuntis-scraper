@@ -1,0 +1,85 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-10-06T10:05:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-10-06\", \"window\": {\"start\": \"2026-10-10\", \"end\": \"2026-10-10\"}}, \"timetable\": {\"source\": \"jsonrpc\", \"start\": \"2026-10-10\", \"end\": \"2026-10-10\", \"lessons\": []}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

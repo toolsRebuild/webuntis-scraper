@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "invalid day 'y' (use a date like 12.10. / 2026-10-12, today, tomorrow, or a weekday like mon / montag)"
+}

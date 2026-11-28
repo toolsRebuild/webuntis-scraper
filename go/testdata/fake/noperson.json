@@ -1,0 +1,13 @@
+{
+ "extends": "school",
+ "claims": {
+  "roles": "STUDENT"
+ },
+ "routes": {
+  "GET /WebUntis/api/rest/view/v1/app/data": {
+   "json": {
+    "user": {}
+   }
+  }
+ }
+}

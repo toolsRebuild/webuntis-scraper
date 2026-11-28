@@ -1,0 +1,29 @@
+{
+  "id": 2,
+  "start_date": "2026-09-25",
+  "end_date": "2026-09-29",
+  "start_time": "10:45",
+  "end_time": "09:35",
+  "reason": "Krankheit",
+  "text": "Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber.",
+  "is_excused": false,
+  "excuse_status": "offen",
+  "excuse_text": "",
+  "created_by": "TCH2",
+  "created_at": "2025-09-25T09:00:00",
+  "raw": {
+    "id": 2,
+    "startDate": 20260925,
+    "endDate": 20260929,
+    "startTime": 1045,
+    "endTime": 935,
+    "createDate": 1758790800000,
+    "createdUser": "TCH2",
+    "reasonId": 3,
+    "reason": "Krankheit",
+    "text": "Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber.",
+    "isExcused": false,
+    "excuseStatus": "offen",
+    "excuse": null
+  }
+}

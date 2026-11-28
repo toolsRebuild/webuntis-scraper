@@ -1,0 +1,59 @@
+{
+  "args": [
+    {
+      "$dict": [
+        [
+          [
+            "teacher",
+            "TCH1"
+          ],
+          "Anna Alpha"
+        ],
+        [
+          [
+            "subject",
+            "MATH"
+          ],
+          "Mathematics"
+        ],
+        [
+          [
+            "room",
+            "R101"
+          ],
+          "Room 101"
+        ],
+        [
+          [
+            "class",
+            "4AHIF"
+          ],
+          ""
+        ],
+        [
+          [
+            "subject",
+            "MAT"
+          ],
+          "Mathematik Teil 2"
+        ],
+        [
+          [
+            "teacher",
+            "math"
+          ],
+          ""
+        ],
+        [
+          [
+            "room",
+            "AULA"
+          ],
+          "Festsaal"
+        ]
+      ]
+    },
+    "4ahif"
+  ],
+  "kwargs": {}
+}

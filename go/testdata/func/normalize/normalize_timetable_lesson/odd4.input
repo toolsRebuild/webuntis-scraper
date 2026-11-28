@@ -1,0 +1,11 @@
+{
+  "args": [
+    {
+      "date": "x",
+      "startTime": 0,
+      "endTime": null,
+      "activityType": "Cancel Exam"
+    }
+  ],
+  "kwargs": {}
+}

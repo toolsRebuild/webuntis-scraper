@@ -1,0 +1,4 @@
+{
+ "extends": "school",
+ "unreachable": "All connection attempts failed"
+}

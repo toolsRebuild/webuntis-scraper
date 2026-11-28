@@ -1,0 +1,15 @@
+[
+  "{\"text\": \"next: Wed 07:50 Wandertag\", \"tooltip\": \"next  Wandertag  TCH5   Wed 07.10. 07:50–10:30   event\", \"class\": \"idle\"}",
+  {
+    "now": null,
+    "next": {
+      "subject": "Wandertag",
+      "teachers": "TCH5",
+      "rooms": "",
+      "start": "07:50",
+      "end": "10:30",
+      "status": "event",
+      "date": "2026-10-07"
+    }
+  }
+]

@@ -1,0 +1,16 @@
+[
+  "{\"now\": null, \"next\": {\"subject\": \"PE\", \"teachers\": \"TCH1\", \"rooms\": \"GYM2 (for GYM)\", \"start\": \"11:40\", \"end\": \"12:30\", \"status\": \"\", \"date\": \"2026-10-06\", \"starts_in\": 40}}",
+  {
+    "now": null,
+    "next": {
+      "subject": "PE",
+      "teachers": "TCH1",
+      "rooms": "GYM2 (for GYM)",
+      "start": "11:40",
+      "end": "12:30",
+      "status": "",
+      "date": "2026-10-06",
+      "starts_in": 40
+    }
+  }
+]

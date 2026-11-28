@@ -1,0 +1,99 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-10-06T10:05:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-10-06\", \"window\": {\"start\": \"2026-09-07\", \"end\": \"2027-07-02\"}}, \"homework\": {\"source\": \"api\", \"start\": \"2026-09-07\", \"end\": \"2027-07-02\", \"items\": [{\"id\": 1, \"date\": \"2026-09-29\", \"due_date\": \"2026-10-06\", \"text\": \"Read chapter 3 of the novel and write a summary of about two hundred words; focus on the well-known turning-point and the narrator's role.\\n\\nBring the book!\", \"remark\": \"see   moodle\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"ENG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH3\", \"long\": null}], \"attachments\": [{\"id\": 9, \"name\": \"worksheet.pdf\"}]}, {\"id\": 2, \"date\": \"2026-09-28\", \"due_date\": \"2026-10-01\", \"text\": \"Exercises 4.1–4.7\", \"remark\": \"\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"MATH\", \"long\": null}], \"teachers\": [{\"short\": \"TCH1\", \"long\": null}], \"attachments\": []}, {\"id\": 3, \"date\": \"2026-09-30\", \"due_date\": \"2026-10-14\", \"text\": \"Implement the linked list (push, pop, peek) in C — with tests.\", \"remark\": \"\", \"completed\": true, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"PROG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH6\", \"long\": null}], \"attachments\": []}, {\"id\": 4, \"date\": \"2026-10-05\", \"due_date\": \"2026-10-12\", \"text\": \"Vokabeln Unit 4 lernen 😀\", \"remark\": \"\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"ENG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH3\", \"long\": null}], \"attachments\": [{\"id\": 1}, {\"id\": 2}]}, {\"id\": 5, \"date\": \"2026-10-06\", \"due_date\": \"2026-10-07\", \"text\": \"\", \"remark\": \"Erörterung: Einleitung\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"D\", \"long\": null}], \"teachers\": [{\"short\": \"TCH5\", \"long\": null}], \"attachments\": []}]}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out/latest.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-09-07\",\n      \"end\": \"2027-07-02\"\n    }\n  },\n  \"homework\": {\n    \"source\": \"api\",\n    \"start\": \"2026-09-07\",\n    \"end\": \"2027-07-02\",\n    \"items\": [\n      {\n        \"id\": 1,\n        \"date\": \"2026-09-29\",\n        \"due_date\": \"2026-10-06\",\n        \"text\": \"Read chapter 3 of the novel and write a summary of about two hundred words; focus on the well-known turning-point and the narrator's role.\\n\\nBring the book!\",\n        \"remark\": \"see   moodle\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"ENG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH3\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": [\n          {\n            \"id\": 9,\n            \"name\": \"worksheet.pdf\"\n          }\n        ]\n      },\n      {\n        \"id\": 2,\n        \"date\": \"2026-09-28\",\n        \"due_date\": \"2026-10-01\",\n        \"text\": \"Exercises 4.1–4.7\",\n        \"remark\": \"\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"MATH\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH1\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": []\n      },\n      {\n        \"id\": 3,\n        \"date\": \"2026-09-30\",\n        \"due_date\": \"2026-10-14\",\n        \"text\": \"Implement the linked list (push, pop, peek) in C — with tests.\",\n        \"remark\": \"\",\n        \"completed\": true,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"PROG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH6\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": []\n      },\n      {\n        \"id\": 4,\n        \"date\": \"2026-10-05\",\n        \"due_date\": \"2026-10-12\",\n        \"text\": \"Vokabeln Unit 4 lernen 😀\",\n        \"remark\": \"\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"ENG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH3\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": [\n          {\n            \"id\": 1\n          },\n          {\n            \"id\": 2\n          }\n        ]\n      },\n      {\n        \"id\": 5,\n        \"date\": \"2026-10-06\",\n        \"due_date\": \"2026-10-07\",\n        \"text\": \"\",\n        \"remark\": \"Erörterung: Einleitung\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"D\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH5\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": []\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/out/untis_20261006_100500.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-09-07\",\n      \"end\": \"2027-07-02\"\n    }\n  },\n  \"homework\": {\n    \"source\": \"api\",\n    \"start\": \"2026-09-07\",\n    \"end\": \"2027-07-02\",\n    \"items\": [\n      {\n        \"id\": 1,\n        \"date\": \"2026-09-29\",\n        \"due_date\": \"2026-10-06\",\n        \"text\": \"Read chapter 3 of the novel and write a summary of about two hundred words; focus on the well-known turning-point and the narrator's role.\\n\\nBring the book!\",\n        \"remark\": \"see   moodle\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"ENG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH3\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": [\n          {\n            \"id\": 9,\n            \"name\": \"worksheet.pdf\"\n          }\n        ]\n      },\n      {\n        \"id\": 2,\n        \"date\": \"2026-09-28\",\n        \"due_date\": \"2026-10-01\",\n        \"text\": \"Exercises 4.1–4.7\",\n        \"remark\": \"\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"MATH\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH1\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": []\n      },\n      {\n        \"id\": 3,\n        \"date\": \"2026-09-30\",\n        \"due_date\": \"2026-10-14\",\n        \"text\": \"Implement the linked list (push, pop, peek) in C — with tests.\",\n        \"remark\": \"\",\n        \"completed\": true,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"PROG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH6\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": []\n      },\n      {\n        \"id\": 4,\n        \"date\": \"2026-10-05\",\n        \"due_date\": \"2026-10-12\",\n        \"text\": \"Vokabeln Unit 4 lernen 😀\",\n        \"remark\": \"\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"ENG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH3\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": [\n          {\n            \"id\": 1\n          },\n          {\n            \"id\": 2\n          }\n        ]\n      },\n      {\n        \"id\": 5,\n        \"date\": \"2026-10-06\",\n        \"due_date\": \"2026-10-07\",\n        \"text\": \"\",\n        \"remark\": \"Erörterung: Einleitung\",\n        \"completed\": false,\n        \"lesson_type\": \"Unterricht\",\n        \"subjects\": [\n          {\n            \"short\": \"D\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH5\",\n            \"long\": null\n          }\n        ],\n        \"attachments\": []\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

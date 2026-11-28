@@ -1,0 +1,13 @@
+{
+  "args": [
+    {
+      "currentSchoolYear": {
+        "dateRange": {
+          "start": "2026-09-07"
+        }
+      }
+    },
+    "start"
+  ],
+  "kwargs": {}
+}

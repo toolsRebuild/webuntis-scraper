@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "-s"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "content": "{\"server\": "
+    }
+  }
+}

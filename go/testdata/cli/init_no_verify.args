@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "init",
+    "--url",
+    "x.webuntis.com/?school=demo_school",
+    "--username",
+    "erika",
+    "--no-verify",
+    "--dir",
+    "$ROOT/home/conf"
+  ],
+  "stdin": "pa\"ss\\word\n"
+}

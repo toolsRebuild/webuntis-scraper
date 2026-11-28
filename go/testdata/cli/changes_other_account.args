@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "--changes"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    },
+    "home/other.json": {
+      "server": "x",
+      "school": "other",
+      "username": "erika"
+    }
+  },
+  "prepare": [
+    {
+      "argv": [
+        "--changes",
+        "--config",
+        "$ROOT/home/other.json"
+      ]
+    }
+  ]
+}

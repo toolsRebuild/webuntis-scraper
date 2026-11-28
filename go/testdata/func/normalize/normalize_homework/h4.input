@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "id": 5,
+      "lessonId": 13,
+      "date": 20261006,
+      "dueDate": 20261007,
+      "text": "   ",
+      "remark": "Erörterung: Einleitung",
+      "completed": false,
+      "attachments": [],
+      "lesson": {
+        "subject": "ENG",
+        "lessonType": "Unterricht"
+      },
+      "teacher": {
+        "name": "TCH3"
+      }
+    }
+  ],
+  "kwargs": {}
+}

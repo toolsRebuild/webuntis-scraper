@@ -1,0 +1,4 @@
+{
+  "$error": "SetupError",
+  "message": "unexpected server in the search result: 'x'"
+}

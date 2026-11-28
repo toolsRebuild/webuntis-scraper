@@ -1,0 +1,14 @@
+{
+  "args": [
+    {
+      "$ref": "FULL"
+    }
+  ],
+  "kwargs": {
+    "color": false,
+    "now": {
+      "$datetime": "2026-10-05T09:00:00"
+    },
+    "layout": "days"
+  }
+}

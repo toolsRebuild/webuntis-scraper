@@ -1,0 +1,15 @@
+{
+  "args": [
+    [
+      "--url",
+      "https://example.com",
+      "--username",
+      "u"
+    ],
+    [],
+    "pw\n",
+    {},
+    {}
+  ],
+  "kwargs": {}
+}

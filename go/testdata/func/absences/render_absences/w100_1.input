@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "meta": {
+        "cached_at": "2026-10-06T09:00:00"
+      },
+      "absences": {
+        "$ref": "ABSENCES"
+      }
+    }
+  ],
+  "kwargs": {
+    "color": true,
+    "today": {
+      "$date": "2026-10-06"
+    },
+    "now": {
+      "$datetime": "2026-10-06T10:00:00"
+    },
+    "width": 100
+  }
+}

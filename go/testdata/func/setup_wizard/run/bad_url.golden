@@ -1,0 +1,7 @@
+{
+  "code": 2,
+  "out": [
+    "untis init: not a WebUntis school URL: 'https://example.com' (expected https://<server>.webuntis.com/…)"
+  ],
+  "asked": []
+}

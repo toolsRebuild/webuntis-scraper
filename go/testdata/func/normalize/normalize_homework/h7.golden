@@ -1,0 +1,20 @@
+{
+  "id": null,
+  "date": null,
+  "due_date": null,
+  "text": "",
+  "remark": "",
+  "completed": true,
+  "lesson_type": null,
+  "subjects": [],
+  "teachers": [],
+  "attachments": [],
+  "raw": {
+    "text": null,
+    "remark": null,
+    "completed": 1,
+    "lesson": null,
+    "teacher": {},
+    "attachments": null
+  }
+}

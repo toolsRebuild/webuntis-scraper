@@ -1,0 +1,31 @@
+{
+  "id": 4,
+  "start_date": "2026-10-06",
+  "end_date": "2026-10-06",
+  "start_time": "09:40",
+  "end_time": "10:30",
+  "reason": "",
+  "text": "",
+  "is_excused": true,
+  "excuse_status": null,
+  "excuse_text": "",
+  "created_by": "TCH9",
+  "created_at": "2026-10-06T07:50:00",
+  "raw": {
+    "id": 4,
+    "startDate": 20261006,
+    "endDate": 20261006,
+    "startTime": 940,
+    "endTime": 1030,
+    "createDate": 1791273000000,
+    "createdUser": "TCH9",
+    "reasonId": 2,
+    "reason": "",
+    "text": "",
+    "isExcused": true,
+    "excuseStatus": null,
+    "excuse": {
+      "text": ""
+    }
+  }
+}

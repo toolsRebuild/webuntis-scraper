@@ -1,0 +1,35 @@
+{
+  "source": "jsonrpc",
+  "start": "2026-10-06",
+  "end": "2026-10-06",
+  "lessons": [
+    {
+      "id": 3,
+      "date": "2026-10-06",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "type": "Klausur",
+      "code": "irregular",
+      "is_exam": true,
+      "is_substitution": true,
+      "is_cancelled": false,
+      "subjects": [
+        {
+          "short": "D",
+          "long": null
+        }
+      ],
+      "teachers": [
+        {
+          "short": "TCH2",
+          "long": null
+        }
+      ],
+      "classes": [],
+      "rooms": [],
+      "info": "",
+      "text": "",
+      "substitution_text": "Supplierung"
+    }
+  ]
+}

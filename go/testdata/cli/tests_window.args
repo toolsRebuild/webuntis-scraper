@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "--exams",
+    "--from",
+    "01.09.",
+    "--to",
+    "31.10."
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    }
+  }
+}

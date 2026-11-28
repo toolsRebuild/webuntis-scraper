@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "init",
+    "--search",
+    "Demo",
+    "--username",
+    "erika"
+  ],
+  "stdin": "s3cret\n"
+}

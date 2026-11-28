@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "invalid duration '-5m' (use e.g. 90s, 10m, 2h, 1d)"
+}

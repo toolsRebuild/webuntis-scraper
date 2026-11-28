@@ -1,0 +1,40 @@
+{
+  "args": [
+    {
+      "id": 12,
+      "date": 20260915,
+      "startTime": 1045,
+      "endTime": 1135,
+      "kl": [
+        {
+          "id": 1,
+          "name": "4AHIF",
+          "longname": "4AHIF"
+        }
+      ],
+      "te": [
+        {
+          "id": 9,
+          "name": "TCH5",
+          "longname": "Emil Epsilon"
+        }
+      ],
+      "su": [
+        {
+          "id": 3,
+          "name": "ETH",
+          "longname": "Ethics"
+        }
+      ],
+      "ro": [
+        {
+          "id": 5,
+          "name": "R102",
+          "longname": "Room 102"
+        }
+      ],
+      "activityType": "Unterricht"
+    }
+  ],
+  "kwargs": {}
+}

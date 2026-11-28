@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "id": 1,
+      "start_date": "2026-09-15",
+      "end_date": "2026-09-15",
+      "start_time": "08:00",
+      "end_time": "10:40",
+      "reason": "Arzt",
+      "text": "Arzttermin",
+      "is_excused": true,
+      "excuse_status": "entsch.",
+      "excuse_text": "note from parents"
+    }
+  ],
+  "kwargs": {}
+}

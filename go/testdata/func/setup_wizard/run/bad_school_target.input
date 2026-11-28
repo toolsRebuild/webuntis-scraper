@@ -1,0 +1,22 @@
+{
+  "args": [
+    [
+      "--search",
+      "s",
+      "--username",
+      "u"
+    ],
+    [],
+    "",
+    {
+      "s": [
+        {
+          "server": "nope",
+          "loginName": "z"
+        }
+      ]
+    },
+    {}
+  ],
+  "kwargs": {}
+}

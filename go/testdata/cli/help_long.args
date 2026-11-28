@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "--help"
+  ],
+  "env": {
+    "XDG_CONFIG_HOME": "/home/user/.config",
+    "XDG_DATA_HOME": "/home/user/.local/share",
+    "COLUMNS": "140"
+  }
+}

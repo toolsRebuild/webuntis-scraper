@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "init",
+    "--url",
+    "https://example.com/",
+    "--username",
+    "u"
+  ],
+  "stdin": "x\n"
+}

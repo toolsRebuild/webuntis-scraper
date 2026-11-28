@@ -1,0 +1,11 @@
+{
+  "code": 2,
+  "out": [
+    "→ server: x   school: a",
+    "untis init: username and password are required"
+  ],
+  "asked": [
+    "Username: ",
+    "(secret) Password: "
+  ]
+}

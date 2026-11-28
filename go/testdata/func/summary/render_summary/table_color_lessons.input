@@ -1,0 +1,27 @@
+{
+  "args": [
+    {
+      "meta": {
+        "school": "demo_school",
+        "server": "x",
+        "user": "Erika Beispiel",
+        "generated_at": "2026-10-06",
+        "window": {
+          "start": "2026-10-05",
+          "end": "2026-10-09"
+        }
+      },
+      "timetable": {
+        "$ref": "LESSONS_TT"
+      }
+    }
+  ],
+  "kwargs": {
+    "color": true,
+    "now": {
+      "$datetime": "2026-10-05T08:00:00"
+    },
+    "layout": "table",
+    "width": 120
+  }
+}

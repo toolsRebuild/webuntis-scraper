@@ -1,0 +1,40 @@
+{
+  "args": [
+    {
+      "id": 11,
+      "date": 20260915,
+      "startTime": 940,
+      "endTime": 1030,
+      "kl": [
+        {
+          "id": 1,
+          "name": "4AHIF",
+          "longname": "4AHIF"
+        }
+      ],
+      "te": [
+        {
+          "id": 9,
+          "name": "TCH1",
+          "longname": "Anna Alpha"
+        }
+      ],
+      "su": [
+        {
+          "id": 3,
+          "name": "MATH",
+          "longname": "Mathematics"
+        }
+      ],
+      "ro": [
+        {
+          "id": 5,
+          "name": "R101",
+          "longname": "Room 101"
+        }
+      ],
+      "activityType": "Unterricht"
+    }
+  ],
+  "kwargs": {}
+}

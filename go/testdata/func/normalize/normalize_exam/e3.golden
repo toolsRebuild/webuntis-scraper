@@ -1,0 +1,52 @@
+{
+  "id": 4,
+  "date": "2026-11-20",
+  "start_time": "00:00",
+  "end_time": "00:00",
+  "name": "",
+  "type": "PRES",
+  "text": "",
+  "grade": "",
+  "subjects": [
+    {
+      "short": "PROG",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH6",
+      "long": null
+    },
+    {
+      "short": "TCH7",
+      "long": null
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": null
+    }
+  ],
+  "rooms": [],
+  "raw": {
+    "id": 4,
+    "examType": "PRES",
+    "name": "",
+    "examDate": 20261120,
+    "startTime": 0,
+    "endTime": 0,
+    "subject": "PROG",
+    "teachers": [
+      "TCH6",
+      "TCH7"
+    ],
+    "rooms": [],
+    "studentClass": [
+      "4AHIF"
+    ],
+    "text": "",
+    "grade": ""
+  }
+}

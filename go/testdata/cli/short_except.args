@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "-s",
+    "--week",
+    "--except",
+    "math"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    }
+  }
+}

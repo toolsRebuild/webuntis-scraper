@@ -1,0 +1,73 @@
+{
+  "id": 12,
+  "date": "2026-09-15",
+  "start_time": "10:45",
+  "end_time": "11:35",
+  "type": "Unterricht",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [
+    {
+      "short": "ETH",
+      "long": "Ethics"
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH5",
+      "long": "Emil Epsilon"
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": "4AHIF"
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R102",
+      "long": "Room 102"
+    }
+  ],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "id": 12,
+    "date": 20260915,
+    "startTime": 1045,
+    "endTime": 1135,
+    "kl": [
+      {
+        "id": 1,
+        "name": "4AHIF",
+        "longname": "4AHIF"
+      }
+    ],
+    "te": [
+      {
+        "id": 9,
+        "name": "TCH5",
+        "longname": "Emil Epsilon"
+      }
+    ],
+    "su": [
+      {
+        "id": 3,
+        "name": "ETH",
+        "longname": "Ethics"
+      }
+    ],
+    "ro": [
+      {
+        "id": 5,
+        "name": "R102",
+        "longname": "Room 102"
+      }
+    ],
+    "activityType": "Unterricht"
+  }
+}

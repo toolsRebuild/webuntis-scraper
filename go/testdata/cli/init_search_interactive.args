@@ -1,0 +1,8 @@
+{
+  "argv": [
+    "init",
+    "--search",
+    "HTL"
+  ],
+  "stdin": "7\n"
+}

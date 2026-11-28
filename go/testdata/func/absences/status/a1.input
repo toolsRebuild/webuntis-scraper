@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "id": 2,
+      "start_date": "2026-09-25",
+      "end_date": "2026-09-29",
+      "start_time": "10:45",
+      "end_time": "09:35",
+      "reason": "Krankheit",
+      "text": "Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber, insgesamt eine lange Zeit.",
+      "is_excused": false,
+      "excuse_status": "offen",
+      "excuse_text": ""
+    }
+  ],
+  "kwargs": {}
+}

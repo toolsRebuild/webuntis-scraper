@@ -1,0 +1,19 @@
+{
+  "id": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "type": "",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [],
+  "teachers": [],
+  "classes": [],
+  "rooms": [],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {}
+}

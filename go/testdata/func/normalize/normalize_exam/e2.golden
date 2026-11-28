@@ -1,0 +1,54 @@
+{
+  "id": 3,
+  "date": "2026-10-15",
+  "start_time": "08:45",
+  "end_time": "09:35",
+  "name": "Vocabulary test",
+  "type": "TEST",
+  "text": "Unit 3",
+  "grade": "",
+  "subjects": [
+    {
+      "short": "ENG",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH3",
+      "long": null
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": null
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R102",
+      "long": null
+    }
+  ],
+  "raw": {
+    "id": 3,
+    "examType": "TEST",
+    "name": "Vocabulary test",
+    "examDate": 20261015,
+    "startTime": 845,
+    "endTime": 935,
+    "subject": "ENG",
+    "teachers": [
+      "TCH3"
+    ],
+    "rooms": [
+      "R102"
+    ],
+    "studentClass": [
+      "4AHIF"
+    ],
+    "text": "Unit 3",
+    "grade": ""
+  }
+}

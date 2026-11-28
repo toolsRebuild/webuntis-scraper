@@ -1,0 +1,73 @@
+{
+  "id": 10,
+  "date": "2026-09-15",
+  "start_time": "08:45",
+  "end_time": "09:35",
+  "type": "Unterricht",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [
+    {
+      "short": "ENG",
+      "long": "English"
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH3",
+      "long": "Clara Gamma"
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": "4AHIF"
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R102",
+      "long": "Room 102"
+    }
+  ],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "id": 10,
+    "date": 20260915,
+    "startTime": 845,
+    "endTime": 935,
+    "kl": [
+      {
+        "id": 1,
+        "name": "4AHIF",
+        "longname": "4AHIF"
+      }
+    ],
+    "te": [
+      {
+        "id": 9,
+        "name": "TCH3",
+        "longname": "Clara Gamma"
+      }
+    ],
+    "su": [
+      {
+        "id": 3,
+        "name": "ENG",
+        "longname": "English"
+      }
+    ],
+    "ro": [
+      {
+        "id": 5,
+        "name": "R102",
+        "longname": "Room 102"
+      }
+    ],
+    "activityType": "Unterricht"
+  }
+}

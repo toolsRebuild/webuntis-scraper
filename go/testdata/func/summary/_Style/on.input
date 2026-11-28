@@ -1,0 +1,64 @@
+{
+  "args": [
+    true,
+    "de"
+  ],
+  "kwargs": {
+    "calls": [
+      [
+        "bold",
+        "x"
+      ],
+      [
+        "dim",
+        ""
+      ],
+      [
+        "red",
+        "r"
+      ],
+      [
+        "yellow",
+        "y"
+      ],
+      [
+        "magenta",
+        "m"
+      ],
+      [
+        "blue",
+        "b"
+      ],
+      [
+        "cyan",
+        "c"
+      ],
+      [
+        "strike",
+        "s"
+      ],
+      [
+        "green",
+        "g"
+      ],
+      [
+        "role",
+        "exam",
+        "e"
+      ],
+      [
+        "role",
+        "nope",
+        "n"
+      ],
+      [
+        "t",
+        "cancelled"
+      ],
+      [
+        "t",
+        " (for {name})"
+      ]
+    ]
+  }
+}

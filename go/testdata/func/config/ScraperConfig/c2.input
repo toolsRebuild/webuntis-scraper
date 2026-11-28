@@ -1,0 +1,10 @@
+{
+  "args": [
+    {
+      "server": "",
+      "school": "s",
+      "base_url": "keep"
+    }
+  ],
+  "kwargs": {}
+}

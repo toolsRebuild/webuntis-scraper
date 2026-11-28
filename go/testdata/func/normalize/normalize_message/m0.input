@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "id": 101,
+      "subject": "Elternabend",
+      "contentPreview": "Am Donnerstag …",
+      "sender": {
+        "displayName": "Direktion",
+        "id": 1
+      },
+      "sentDateTime": "2026-10-01T08:00",
+      "isMessageRead": false,
+      "hasAttachments": true
+    }
+  ],
+  "kwargs": {}
+}

@@ -1,0 +1,4 @@
+{
+  "$error": "SetupError",
+  "message": "not a WebUntis school URL: '  ' (expected https://<server>.webuntis.com/…)"
+}

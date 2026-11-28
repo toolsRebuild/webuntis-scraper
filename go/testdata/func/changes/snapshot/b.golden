@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "saved_at": "2026-10-03T09:00:00",
+  "account": "acc",
+  "window": {
+    "start": "2026-10-06",
+    "end": "2026-10-20"
+  },
+  "lessons": {
+    "2026-10-05|07:50|08:40|MATH": {
+      "status": "cancelled",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-05|08:45|09:35|MATH": {
+      "status": "regular",
+      "teachers": "TCH9",
+      "rooms": ""
+    },
+    "2026-10-05|09:40|10:30|ENG": {
+      "status": "regular",
+      "teachers": "TCH3",
+      "rooms": "R101"
+    },
+    "2026-10-05|10:45|11:35|GEO": {
+      "status": "regular",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-06|07:50|08:40|NET": {
+      "status": "regular",
+      "teachers": "TCH1",
+      "rooms": "R201"
+    },
+    "2026-10-06|07:50|08:40|PROG": {
+      "status": "regular",
+      "teachers": "TCH2",
+      "rooms": "R202"
+    },
+    "2026-10-06|08:45|09:35|GEO": {
+      "status": "cancelled",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-06|09:40|10:30|MATH": {
+      "status": "exam",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-06|10:45|11:35|ETH": {
+      "status": "removed",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-07|07:50|10:30|Wandertag": {
+      "status": "event",
+      "teachers": "TCH5",
+      "rooms": ""
+    },
+    "2026-10-07|10:45|11:35|NET": {
+      "status": "no teacher",
+      "teachers": "~TCH7~",
+      "rooms": "R101"
+    },
+    "2026-10-07|11:40|12:30|LAB": {
+      "status": "extra",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-07|13:30|14:20|NEW": {
+      "status": "extra",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-08|07:50|08:40|D": {
+      "status": "cancelled",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-08|13:30|14:20|PROG": {
+      "status": "substitution",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    },
+    "2026-10-08|15:00|15:50|OUT": {
+      "status": "regular",
+      "teachers": "TCH1",
+      "rooms": "R101"
+    }
+  },
+  "exams": {
+    "2026-10-07|ENG|": {
+      "date": "2026-10-07",
+      "subject": "ENG",
+      "name": "",
+      "start": "09:40"
+    },
+    "2026-11-20||Präsentation": {
+      "date": "2026-11-20",
+      "subject": "",
+      "name": "Präsentation",
+      "start": ""
+    },
+    "None||undated": {
+      "date": null,
+      "subject": "",
+      "name": "undated",
+      "start": ""
+    },
+    "2026-10-08|NET|": {
+      "date": "2026-10-08",
+      "subject": "NET",
+      "name": "",
+      "start": "07:50"
+    },
+    "2026-12-01||far": {
+      "date": "2026-12-01",
+      "subject": "",
+      "name": "far",
+      "start": ""
+    }
+  },
+  "homework": {
+    "2026-10-01|MATH|9a14a7b852": {
+      "due": "2026-10-01",
+      "subject": "MATH",
+      "text": "Exercises 4.1–4.7"
+    },
+    "2026-10-14|PROG|b7a33b2a49": {
+      "due": "2026-10-14",
+      "subject": "PROG",
+      "text": "Linked list"
+    },
+    "None||da39a3ee5e": {
+      "due": null,
+      "subject": "",
+      "text": ""
+    },
+    "2026-10-20|D|45f7b12a8b": {
+      "due": "2026-10-20",
+      "subject": "D",
+      "text": "a-very-long-hyphenated-word-that-goes-on-and-on-and-on-and-on-and-on-and-on xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    "None|X|4c4e9a5539": {
+      "due": null,
+      "subject": "X",
+      "text": "new homework new homework new homework new homework new homework new homework new homework new homework new homework new homework"
+    },
+    "2026-10-08||da39a3ee5e": {
+      "due": "2026-10-08",
+      "subject": "",
+      "text": ""
+    }
+  }
+}

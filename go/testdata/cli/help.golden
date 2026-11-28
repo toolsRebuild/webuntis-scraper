@@ -1,0 +1,131 @@
+usage: untis [-h] [-V] [--completion SHELL] [--config CONFIG] [--env ENV] [--no-headless]
+             [--form-login] [--transport {auto,http,browser}] [--clear-session]
+             [--keep-raw | --no-keep-raw] [--json [-]] [--no-json] [--keep N] [--days-back N]
+             [--days-forward N] [--calendar-days | --no-calendar-days] [--today | --tomorrow |
+             --next | --week | --next-week | --date DATE] [--from DAY] [--to DAY]
+             [-s | --short | --no-short] [--start [DAY] | --end [DAY] | --free [DAY]]
+             [--format {text,json,waybar}] [--now | --no-now] [--changes | --no-changes]
+             [--notify | --no-notify] [--live [INTERVAL]] [--idle-empty | --no-idle-empty]
+             [-t | --tests | --no-tests | --exams | --no-exams] [-H | --homework | --no-homework]
+             [-A | --absences | --no-absences] [--holidays | --no-holidays] [--only SUBJ]
+             [--except SUBJ] [--long | --no-long] [--who CODE] [--oneline | --no-oneline]
+             [--table | --no-table] [--color {auto,always,never}] [--lang {en,de}]
+             [--legend | --no-legend] [--offline | --no-offline] [--max-age DURATION]
+             [-v | --verbose | --no-verbose]
+
+Your WebUntis timetable, exams, homework, absences and messages in the terminal (plain HTTP,
+Playwright as a fallback).
+
+options:
+  -h, --help            show this help message and exit
+  -V, --version         show program's version number and exit
+  --completion SHELL    Print a completion script for bash, zsh or fish and exit, e.g. untis
+                        --completion zsh > ~/.zfunc/_untis (see the README).
+  --config CONFIG       Path to config.json (default: /home/user/.config/untis/config.json)
+  --env ENV             Path to .env file (default: /home/user/.config/untis/.env)
+  --no-headless         Run browser with a visible window (useful for first login / 2FA).
+  --form-login          Ignore the saved session and always log in through the form.
+  --transport {auto,http,browser}
+                        How to talk to WebUntis: 'auto' (default) uses plain HTTP and only starts
+                        a browser if that fails; 'http'; 'browser'.
+  --clear-session       Delete the saved storage_state and force a fresh login.
+  --keep-raw, --no-keep-raw
+                        Include raw API payloads in the output JSON.
+  --json [-]            Write out/untis_<timestamp>.json and out/latest.json (the default, unless
+                        "write_json": false in config.json). '--json -' prints the JSON to stdout
+                        instead of writing files, e.g. for jq.
+  --no-json             Don't write any JSON files.
+  --keep N              Only keep the newest N out/untis_<timestamp>.json files; 0 writes only
+                        latest.json, 'all' never deletes (default from config: 20).
+  --days-back N         Also show the previous N school days (default from config: 0).
+  --days-forward N      Show today plus the next N school days (default from config: 14). Weekends
+                        and holidays don't count.
+  --calendar-days, --no-calendar-days
+                        Count --days-back/--days-forward in calendar days instead of school days.
+  -s, --short, --no-short
+                        Print a compact per-day overview (JSON is still written, unless --no-
+                        json).
+  --format {text,json,waybar}
+                        Answer format for --start/--end/--free and --now; 'waybar' (only with
+                        --now) prints a Waybar custom-module JSON.
+  --now, --no-now       Show the current and the next lesson (the next school day's first lesson
+                        after school). Use --max-age for status bars.
+  --changes, --no-changes
+                        Only print what changed since the last --changes run (cancellations,
+                        substitutions, room changes, new exams/homework); exit code 10 if anything
+                        did.
+  --notify, --no-notify
+                        With --changes: also send each change as a desktop notification.
+  --live [INTERVAL]     Keep running and redraw the output every INTERVAL (default 5m, at least
+                        60s) until Ctrl-C. Without a view option it shows the -s overview; with
+                        --format json/waybar one line is printed per refresh.
+  --idle-empty, --no-idle-empty
+                        With --now: print nothing (Waybar: empty text) when no lesson is running,
+                        so a status bar module hides.
+  -t, --tests, --no-tests, --exams, --no-exams
+                        Only show tests/exams: all upcoming ones until the end of the school year,
+                        or those in the window given with --days-forward, --from, ….
+  -H, --homework, --no-homework
+                        Only show homework: all of this school year, or those due in the window
+                        given with --days-forward, --from, …. Combinable with --tests.
+  -A, --absences, --no-absences
+                        Only show absences with totals (days, lessons, not excused): all of this
+                        school year, or those in the window given with --days-back, --from, ….
+                        Combinable with --tests and --homework.
+  --holidays, --no-holidays
+                        Only show the upcoming holidays with a countdown (days and school days
+                        until they start); with --next only the next one. No extra request.
+                        Combinable with --tests, --homework and --absences.
+  --only SUBJ           Only show these subjects (short or long name, any case, comma-separated,
+                        e.g. MATH,ENG) in the timetable views, --tests, --homework and '--json -'.
+  --except SUBJ         Hide these subjects (same format as --only).
+  --long, --no-long     Show full subject, teacher and room names instead of the short codes (day
+                        view, --oneline, --table, --tests, --homework).
+  --who CODE            Look up what a short code (or a name) stands for: subject, teacher, room
+                        or class, from the cached data or the school's room/class lists.
+  --oneline, --no-oneline
+                        Print one line per day instead of the day view (* changed, ~X~
+                        cancelled/removed, ! exam).
+  --table, --no-table   Print a week grid (days as columns, periods as rows) instead of the day
+                        view.
+  --color {auto,always,never}
+                        Colors in the day view: 'auto' (default: only on a terminal, respects
+                        NO_COLOR), 'always' (e.g. for less -R) or 'never'.
+  --lang {en,de}        Language of the day view, --oneline, --table and --legend (status labels,
+                        weekday names). Default: "language" in config.json, else en.
+  --legend, --no-legend
+                        Print what the colors and markers in the day view mean.
+  --offline, --no-offline
+                        Never fetch: answer from the data cached by the last run.
+  --max-age DURATION    Use the cached data if it's younger than this (e.g. 90s, 10m, 2h) and
+                        covers the request; otherwise fetch.
+  -v, --verbose, --no-verbose
+                        Debug logging.
+
+date shortcuts:
+  Pick the window directly (instead of --days-back/--days-forward).
+
+  --today               Only today.
+  --tomorrow            Tomorrow, or the next school day if tomorrow has no lessons.
+  --next                Today while school isn't over yet, otherwise the next school day.
+  --week                This week (Mon-Sun).
+  --next-week           Next week (Mon-Sun).
+  --date DATE           A specific day: YYYY-MM-DD, DD.MM.YYYY or DD.MM.
+  --from DAY            Start of the window: a date, today/tomorrow, or a weekday (mon..sun,
+                        mo..so; this week).
+  --to DAY              End of the window (same formats). A weekday that would be before --from
+                        means next week's. Without --from: from today.
+
+questions:
+  Answer one question about a day (DAY: today (default), tomorrow, next, a date or a weekday)
+  and print only that.
+
+  --start [DAY]         When does school start on DAY? Cancelled/removed lessons don't count.
+  --end [DAY]           When does school end on DAY? Cancelled/removed lessons don't count.
+  --free [DAY]          Free periods between lessons on DAY? Cancelled/removed lessons don't
+                        count.
+
+exit codes: 1 unexpected error, 2 config/setup, 3 login failed, 4 network/WebUntis error, 5 no
+school that day (--start/--end/--free), 6 unknown code (--who), 10 changes found (--changes), 130
+aborted. Default arguments can be set as "default_args" in config.json (e.g. ["--short"]) or in
+UNTIS_DEFAULT_ARGS; explicit options win, flags can be turned off with --no-<flag>.

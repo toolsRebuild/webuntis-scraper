@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "id": 4,
+      "startDate": 20261006,
+      "endDate": 20261006,
+      "startTime": 940,
+      "endTime": 1030,
+      "createDate": 1791273000000,
+      "createdUser": "TCH9",
+      "reasonId": 2,
+      "reason": "",
+      "text": "",
+      "isExcused": true,
+      "excuseStatus": null,
+      "excuse": {
+        "text": ""
+      }
+    }
+  ],
+  "kwargs": {}
+}

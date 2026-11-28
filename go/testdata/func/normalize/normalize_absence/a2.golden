@@ -1,0 +1,29 @@
+{
+  "id": 3,
+  "start_date": "2026-10-02",
+  "end_date": "2026-10-02",
+  "start_time": "13:30",
+  "end_time": "15:10",
+  "reason": "",
+  "text": "",
+  "is_excused": false,
+  "excuse_status": null,
+  "excuse_text": "",
+  "created_by": null,
+  "created_at": null,
+  "raw": {
+    "id": 3,
+    "startDate": 20261002,
+    "endDate": 20261002,
+    "startTime": 1330,
+    "endTime": 1510,
+    "createDate": 0,
+    "createdUser": null,
+    "reasonId": 99,
+    "reason": "",
+    "text": "",
+    "isExcused": false,
+    "excuseStatus": "",
+    "excuse": {}
+  }
+}

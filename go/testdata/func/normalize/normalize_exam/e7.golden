@@ -1,0 +1,33 @@
+{
+  "id": null,
+  "date": "2026-10-02",
+  "start_time": null,
+  "end_time": null,
+  "name": "n",
+  "type": null,
+  "text": "",
+  "grade": "",
+  "subjects": [],
+  "teachers": [],
+  "classes": [],
+  "rooms": [
+    {
+      "short": "R1",
+      "long": null
+    }
+  ],
+  "raw": {
+    "examDate": 0,
+    "date": 20261002,
+    "subject": null,
+    "teachers": null,
+    "rooms": [
+      "",
+      "R1",
+      null
+    ],
+    "studentClass": [],
+    "name": "n",
+    "text": null
+  }
+}

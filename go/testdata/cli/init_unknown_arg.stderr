@@ -1,0 +1,3 @@
+usage: untis init [-h] [--url URL] [--search NAME] [--username USERNAME] [--dir DIR] [--force]
+                  [--no-verify]
+untis init: error: unrecognized arguments: --bogus

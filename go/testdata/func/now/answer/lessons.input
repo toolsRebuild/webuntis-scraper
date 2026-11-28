@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "meta": {
+        "window": {
+          "start": "2026-10-05"
+        }
+      },
+      "timetable": {
+        "$ref": "LESSONS_TT"
+      }
+    },
+    "json",
+    {
+      "$date": "2026-10-05"
+    },
+    {
+      "$datetime": "2026-10-05T08:00:00"
+    }
+  ],
+  "kwargs": {}
+}

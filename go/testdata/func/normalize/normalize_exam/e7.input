@@ -1,0 +1,19 @@
+{
+  "args": [
+    {
+      "examDate": 0,
+      "date": 20261002,
+      "subject": null,
+      "teachers": null,
+      "rooms": [
+        "",
+        "R1",
+        null
+      ],
+      "studentClass": [],
+      "name": "n",
+      "text": null
+    }
+  ],
+  "kwargs": {}
+}

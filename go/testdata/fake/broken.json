@@ -1,0 +1,25 @@
+{
+ "extends": "school",
+ "routes": {
+  "GET /WebUntis/api/exams": {
+   "status": 500,
+   "text": "exam backend down"
+  },
+  "GET /WebUntis/api/homeworks/lessons": {
+   "status": 403,
+   "text": "no homework"
+  },
+  "GET /WebUntis/api/classreg/absences/students": {
+   "status": 404,
+   "json": {}
+  },
+  "GET /WebUntis/api/rest/view/v1/messages": {
+   "status": 502,
+   "text": ""
+  },
+  "GET /WebUntis/api/rest/view/v1/timetable/filter?resourceType=STUDENT&timetableType=MY_TIMETABLE": {
+   "status": 500,
+   "text": "filter down"
+  }
+ }
+}

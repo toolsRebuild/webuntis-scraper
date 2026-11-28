@@ -1,0 +1,126 @@
+{
+  "results": [
+    null,
+    {
+      "query": " broad ",
+      "selected": 0,
+      "message": "Too many schools match, keep typing…",
+      "results": []
+    },
+    [
+      "Too many schools match, keep typing…",
+      "School:  broad "
+    ],
+    null,
+    null,
+    null,
+    {
+      "query": "fail",
+      "selected": 0,
+      "message": "school search failed: x",
+      "results": []
+    },
+    null,
+    null,
+    null,
+    {
+      "query": "net",
+      "selected": 0,
+      "message": "Search failed: down",
+      "results": []
+    },
+    null,
+    null,
+    null,
+    {
+      "query": "val",
+      "selected": 0,
+      "message": "Search failed: bad json",
+      "results": []
+    },
+    null,
+    null,
+    null,
+    {
+      "query": "nothing",
+      "selected": 0,
+      "message": "No school matches 'nothing'",
+      "results": []
+    },
+    null,
+    null,
+    null,
+    null,
+    [
+      "  Demo School 11 (1011 Town)",
+      "  Demo School 12 (1012 Town)",
+      "  Demo School 13 (1013 Town)",
+      "▸ Demo School 14 (1014 Town)",
+      "(+10 more) 14 found · ↑/↓ choose · Enter select · Esc cancel",
+      "School: demo"
+    ],
+    null,
+    [
+      "  Demo School 2 (1002 Town)",
+      "  Demo School 3 (1003 Town)",
+      "  Demo School 4 (1004 Town)",
+      "▸ Demo School 5 (1005 Town)",
+      "(+10 more) 14 found · ↑/↓ choose · Enter select · Esc cancel",
+      "School: demo"
+    ],
+    [
+      "school",
+      {
+        "server": "demo.webuntis.com",
+        "loginName": "school-5",
+        "displayName": "Demo School 5",
+        "address": "1005 Town"
+      }
+    ],
+    null,
+    null,
+    null,
+    null,
+    {
+      "query": "de",
+      "selected": 1,
+      "message": "",
+      "results": [
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-1",
+          "displayName": "Demo School 1",
+          "address": "1001 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-2",
+          "displayName": "Demo School 2",
+          "address": "1002 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-3",
+          "displayName": "Demo School 3",
+          "address": "1003 Town"
+        }
+      ]
+    },
+    [
+      "  Demo School 1 (1001 Town)",
+      "▸ Demo School 2 (1002 Town)",
+      "  Demo School 3 (1003 Town)",
+      "3 found · ↑/↓ choose · Enter select · Esc cancel",
+      "School: de"
+    ]
+  ],
+  "searched": [
+    "broad",
+    "fail",
+    "net",
+    "val",
+    "nothing",
+    "demo",
+    "de"
+  ]
+}

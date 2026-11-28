@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "date": "2026-09-28",
+  "due_date": "2026-10-01",
+  "text": "Exercises 4.1–4.7",
+  "remark": "",
+  "completed": false,
+  "lesson_type": "Unterricht",
+  "subjects": [
+    {
+      "short": "ENG",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH3",
+      "long": null
+    }
+  ],
+  "attachments": [],
+  "raw": {
+    "id": 2,
+    "lessonId": 11,
+    "date": 20260928,
+    "dueDate": 20261001,
+    "text": "Exercises 4.1–4.7",
+    "remark": "",
+    "completed": false,
+    "attachments": [],
+    "lesson": {
+      "subject": "ENG",
+      "lessonType": "Unterricht"
+    },
+    "teacher": {
+      "name": "TCH3"
+    }
+  }
+}

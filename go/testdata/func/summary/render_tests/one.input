@@ -1,0 +1,45 @@
+{
+  "args": [
+    {
+      "meta": {
+        "school": "demo_school",
+        "server": "x",
+        "user": "Erika Beispiel",
+        "generated_at": "2026-10-06",
+        "window": {
+          "start": "2026-10-05",
+          "end": "2026-10-09"
+        }
+      },
+      "exams": {
+        "exams": [
+          {
+            "id": 2,
+            "date": "2026-10-07",
+            "start_time": "09:40",
+            "end_time": "10:30",
+            "name": "",
+            "type": "SA",
+            "text": "",
+            "grade": "",
+            "subjects": [
+              {
+                "short": "ENG",
+                "long": "English"
+              }
+            ],
+            "teachers": [],
+            "classes": [],
+            "rooms": []
+          }
+        ]
+      }
+    }
+  ],
+  "kwargs": {
+    "color": false,
+    "today": {
+      "$date": "2026-10-06"
+    }
+  }
+}

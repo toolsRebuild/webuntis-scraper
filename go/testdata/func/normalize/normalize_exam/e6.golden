@@ -1,0 +1,40 @@
+{
+  "id": null,
+  "date": "2026-10-01",
+  "start_time": null,
+  "end_time": null,
+  "name": null,
+  "type": null,
+  "text": "",
+  "grade": "",
+  "subjects": [
+    {
+      "short": "M",
+      "long": "Mathe"
+    }
+  ],
+  "teachers": [
+    {
+      "short": "T",
+      "long": null
+    }
+  ],
+  "classes": [],
+  "rooms": [],
+  "raw": {
+    "date": 20261001,
+    "su": [
+      {
+        "name": "M",
+        "longname": "Mathe"
+      }
+    ],
+    "te": [
+      {
+        "name": "T"
+      }
+    ],
+    "kl": null,
+    "ro": []
+  }
+}

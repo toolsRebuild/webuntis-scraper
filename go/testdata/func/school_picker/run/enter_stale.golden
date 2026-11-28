@@ -1,0 +1,15 @@
+{
+  "result": [
+    "school",
+    {
+      "server": "demo.webuntis.com",
+      "loginName": "school-1",
+      "displayName": "Demo School 1",
+      "address": "1001 Town"
+    }
+  ],
+  "timeouts": [
+    null
+  ],
+  "written": "\r\u001b[JSchool: \r\n"
+}

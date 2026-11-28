@@ -1,0 +1,15 @@
+usage: untis init [-h] [--url URL] [--search NAME] [--username USERNAME] [--dir DIR] [--force]
+                  [--no-verify]
+
+Set up ~/.config/untis/config.json and .env from any WebUntis URL of your school. The login is
+tested before anything is saved.
+
+options:
+  -h, --help           show this help message and exit
+  --url URL            Any WebUntis page of your school (non-interactive).
+  --search NAME        Find the school by name instead of a URL.
+  --username USERNAME  Your WebUntis username (non-interactive). The password is then read from
+                       stdin.
+  --dir DIR            Where to write config.json and .env (default: /home/user/.config/untis).
+  --force              Overwrite server/school/username of an existing config without asking.
+  --no-verify          Save without testing the login (e.g. for 2FA/SSO accounts).

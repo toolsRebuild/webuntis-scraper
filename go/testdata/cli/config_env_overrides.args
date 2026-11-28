@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "-s",
+    "--today"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "wrong",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "# comment\nexport UNTIS_SERVER=x\nUNTIS_SCHOOL='demo_school'\nUNTIS_USERNAME=erika  # trailing\nUNTIS_PASSWORD=\"s3cret\"\nEMPTY=\nNOVALUE\n",
+      "mode": "0600"
+    }
+  }
+}

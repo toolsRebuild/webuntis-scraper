@@ -1,0 +1,35 @@
+{
+  "id": null,
+  "date": "2026-10-05",
+  "start_time": "07:50",
+  "end_time": "12345",
+  "type": "Vertretung Entfall",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": true,
+  "is_cancelled": true,
+  "subjects": [
+    {
+      "short": "M",
+      "long": null
+    }
+  ],
+  "teachers": [],
+  "classes": [],
+  "rooms": [],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "date": "2026-10-05",
+    "startTime": "07:50",
+    "endTime": 12345,
+    "activityType": "Vertretung Entfall",
+    "code": "",
+    "su": [
+      {
+        "name": "M"
+      }
+    ]
+  }
+}

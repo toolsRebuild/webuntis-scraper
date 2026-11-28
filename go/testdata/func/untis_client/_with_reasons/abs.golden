@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "startDate": 20260915,
+    "endDate": 20260915,
+    "startTime": 800,
+    "endTime": 1240,
+    "createDate": 1757923200000,
+    "lastUpdate": 1757923200000,
+    "createdUser": "TCH1",
+    "reasonId": 2,
+    "reason": "Arzt",
+    "text": "Arzttermin",
+    "interruptions": [],
+    "studentName": "Beispiel Erika",
+    "excuseStatus": null,
+    "isExcused": true,
+    "excuse": {
+      "id": 3,
+      "text": "note from parents",
+      "excuseDate": 20260916,
+      "excuseStatus": "entsch."
+    }
+  },
+  {
+    "id": 2,
+    "startDate": 20260925,
+    "endDate": 20260929,
+    "startTime": 1045,
+    "endTime": 935,
+    "createDate": 1758790800000,
+    "createdUser": "TCH2",
+    "reasonId": 3,
+    "reason": "Krankheit",
+    "text": "Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber.",
+    "isExcused": false,
+    "excuseStatus": "offen",
+    "excuse": null
+  },
+  {
+    "id": 3,
+    "startDate": 20261002,
+    "endDate": 20261002,
+    "startTime": 1330,
+    "endTime": 1510,
+    "createDate": 0,
+    "createdUser": null,
+    "reasonId": 99,
+    "reason": "",
+    "text": "",
+    "isExcused": false,
+    "excuseStatus": "",
+    "excuse": {}
+  },
+  {
+    "id": 4,
+    "startDate": 20261006,
+    "endDate": 20261006,
+    "startTime": 940,
+    "endTime": 1030,
+    "createDate": 1791273000000,
+    "createdUser": "TCH9",
+    "reasonId": 2,
+    "reason": "Arzt",
+    "text": "",
+    "isExcused": true,
+    "excuseStatus": null,
+    "excuse": {
+      "text": ""
+    }
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "interval must be at least 60s, got '0.5'"
+}

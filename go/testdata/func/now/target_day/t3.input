@@ -1,0 +1,15 @@
+{
+  "args": [
+    {
+      "meta": {
+        "window": {
+          "start": "garbage"
+        }
+      }
+    },
+    {
+      "$date": "2026-10-06"
+    }
+  ],
+  "kwargs": {}
+}

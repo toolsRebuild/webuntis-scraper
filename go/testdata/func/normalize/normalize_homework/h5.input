@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "id": 6,
+      "lessonId": 11,
+      "date": 20260601,
+      "dueDate": 20260610,
+      "text": "Old homework from last year",
+      "remark": "",
+      "completed": false,
+      "attachments": [],
+      "lesson": {
+        "subject": "ENG",
+        "lessonType": "Unterricht"
+      },
+      "teacher": {
+        "name": "TCH3"
+      }
+    }
+  ],
+  "kwargs": {}
+}

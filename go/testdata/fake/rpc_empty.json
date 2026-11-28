@@ -1,0 +1,17 @@
+{
+ "extends": "school",
+ "routes": {
+  "GET /WebUntis/api/rest/view/v1/timetable/entries": {
+   "kind": "timetable_entries",
+   "days": []
+  },
+  "RPC getTimetable": {
+   "json": {
+    "error": {
+     "code": -8509,
+     "message": "no right"
+    }
+   }
+  }
+ }
+}

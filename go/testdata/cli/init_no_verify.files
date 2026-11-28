@@ -1,0 +1,41 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "home/conf",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home/conf/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"pa\\\"ss\\\\word\"\n"
+  },
+  {
+    "path": "home/conf/config.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}\n"
+  }
+]

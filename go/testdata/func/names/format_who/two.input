@@ -1,0 +1,17 @@
+{
+  "args": [
+    [
+      [
+        "teacher",
+        "TCH1",
+        "Anna Alpha"
+      ],
+      [
+        "subject",
+        "MATHEMATIK",
+        ""
+      ]
+    ]
+  ],
+  "kwargs": {}
+}

@@ -1,0 +1,6 @@
+{
+  "server": "mese",
+  "school": "htl",
+  "base_url": "https://mese.webuntis.com",
+  "login_url": "https://mese.webuntis.com/WebUntis/?school=htl#/basic/login"
+}

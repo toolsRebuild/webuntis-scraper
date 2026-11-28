@@ -1,0 +1,17 @@
+{
+  "id": 103,
+  "subject": "Raumänderung",
+  "preview": "R205 → R301",
+  "from": "Sekretariat",
+  "date": "2026-10-05T07:00",
+  "read": false,
+  "has_attachments": false,
+  "raw": {
+    "id": 103,
+    "subject": "Raumänderung",
+    "preview": "R205 → R301",
+    "sender": "Sekretariat",
+    "date": "2026-10-05T07:00",
+    "read": false
+  }
+}

@@ -1,0 +1,140 @@
+{
+ "extends": "school",
+ "claims": {
+  "roles": "LEGAL_GUARDIAN",
+  "username": "mama"
+ },
+ "routes": {
+  "GET /WebUntis/api/rest/view/v1/app/data": {
+   "json": {
+    "user": {
+     "person": {
+      "id": 1,
+      "displayName": "Mama Beispiel"
+     },
+     "students": [
+      {
+       "id": 4242,
+       "displayName": "Erika Beispiel"
+      }
+     ]
+    },
+    "currentSchoolYear": {
+     "id": 12,
+     "name": "2026/2027",
+     "dateRange": {
+      "start": "2026-09-07",
+      "end": "2027-07-02"
+     },
+     "timeGrid": {
+      "units": [
+       {
+        "unitOfDay": 9,
+        "startTime": 1510,
+        "endTime": 1600
+       },
+       {
+        "unitOfDay": 8,
+        "startTime": 1420,
+        "endTime": 1510
+       },
+       {
+        "unitOfDay": 7,
+        "startTime": 1330,
+        "endTime": 1420
+       },
+       {
+        "unitOfDay": 6,
+        "startTime": 1235,
+        "endTime": 1325
+       },
+       {
+        "unitOfDay": 5,
+        "startTime": 1140,
+        "endTime": 1230
+       },
+       {
+        "unitOfDay": 4,
+        "startTime": 1045,
+        "endTime": 1135
+       },
+       {
+        "unitOfDay": 3,
+        "startTime": 940,
+        "endTime": 1030
+       },
+       {
+        "unitOfDay": 2,
+        "startTime": 845,
+        "endTime": 935
+       },
+       {
+        "unitOfDay": 1,
+        "startTime": 750,
+        "endTime": 840
+       }
+      ]
+     }
+    },
+    "holidays": [
+     {
+      "id": 1,
+      "name": "Herbst",
+      "longName": "Herbstferien",
+      "start": "2026-10-27T00:00:00",
+      "end": "2026-10-31T23:59:59"
+     },
+     {
+      "id": 2,
+      "name": "NF",
+      "longName": "Nationalfeiertag",
+      "start": "2026-10-26T00:00:00",
+      "end": "2026-10-26T23:59:59"
+     },
+     {
+      "id": 3,
+      "name": "AS",
+      "longName": "Allerseelen",
+      "start": "2026-11-02T00:00:00",
+      "end": "2026-11-02T23:59:59"
+     },
+     {
+      "id": 4,
+      "name": "MH",
+      "longName": "Maria Empfängnis",
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+     },
+     {
+      "id": 5,
+      "name": "WF",
+      "longName": "Weihnachtsferien",
+      "start": "2026-12-24",
+      "end": "2027-01-06"
+     },
+     {
+      "id": 6,
+      "name": "Old",
+      "longName": "Sommerferien 2026",
+      "start": "2026-07-04",
+      "end": "2026-09-06"
+     },
+     {
+      "id": 7,
+      "name": "Broken",
+      "start": "",
+      "end": "2026-05-01"
+     },
+     {
+      "id": 8,
+      "name": "SF",
+      "longName": "",
+      "start": "2027-02-15",
+      "end": "2027-02-08"
+     }
+    ],
+    "isPlayground": false
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "args": [
+    {
+      "$ref": "LESSONS_TT"
+    }
+  ],
+  "kwargs": {}
+}

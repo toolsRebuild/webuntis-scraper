@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "meta": {
+        "school": "demo_school",
+        "server": "x",
+        "user": "Erika Beispiel",
+        "generated_at": "2026-10-06",
+        "window": {
+          "start": "2026-10-05",
+          "end": "2026-10-09"
+        }
+      },
+      "timetable": {
+        "error": "HTTP 500"
+      },
+      "exams": {
+        "error": "x"
+      },
+      "homework": {},
+      "absences": {
+        "error": "a"
+      },
+      "messages": {
+        "error": "m"
+      }
+    }
+  ],
+  "kwargs": {
+    "color": false
+  }
+}

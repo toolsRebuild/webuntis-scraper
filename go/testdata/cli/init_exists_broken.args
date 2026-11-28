@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "init",
+    "--url",
+    "https://x.webuntis.com/WebUntis/?school=demo_school#/basic/login",
+    "--username",
+    "erika",
+    "--force"
+  ],
+  "stdin": "s3cret\n",
+  "files": {
+    "config/untis/config.json": "{broken"
+  }
+}

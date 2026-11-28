@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "must be one of en, de or auto, not 5"
+}

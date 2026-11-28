@@ -1,0 +1,7 @@
+{
+  "code": 4,
+  "out": [
+    "untis init: couldn't reach WebUntis: boom. Nothing was saved."
+  ],
+  "asked": []
+}

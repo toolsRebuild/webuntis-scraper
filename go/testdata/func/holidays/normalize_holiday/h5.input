@@ -1,0 +1,12 @@
+{
+  "args": [
+    {
+      "id": 6,
+      "name": "Old",
+      "longName": "Sommerferien 2026",
+      "start": "2026-07-04",
+      "end": "2026-09-06"
+    }
+  ],
+  "kwargs": {}
+}

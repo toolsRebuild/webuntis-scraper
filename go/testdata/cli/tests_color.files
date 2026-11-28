@@ -1,0 +1,99 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-10-06T10:05:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-10-06\", \"window\": {\"start\": \"2026-10-06\", \"end\": \"2027-07-02\"}}, \"exams\": {\"source\": \"api\", \"start\": \"2026-10-06\", \"end\": \"2027-07-02\", \"exams\": [{\"id\": 1, \"date\": \"2026-09-30\", \"start_time\": \"09:40\", \"end_time\": \"10:30\", \"name\": \"Test 1\", \"type\": \"TEST\", \"text\": \"Kapitel 1-2\", \"grade\": \"2\", \"subjects\": [{\"short\": \"MATH\", \"long\": null}], \"teachers\": [{\"short\": \"TCH1\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R101\", \"long\": null}]}, {\"id\": 2, \"date\": \"2026-10-07\", \"start_time\": \"10:45\", \"end_time\": \"11:35\", \"name\": \"Schularbeit 1\", \"type\": \"SA\", \"text\": \"\", \"grade\": \"\", \"subjects\": [{\"short\": \"MATH\", \"long\": null}], \"teachers\": [{\"short\": \"TCH1\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R101\", \"long\": null}]}, {\"id\": 3, \"date\": \"2026-10-15\", \"start_time\": \"08:45\", \"end_time\": \"09:35\", \"name\": \"Vocabulary test\", \"type\": \"TEST\", \"text\": \"Unit 3\", \"grade\": \"\", \"subjects\": [{\"short\": \"ENG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH3\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R102\", \"long\": null}]}, {\"id\": 4, \"date\": \"2026-11-20\", \"start_time\": \"00:00\", \"end_time\": \"00:00\", \"name\": \"\", \"type\": \"PRES\", \"text\": \"\", \"grade\": \"\", \"subjects\": [{\"short\": \"PROG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH6\", \"long\": null}, {\"short\": \"TCH7\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": []}, {\"id\": 5, \"date\": \"2027-03-10\", \"start_time\": \"07:50\", \"end_time\": \"09:35\", \"name\": \"Schularbeit 2 – Grammatik\", \"type\": \"SA\", \"text\": \"\", \"grade\": \"\", \"subjects\": [{\"short\": \"D\", \"long\": null}], \"teachers\": [{\"short\": \"TCH5\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R101\", \"long\": null}, {\"short\": \"R102\", \"long\": null}]}]}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out/latest.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-10-06\",\n      \"end\": \"2027-07-02\"\n    }\n  },\n  \"exams\": {\n    \"source\": \"api\",\n    \"start\": \"2026-10-06\",\n    \"end\": \"2027-07-02\",\n    \"exams\": [\n      {\n        \"id\": 1,\n        \"date\": \"2026-09-30\",\n        \"start_time\": \"09:40\",\n        \"end_time\": \"10:30\",\n        \"name\": \"Test 1\",\n        \"type\": \"TEST\",\n        \"text\": \"Kapitel 1-2\",\n        \"grade\": \"2\",\n        \"subjects\": [\n          {\n            \"short\": \"MATH\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH1\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R101\",\n            \"long\": null\n          }\n        ]\n      },\n      {\n        \"id\": 2,\n        \"date\": \"2026-10-07\",\n        \"start_time\": \"10:45\",\n        \"end_time\": \"11:35\",\n        \"name\": \"Schularbeit 1\",\n        \"type\": \"SA\",\n        \"text\": \"\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"MATH\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH1\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R101\",\n            \"long\": null\n          }\n        ]\n      },\n      {\n        \"id\": 3,\n        \"date\": \"2026-10-15\",\n        \"start_time\": \"08:45\",\n        \"end_time\": \"09:35\",\n        \"name\": \"Vocabulary test\",\n        \"type\": \"TEST\",\n        \"text\": \"Unit 3\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"ENG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH3\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R102\",\n            \"long\": null\n          }\n        ]\n      },\n      {\n        \"id\": 4,\n        \"date\": \"2026-11-20\",\n        \"start_time\": \"00:00\",\n        \"end_time\": \"00:00\",\n        \"name\": \"\",\n        \"type\": \"PRES\",\n        \"text\": \"\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"PROG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH6\",\n            \"long\": null\n          },\n          {\n            \"short\": \"TCH7\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": []\n      },\n      {\n        \"id\": 5,\n        \"date\": \"2027-03-10\",\n        \"start_time\": \"07:50\",\n        \"end_time\": \"09:35\",\n        \"name\": \"Schularbeit 2 – Grammatik\",\n        \"type\": \"SA\",\n        \"text\": \"\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"D\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH5\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R101\",\n            \"long\": null\n          },\n          {\n            \"short\": \"R102\",\n            \"long\": null\n          }\n        ]\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/out/untis_20261006_100500.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-10-06\",\n      \"end\": \"2027-07-02\"\n    }\n  },\n  \"exams\": {\n    \"source\": \"api\",\n    \"start\": \"2026-10-06\",\n    \"end\": \"2027-07-02\",\n    \"exams\": [\n      {\n        \"id\": 1,\n        \"date\": \"2026-09-30\",\n        \"start_time\": \"09:40\",\n        \"end_time\": \"10:30\",\n        \"name\": \"Test 1\",\n        \"type\": \"TEST\",\n        \"text\": \"Kapitel 1-2\",\n        \"grade\": \"2\",\n        \"subjects\": [\n          {\n            \"short\": \"MATH\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH1\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R101\",\n            \"long\": null\n          }\n        ]\n      },\n      {\n        \"id\": 2,\n        \"date\": \"2026-10-07\",\n        \"start_time\": \"10:45\",\n        \"end_time\": \"11:35\",\n        \"name\": \"Schularbeit 1\",\n        \"type\": \"SA\",\n        \"text\": \"\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"MATH\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH1\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R101\",\n            \"long\": null\n          }\n        ]\n      },\n      {\n        \"id\": 3,\n        \"date\": \"2026-10-15\",\n        \"start_time\": \"08:45\",\n        \"end_time\": \"09:35\",\n        \"name\": \"Vocabulary test\",\n        \"type\": \"TEST\",\n        \"text\": \"Unit 3\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"ENG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH3\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R102\",\n            \"long\": null\n          }\n        ]\n      },\n      {\n        \"id\": 4,\n        \"date\": \"2026-11-20\",\n        \"start_time\": \"00:00\",\n        \"end_time\": \"00:00\",\n        \"name\": \"\",\n        \"type\": \"PRES\",\n        \"text\": \"\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"PROG\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH6\",\n            \"long\": null\n          },\n          {\n            \"short\": \"TCH7\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": []\n      },\n      {\n        \"id\": 5,\n        \"date\": \"2027-03-10\",\n        \"start_time\": \"07:50\",\n        \"end_time\": \"09:35\",\n        \"name\": \"Schularbeit 2 – Grammatik\",\n        \"type\": \"SA\",\n        \"text\": \"\",\n        \"grade\": \"\",\n        \"subjects\": [\n          {\n            \"short\": \"D\",\n            \"long\": null\n          }\n        ],\n        \"teachers\": [\n          {\n            \"short\": \"TCH5\",\n            \"long\": null\n          }\n        ],\n        \"classes\": [\n          {\n            \"short\": \"4AHIF\",\n            \"long\": null\n          }\n        ],\n        \"rooms\": [\n          {\n            \"short\": \"R101\",\n            \"long\": null\n          },\n          {\n            \"short\": \"R102\",\n            \"long\": null\n          }\n        ]\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "code": 3,
+  "out": [
+    "→ server: x   school: a",
+    "Testing login…",
+    "untis init: login failed: WebUntis rejected the username or password. Nothing was saved (for 2FA/SSO accounts add --no-verify)."
+  ],
+  "asked": []
+}

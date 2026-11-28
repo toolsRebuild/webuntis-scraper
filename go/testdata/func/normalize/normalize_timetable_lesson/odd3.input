@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "date": 2026105,
+      "startTime": "",
+      "lstype": "ex",
+      "activityType": "Substitution",
+      "ro": [
+        {
+          "name": "R",
+          "displayname": "Raum"
+        }
+      ]
+    }
+  ],
+  "kwargs": {}
+}

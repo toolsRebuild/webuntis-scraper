@@ -1,0 +1,38 @@
+[
+  {
+    "date": "",
+    "time": "",
+    "subject": "X",
+    "text": "new homework: new homework new homework new homework new homework new home"
+  },
+  {
+    "date": "2026-10-06",
+    "time": "11:40",
+    "subject": "PE",
+    "text": "no longer in the timetable"
+  },
+  {
+    "date": "2026-10-07",
+    "time": "13:30",
+    "subject": "NEW",
+    "text": "new lesson (extra)"
+  },
+  {
+    "date": "2026-10-08",
+    "time": "",
+    "subject": "",
+    "text": "new homework: "
+  },
+  {
+    "date": "2026-10-08",
+    "time": "07:50",
+    "subject": "NET",
+    "text": "new exam"
+  },
+  {
+    "date": "2026-10-08",
+    "time": "15:00",
+    "subject": "OUT",
+    "text": "new lesson"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "id": 9,
+  "date": "2026-09-15",
+  "start_time": "07:50",
+  "end_time": "08:40",
+  "type": "Unterricht",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [
+    {
+      "short": "D",
+      "long": "German"
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH5",
+      "long": "Emil Epsilon"
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": "4AHIF"
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R101",
+      "long": "Room 101"
+    }
+  ],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "id": 9,
+    "date": 20260915,
+    "startTime": 750,
+    "endTime": 840,
+    "kl": [
+      {
+        "id": 1,
+        "name": "4AHIF",
+        "longname": "4AHIF"
+      }
+    ],
+    "te": [
+      {
+        "id": 9,
+        "name": "TCH5",
+        "longname": "Emil Epsilon"
+      }
+    ],
+    "su": [
+      {
+        "id": 3,
+        "name": "D",
+        "longname": "German"
+      }
+    ],
+    "ro": [
+      {
+        "id": 5,
+        "name": "R101",
+        "longname": "Room 101"
+      }
+    ],
+    "activityType": "Unterricht"
+  }
+}

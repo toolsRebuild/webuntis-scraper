@@ -1,0 +1,11 @@
+{
+  "result": [
+    "url",
+    "x.webuntis.com/today"
+  ],
+  "timeouts": [
+    null,
+    0.25
+  ],
+  "written": "\r\u001b[JSchool: \r\u001b[JSchool: x.webuntis.com/today\r\n"
+}

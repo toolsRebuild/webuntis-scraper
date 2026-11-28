@@ -1,0 +1,73 @@
+{
+  "id": 7,
+  "date": "2026-09-14",
+  "start_time": "12:35",
+  "end_time": "13:25",
+  "type": "Unterricht",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [
+    {
+      "short": "PROG",
+      "long": "Programming"
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH6",
+      "long": "Fritz Zeta"
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": "4AHIF"
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R201",
+      "long": "Lab 201"
+    }
+  ],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "id": 7,
+    "date": 20260914,
+    "startTime": 1235,
+    "endTime": 1325,
+    "kl": [
+      {
+        "id": 1,
+        "name": "4AHIF",
+        "longname": "4AHIF"
+      }
+    ],
+    "te": [
+      {
+        "id": 9,
+        "name": "TCH6",
+        "longname": "Fritz Zeta"
+      }
+    ],
+    "su": [
+      {
+        "id": 3,
+        "name": "PROG",
+        "longname": "Programming"
+      }
+    ],
+    "ro": [
+      {
+        "id": 5,
+        "name": "R201",
+        "longname": "Lab 201"
+      }
+    ],
+    "activityType": "Unterricht"
+  }
+}

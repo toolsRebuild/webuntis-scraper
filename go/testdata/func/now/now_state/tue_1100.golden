@@ -1,0 +1,32 @@
+{
+  "day": "2026-10-06",
+  "current": [],
+  "next": [
+    {
+      "start": "11:40",
+      "end": "12:30",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "PE",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "GYM2",
+          "status": "ADDED",
+          "replaces": "GYM"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    }
+  ]
+}

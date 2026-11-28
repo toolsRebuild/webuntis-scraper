@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "$ref": "FULL"
+    }
+  ],
+  "kwargs": {
+    "color": true,
+    "now": {
+      "$datetime": "2000-01-01T12:00:00"
+    },
+    "layout": "table",
+    "width": 100,
+    "lang": "en"
+  }
+}

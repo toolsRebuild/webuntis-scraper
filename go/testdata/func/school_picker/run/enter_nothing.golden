@@ -1,0 +1,13 @@
+{
+  "result": {
+    "$raised": "KeyboardInterrupt"
+  },
+  "timeouts": [
+    null,
+    null,
+    0.25,
+    0.25,
+    null
+  ],
+  "written": "\r\u001b[JSchool: \r\u001b[JSchool: \r\u001b[JSchool: zz\r\u001b[JNo school matches 'zz'\r\nSchool: zz\r\n"
+}

@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "invalid date '12.10.26' (use YYYY-MM-DD or DD.MM.[YYYY])"
+}

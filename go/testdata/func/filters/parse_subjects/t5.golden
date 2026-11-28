@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "expected one or more subjects, e.g. MATH or MATH,ENG"
+}

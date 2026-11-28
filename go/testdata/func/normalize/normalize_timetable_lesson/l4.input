@@ -1,0 +1,40 @@
+{
+  "args": [
+    {
+      "id": 10,
+      "date": 20260915,
+      "startTime": 845,
+      "endTime": 935,
+      "kl": [
+        {
+          "id": 1,
+          "name": "4AHIF",
+          "longname": "4AHIF"
+        }
+      ],
+      "te": [
+        {
+          "id": 9,
+          "name": "TCH3",
+          "longname": "Clara Gamma"
+        }
+      ],
+      "su": [
+        {
+          "id": 3,
+          "name": "ENG",
+          "longname": "English"
+        }
+      ],
+      "ro": [
+        {
+          "id": 5,
+          "name": "R102",
+          "longname": "Room 102"
+        }
+      ],
+      "activityType": "Unterricht"
+    }
+  ],
+  "kwargs": {}
+}

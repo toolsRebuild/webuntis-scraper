@@ -1,0 +1,85 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\",\n  \"write_json\": false\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-10-06T10:05:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-10-06\", \"window\": {\"start\": \"2026-10-06\", \"end\": \"2026-10-06\"}}, \"timetable\": {\"source\": \"rest_v1\", \"start\": \"2026-10-06\", \"end\": \"2026-10-06\", \"own_classes\": [\"4AHIF\"], \"time_grid\": [{\"start\": \"07:50\", \"end\": \"08:40\"}, {\"start\": \"08:45\", \"end\": \"09:35\"}, {\"start\": \"09:40\", \"end\": \"10:30\"}, {\"start\": \"10:45\", \"end\": \"11:35\"}, {\"start\": \"11:40\", \"end\": \"12:30\"}, {\"start\": \"12:35\", \"end\": \"13:25\"}, {\"start\": \"13:30\", \"end\": \"14:20\"}, {\"start\": \"14:20\", \"end\": \"15:10\"}, {\"start\": \"15:10\", \"end\": \"16:00\"}], \"days\": [{\"date\": \"2026-10-06\", \"status\": \"REGULAR\", \"entries\": [{\"start\": \"2026-10-06T07:50\", \"end\": \"2026-10-06T08:40\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"D\", \"long\": \"German\"}], \"teachers\": [{\"short\": \"TCH5\", \"long\": \"Emil Epsilon\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R101\", \"long\": \"Room 101\"}]}, {\"start\": \"2026-10-06T08:45\", \"end\": \"2026-10-06T09:35\", \"status\": \"CANCELLED\", \"is_cancelled\": true, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"ENG\", \"long\": \"English\"}], \"teachers\": [{\"short\": \"TCH3\", \"long\": \"Clara Gamma\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R102\", \"long\": \"Room 102\"}]}, {\"start\": \"2026-10-06T09:40\", \"end\": \"2026-10-06T10:30\", \"status\": \"CHANGED\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": true, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"MATH\", \"long\": \"Mathematics\"}], \"teachers\": [{\"short\": \"TCH9\", \"long\": \"Ida Iota\", \"status\": \"ADDED\", \"replaces\": \"TCH1\", \"replaces_long\": \"Anna Alpha\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R101\", \"long\": \"Room 101\"}]}, {\"start\": \"2026-10-06T10:45\", \"end\": \"2026-10-06T11:35\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": true, \"no_teacher\": false, \"subjects\": [{\"short\": \"ETH\", \"long\": \"Ethics\"}], \"teachers\": [{\"short\": \"TCH5\", \"long\": \"Emil Epsilon\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\", \"status\": \"REMOVED\"}, {\"short\": \"4BHIF\", \"long\": \"4BHIF\"}], \"rooms\": [{\"short\": \"R102\", \"long\": \"Room 102\"}]}, {\"start\": \"2026-10-06T12:35\", \"end\": \"2026-10-06T13:25\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"PE\", \"long\": \"Physical Education\"}], \"teachers\": [{\"short\": \"TCH8\", \"long\": \"Hans Theta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"GYM\", \"long\": \"Gymnasium\"}]}, {\"start\": \"2026-10-06T13:30\", \"end\": \"2026-10-06T14:20\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"PE\", \"long\": \"Physical Education\"}], \"teachers\": [{\"short\": \"TCH8\", \"long\": \"Hans Theta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"GYM\", \"long\": \"Gymnasium\"}]}]}]}, \"exams\": {\"source\": \"api\", \"start\": \"2026-10-06\", \"end\": \"2026-10-06\", \"exams\": [{\"id\": 1, \"date\": \"2026-09-30\", \"start_time\": \"09:40\", \"end_time\": \"10:30\", \"name\": \"Test 1\", \"type\": \"TEST\", \"text\": \"Kapitel 1-2\", \"grade\": \"2\", \"subjects\": [{\"short\": \"MATH\", \"long\": null}], \"teachers\": [{\"short\": \"TCH1\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R101\", \"long\": null}]}, {\"id\": 2, \"date\": \"2026-10-07\", \"start_time\": \"10:45\", \"end_time\": \"11:35\", \"name\": \"Schularbeit 1\", \"type\": \"SA\", \"text\": \"\", \"grade\": \"\", \"subjects\": [{\"short\": \"MATH\", \"long\": null}], \"teachers\": [{\"short\": \"TCH1\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R101\", \"long\": null}]}, {\"id\": 3, \"date\": \"2026-10-15\", \"start_time\": \"08:45\", \"end_time\": \"09:35\", \"name\": \"Vocabulary test\", \"type\": \"TEST\", \"text\": \"Unit 3\", \"grade\": \"\", \"subjects\": [{\"short\": \"ENG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH3\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R102\", \"long\": null}]}, {\"id\": 4, \"date\": \"2026-11-20\", \"start_time\": \"00:00\", \"end_time\": \"00:00\", \"name\": \"\", \"type\": \"PRES\", \"text\": \"\", \"grade\": \"\", \"subjects\": [{\"short\": \"PROG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH6\", \"long\": null}, {\"short\": \"TCH7\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": []}, {\"id\": 5, \"date\": \"2027-03-10\", \"start_time\": \"07:50\", \"end_time\": \"09:35\", \"name\": \"Schularbeit 2 – Grammatik\", \"type\": \"SA\", \"text\": \"\", \"grade\": \"\", \"subjects\": [{\"short\": \"D\", \"long\": null}], \"teachers\": [{\"short\": \"TCH5\", \"long\": null}], \"classes\": [{\"short\": \"4AHIF\", \"long\": null}], \"rooms\": [{\"short\": \"R101\", \"long\": null}, {\"short\": \"R102\", \"long\": null}]}]}, \"homework\": {\"source\": \"api\", \"start\": \"2026-10-06\", \"end\": \"2026-10-06\", \"items\": [{\"id\": 1, \"date\": \"2026-09-29\", \"due_date\": \"2026-10-06\", \"text\": \"Read chapter 3 of the novel and write a summary of about two hundred words; focus on the well-known turning-point and the narrator's role.\\n\\nBring the book!\", \"remark\": \"see   moodle\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"ENG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH3\", \"long\": null}], \"attachments\": [{\"id\": 9, \"name\": \"worksheet.pdf\"}]}, {\"id\": 2, \"date\": \"2026-09-28\", \"due_date\": \"2026-10-01\", \"text\": \"Exercises 4.1–4.7\", \"remark\": \"\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"MATH\", \"long\": null}], \"teachers\": [{\"short\": \"TCH1\", \"long\": null}], \"attachments\": []}, {\"id\": 3, \"date\": \"2026-09-30\", \"due_date\": \"2026-10-14\", \"text\": \"Implement the linked list (push, pop, peek) in C — with tests.\", \"remark\": \"\", \"completed\": true, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"PROG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH6\", \"long\": null}], \"attachments\": []}, {\"id\": 4, \"date\": \"2026-10-05\", \"due_date\": \"2026-10-12\", \"text\": \"Vokabeln Unit 4 lernen 😀\", \"remark\": \"\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"ENG\", \"long\": null}], \"teachers\": [{\"short\": \"TCH3\", \"long\": null}], \"attachments\": [{\"id\": 1}, {\"id\": 2}]}, {\"id\": 5, \"date\": \"2026-10-06\", \"due_date\": \"2026-10-07\", \"text\": \"\", \"remark\": \"Erörterung: Einleitung\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"D\", \"long\": null}], \"teachers\": [{\"short\": \"TCH5\", \"long\": null}], \"attachments\": []}, {\"id\": 6, \"date\": \"2026-06-01\", \"due_date\": \"2026-06-10\", \"text\": \"Old homework from last year\", \"remark\": \"\", \"completed\": false, \"lesson_type\": \"Unterricht\", \"subjects\": [{\"short\": \"MATH\", \"long\": null}], \"teachers\": [{\"short\": \"TCH1\", \"long\": null}], \"attachments\": []}]}, \"absences\": {\"source\": \"api\", \"start\": \"2026-10-06\", \"end\": \"2026-10-06\", \"items\": [{\"id\": 1, \"start_date\": \"2026-09-15\", \"end_date\": \"2026-09-15\", \"start_time\": \"08:00\", \"end_time\": \"12:40\", \"reason\": \"Arzt\", \"text\": \"Arzttermin\", \"is_excused\": true, \"excuse_status\": \"entsch.\", \"excuse_text\": \"note from parents\", \"created_by\": \"TCH1\", \"created_at\": \"2025-09-15T08:00:00\"}, {\"id\": 2, \"start_date\": \"2026-09-25\", \"end_date\": \"2026-09-29\", \"start_time\": \"10:45\", \"end_time\": \"09:35\", \"reason\": \"Krankheit\", \"text\": \"Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber.\", \"is_excused\": false, \"excuse_status\": \"offen\", \"excuse_text\": \"\", \"created_by\": \"TCH2\", \"created_at\": \"2025-09-25T09:00:00\"}, {\"id\": 3, \"start_date\": \"2026-10-02\", \"end_date\": \"2026-10-02\", \"start_time\": \"13:30\", \"end_time\": \"15:10\", \"reason\": \"\", \"text\": \"\", \"is_excused\": false, \"excuse_status\": null, \"excuse_text\": \"\", \"created_by\": null, \"created_at\": null}, {\"id\": 4, \"start_date\": \"2026-10-06\", \"end_date\": \"2026-10-06\", \"start_time\": \"09:40\", \"end_time\": \"10:30\", \"reason\": \"Arzt\", \"text\": \"\", \"is_excused\": true, \"excuse_status\": null, \"excuse_text\": \"\", \"created_by\": \"TCH9\", \"created_at\": \"2026-10-06T07:50:00\"}], \"time_grid\": [{\"start\": \"07:50\", \"end\": \"08:40\"}, {\"start\": \"08:45\", \"end\": \"09:35\"}, {\"start\": \"09:40\", \"end\": \"10:30\"}, {\"start\": \"10:45\", \"end\": \"11:35\"}, {\"start\": \"11:40\", \"end\": \"12:30\"}, {\"start\": \"12:35\", \"end\": \"13:25\"}, {\"start\": \"13:30\", \"end\": \"14:20\"}, {\"start\": \"14:20\", \"end\": \"15:10\"}, {\"start\": \"15:10\", \"end\": \"16:00\"}]}, \"messages\": {\"source\": \"rest_v1\", \"items\": [{\"id\": 101, \"subject\": \"Elternabend\", \"preview\": \"Am Donnerstag …\", \"from\": \"Direktion\", \"date\": \"2026-10-01T08:00\", \"read\": false, \"has_attachments\": true}, {\"id\": 102, \"subject\": \"Schikurs\", \"preview\": \"Anmeldung bis Freitag\", \"from\": \"TCH8\", \"date\": \"2026-09-20T12:30\", \"read\": true, \"has_attachments\": false}, {\"id\": 103, \"subject\": \"Raumänderung\", \"preview\": \"R205 → R301\", \"from\": \"Sekretariat\", \"date\": \"2026-10-05T07:00\", \"read\": false, \"has_attachments\": false}]}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

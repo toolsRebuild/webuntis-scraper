@@ -1,0 +1,11 @@
+{
+  "args": [
+    {
+      "sender": {
+        "name": "N"
+      },
+      "isMessageRead": 1
+    }
+  ],
+  "kwargs": {}
+}

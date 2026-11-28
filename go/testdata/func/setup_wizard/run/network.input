@@ -1,0 +1,18 @@
+{
+  "args": [
+    [
+      "--url",
+      "x.webuntis.com/?school=a",
+      "--username",
+      "u"
+    ],
+    [],
+    "pw\n",
+    {},
+    {
+      "raise": "webuntis",
+      "message": "HTTP 500"
+    }
+  ],
+  "kwargs": {}
+}

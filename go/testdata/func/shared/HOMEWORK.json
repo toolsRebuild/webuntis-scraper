@@ -1,0 +1,106 @@
+{
+  "source": "api",
+  "items": [
+    {
+      "id": 1,
+      "date": "2026-09-29",
+      "due_date": "2026-10-06",
+      "text": "Read chapter three of the novel and write a well-structured summary of about two hundred words.\n\nBring it.",
+      "remark": " see  moodle ",
+      "completed": false,
+      "subjects": [
+        {
+          "short": "ENG",
+          "long": "English"
+        }
+      ],
+      "teachers": [
+        {
+          "short": "TCH3",
+          "long": null
+        }
+      ],
+      "attachments": [
+        {
+          "id": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2026-09-28",
+      "due_date": "2026-10-01",
+      "text": "Exercises 4.1–4.7",
+      "remark": "",
+      "completed": false,
+      "subjects": [
+        {
+          "short": "MATH",
+          "long": null
+        }
+      ],
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": null
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": 3,
+      "date": "2026-09-30",
+      "due_date": "2026-10-14",
+      "text": "Linked list",
+      "remark": "",
+      "completed": true,
+      "subjects": [
+        {
+          "short": "PROG",
+          "long": null
+        }
+      ],
+      "teachers": [],
+      "attachments": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "date": "2026-10-05",
+      "due_date": null,
+      "text": "",
+      "remark": "",
+      "completed": false,
+      "subjects": [],
+      "teachers": [],
+      "attachments": []
+    },
+    {
+      "id": 5,
+      "date": "2026-10-05",
+      "due_date": "2026-10-20",
+      "text": "a-very-long-hyphenated-word-that-goes-on-and-on-and-on-and-on-and-on-and-on xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "remark": "",
+      "completed": false,
+      "subjects": [
+        {
+          "short": "D",
+          "long": null
+        }
+      ],
+      "teachers": [
+        {
+          "short": "TCH5",
+          "long": null
+        }
+      ],
+      "attachments": []
+    }
+  ]
+}

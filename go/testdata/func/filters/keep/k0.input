@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "subjects": [
+        {
+          "short": "MATH",
+          "long": "Mathe"
+        }
+      ]
+    },
+    [
+      "math"
+    ],
+    null
+  ],
+  "kwargs": {}
+}

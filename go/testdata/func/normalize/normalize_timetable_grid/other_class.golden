@@ -1,0 +1,1011 @@
+{
+  "days": [
+    {
+      "date": "2026-10-06",
+      "status": "REGULAR",
+      "entries": [
+        {
+          "start": "2026-10-06T07:50",
+          "end": "2026-10-06T08:40",
+          "status": "REGULAR",
+          "is_cancelled": false,
+          "is_exam": false,
+          "is_substitution": false,
+          "type": "NORMAL_TEACHING_PERIOD",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [
+            {
+              "short": "D",
+              "long": "German"
+            }
+          ],
+          "teachers": [
+            {
+              "short": "TCH5",
+              "long": "Emil Epsilon"
+            }
+          ],
+          "classes": [
+            {
+              "short": "4AHIF",
+              "long": "4AHIF"
+            }
+          ],
+          "rooms": [
+            {
+              "short": "R101",
+              "long": "Room 101"
+            }
+          ],
+          "raw": {
+            "ids": [
+              100600
+            ],
+            "duration": {
+              "start": "2026-10-06T07:50",
+              "end": "2026-10-06T08:40"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH5",
+                  "longName": "Emil Epsilon",
+                  "displayName": "Emil Epsilon",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "D",
+                  "longName": "German",
+                  "displayName": "German",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R101",
+                  "longName": "Room 101",
+                  "displayName": "Room 101",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "start": "2026-10-06T08:45",
+          "end": "2026-10-06T09:35",
+          "status": "CANCELLED",
+          "is_cancelled": true,
+          "is_exam": false,
+          "is_substitution": false,
+          "type": "NORMAL_TEACHING_PERIOD",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [
+            {
+              "short": "ENG",
+              "long": "English"
+            }
+          ],
+          "teachers": [
+            {
+              "short": "TCH3",
+              "long": "Clara Gamma"
+            }
+          ],
+          "classes": [
+            {
+              "short": "4AHIF",
+              "long": "4AHIF"
+            }
+          ],
+          "rooms": [
+            {
+              "short": "R102",
+              "long": "Room 102"
+            }
+          ],
+          "raw": {
+            "ids": [
+              100601
+            ],
+            "duration": {
+              "start": "2026-10-06T08:45",
+              "end": "2026-10-06T09:35"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "CANCELLED",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH3",
+                  "longName": "Clara Gamma",
+                  "displayName": "Clara Gamma",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "ENG",
+                  "longName": "English",
+                  "displayName": "English",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R102",
+                  "longName": "Room 102",
+                  "displayName": "Room 102",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "start": "2026-10-06T09:40",
+          "end": "2026-10-06T10:30",
+          "status": "CHANGED",
+          "is_cancelled": false,
+          "is_exam": false,
+          "is_substitution": true,
+          "type": "NORMAL_TEACHING_PERIOD",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [
+            {
+              "short": "MATH",
+              "long": "Mathematics"
+            }
+          ],
+          "teachers": [
+            {
+              "short": "TCH9",
+              "long": "Ida Iota",
+              "status": "ADDED",
+              "replaces": "TCH1",
+              "replaces_long": "Anna Alpha"
+            }
+          ],
+          "classes": [
+            {
+              "short": "4AHIF",
+              "long": "4AHIF"
+            }
+          ],
+          "rooms": [
+            {
+              "short": "R101",
+              "long": "Room 101"
+            }
+          ],
+          "raw": {
+            "ids": [
+              100602
+            ],
+            "duration": {
+              "start": "2026-10-06T09:40",
+              "end": "2026-10-06T10:30"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "CHANGED",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH9",
+                  "longName": "Ida Iota",
+                  "displayName": "Ida Iota",
+                  "status": "ADDED"
+                },
+                "removed": {
+                  "type": "TEACHER",
+                  "shortName": "TCH1",
+                  "longName": "Anna Alpha",
+                  "displayName": "Anna Alpha",
+                  "status": "REMOVED"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "MATH",
+                  "longName": "Mathematics",
+                  "displayName": "Mathematics",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R101",
+                  "longName": "Room 101",
+                  "displayName": "Room 101",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "start": "2026-10-06T10:45",
+          "end": "2026-10-06T11:35",
+          "status": "REGULAR",
+          "is_cancelled": false,
+          "is_exam": false,
+          "is_substitution": false,
+          "type": "NORMAL_TEACHING_PERIOD",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [
+            {
+              "short": "ETH",
+              "long": "Ethics"
+            }
+          ],
+          "teachers": [
+            {
+              "short": "TCH5",
+              "long": "Emil Epsilon"
+            }
+          ],
+          "classes": [
+            {
+              "short": "4AHIF",
+              "long": "4AHIF",
+              "status": "REMOVED"
+            },
+            {
+              "short": "4BHIF",
+              "long": "4BHIF"
+            }
+          ],
+          "rooms": [
+            {
+              "short": "R102",
+              "long": "Room 102"
+            }
+          ],
+          "raw": {
+            "ids": [
+              100603
+            ],
+            "duration": {
+              "start": "2026-10-06T10:45",
+              "end": "2026-10-06T11:35"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH5",
+                  "longName": "Emil Epsilon",
+                  "displayName": "Emil Epsilon",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "ETH",
+                  "longName": "Ethics",
+                  "displayName": "Ethics",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R102",
+                  "longName": "Room 102",
+                  "displayName": "Room 102",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REMOVED"
+                }
+              },
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4BHIF",
+                  "longName": "4BHIF",
+                  "displayName": "4BHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "start": "2026-10-06T12:35",
+          "end": "2026-10-06T13:25",
+          "status": "REGULAR",
+          "is_cancelled": false,
+          "is_exam": false,
+          "is_substitution": false,
+          "type": "NORMAL_TEACHING_PERIOD",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [
+            {
+              "short": "PE",
+              "long": "Physical Education"
+            }
+          ],
+          "teachers": [
+            {
+              "short": "TCH8",
+              "long": "Hans Theta"
+            }
+          ],
+          "classes": [
+            {
+              "short": "4AHIF",
+              "long": "4AHIF"
+            }
+          ],
+          "rooms": [
+            {
+              "short": "GYM",
+              "long": "Gymnasium"
+            }
+          ],
+          "raw": {
+            "ids": [
+              100605
+            ],
+            "duration": {
+              "start": "2026-10-06T12:35",
+              "end": "2026-10-06T13:25"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH8",
+                  "longName": "Hans Theta",
+                  "displayName": "Hans Theta",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "PE",
+                  "longName": "Physical Education",
+                  "displayName": "Physical Education",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "GYM",
+                  "longName": "Gymnasium",
+                  "displayName": "Gymnasium",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "start": "2026-10-06T13:30",
+          "end": "2026-10-06T14:20",
+          "status": "REGULAR",
+          "is_cancelled": false,
+          "is_exam": false,
+          "is_substitution": false,
+          "type": "NORMAL_TEACHING_PERIOD",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [
+            {
+              "short": "PE",
+              "long": "Physical Education"
+            }
+          ],
+          "teachers": [
+            {
+              "short": "TCH8",
+              "long": "Hans Theta"
+            }
+          ],
+          "classes": [
+            {
+              "short": "4AHIF",
+              "long": "4AHIF"
+            }
+          ],
+          "rooms": [
+            {
+              "short": "GYM",
+              "long": "Gymnasium"
+            }
+          ],
+          "raw": {
+            "ids": [
+              100606
+            ],
+            "duration": {
+              "start": "2026-10-06T13:30",
+              "end": "2026-10-06T14:20"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH8",
+                  "longName": "Hans Theta",
+                  "displayName": "Hans Theta",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "PE",
+                  "longName": "Physical Education",
+                  "displayName": "Physical Education",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "GYM",
+                  "longName": "Gymnasium",
+                  "displayName": "Gymnasium",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "raw": {
+    "days": [
+      {
+        "date": "2026-10-06",
+        "resourceType": "STUDENT",
+        "status": "REGULAR",
+        "dayEntries": [],
+        "gridEntries": [
+          {
+            "ids": [
+              100600
+            ],
+            "duration": {
+              "start": "2026-10-06T07:50",
+              "end": "2026-10-06T08:40"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH5",
+                  "longName": "Emil Epsilon",
+                  "displayName": "Emil Epsilon",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "D",
+                  "longName": "German",
+                  "displayName": "German",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R101",
+                  "longName": "Room 101",
+                  "displayName": "Room 101",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          },
+          {
+            "ids": [
+              100601
+            ],
+            "duration": {
+              "start": "2026-10-06T08:45",
+              "end": "2026-10-06T09:35"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "CANCELLED",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH3",
+                  "longName": "Clara Gamma",
+                  "displayName": "Clara Gamma",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "ENG",
+                  "longName": "English",
+                  "displayName": "English",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R102",
+                  "longName": "Room 102",
+                  "displayName": "Room 102",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          },
+          {
+            "ids": [
+              100602
+            ],
+            "duration": {
+              "start": "2026-10-06T09:40",
+              "end": "2026-10-06T10:30"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "CHANGED",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH9",
+                  "longName": "Ida Iota",
+                  "displayName": "Ida Iota",
+                  "status": "ADDED"
+                },
+                "removed": {
+                  "type": "TEACHER",
+                  "shortName": "TCH1",
+                  "longName": "Anna Alpha",
+                  "displayName": "Anna Alpha",
+                  "status": "REMOVED"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "MATH",
+                  "longName": "Mathematics",
+                  "displayName": "Mathematics",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R101",
+                  "longName": "Room 101",
+                  "displayName": "Room 101",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          },
+          {
+            "ids": [
+              100603
+            ],
+            "duration": {
+              "start": "2026-10-06T10:45",
+              "end": "2026-10-06T11:35"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH5",
+                  "longName": "Emil Epsilon",
+                  "displayName": "Emil Epsilon",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "ETH",
+                  "longName": "Ethics",
+                  "displayName": "Ethics",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R102",
+                  "longName": "Room 102",
+                  "displayName": "Room 102",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REMOVED"
+                }
+              },
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4BHIF",
+                  "longName": "4BHIF",
+                  "displayName": "4BHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          },
+          {
+            "ids": [
+              100605
+            ],
+            "duration": {
+              "start": "2026-10-06T12:35",
+              "end": "2026-10-06T13:25"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH8",
+                  "longName": "Hans Theta",
+                  "displayName": "Hans Theta",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "PE",
+                  "longName": "Physical Education",
+                  "displayName": "Physical Education",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "GYM",
+                  "longName": "Gymnasium",
+                  "displayName": "Gymnasium",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          },
+          {
+            "ids": [
+              100606
+            ],
+            "duration": {
+              "start": "2026-10-06T13:30",
+              "end": "2026-10-06T14:20"
+            },
+            "type": "NORMAL_TEACHING_PERIOD",
+            "status": "REGULAR",
+            "lessonText": "",
+            "lessonInfo": "",
+            "substitutionText": "",
+            "notesAll": "",
+            "position1": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "TCH8",
+                  "longName": "Hans Theta",
+                  "displayName": "Hans Theta",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "PE",
+                  "longName": "Physical Education",
+                  "displayName": "Physical Education",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position3": [
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "GYM",
+                  "longName": "Gymnasium",
+                  "displayName": "Gymnasium",
+                  "status": "REGULAR"
+                }
+              }
+            ],
+            "position4": [
+              {
+                "current": {
+                  "type": "CLASS",
+                  "shortName": "4AHIF",
+                  "longName": "4AHIF",
+                  "displayName": "4AHIF",
+                  "status": "REGULAR"
+                }
+              }
+            ]
+          }
+        ],
+        "backEntries": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "args": [
+    {
+      "date": 20261001,
+      "su": [
+        {
+          "name": "M",
+          "longname": "Mathe"
+        }
+      ],
+      "te": [
+        {
+          "name": "T"
+        }
+      ],
+      "kl": null,
+      "ro": []
+    }
+  ],
+  "kwargs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": null,
+  "start_date": null,
+  "end_date": null,
+  "start_time": "00:00",
+  "end_time": null,
+  "reason": "",
+  "text": "",
+  "is_excused": false,
+  "excuse_status": null,
+  "excuse_text": "",
+  "created_by": null,
+  "created_at": null,
+  "raw": {
+    "createDate": -5,
+    "excuse": null,
+    "isExcused": 0,
+    "startTime": 0
+  }
+}

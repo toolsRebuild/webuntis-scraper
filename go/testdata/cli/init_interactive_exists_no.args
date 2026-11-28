@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "init",
+    "--url",
+    "https://x.webuntis.com/WebUntis/?school=demo_school#/basic/login"
+  ],
+  "stdin": "n\n",
+  "files": {
+    "config/untis/config.json": {
+      "server": "old"
+    }
+  }
+}

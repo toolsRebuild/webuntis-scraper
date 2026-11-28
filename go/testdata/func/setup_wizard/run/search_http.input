@@ -1,0 +1,20 @@
+{
+  "args": [
+    [
+      "--search",
+      "s",
+      "--username",
+      "u"
+    ],
+    [],
+    "",
+    {
+      "s": {
+        "$raise": "http",
+        "message": "boom"
+      }
+    },
+    {}
+  ],
+  "kwargs": {}
+}

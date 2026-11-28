@@ -1,0 +1,85 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-10-06T10:05:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-10-06\", \"window\": {\"start\": \"2026-10-06\", \"end\": \"2026-10-06\"}}, \"timetable\": {\"source\": \"rest_v1\", \"start\": \"2026-10-06\", \"end\": \"2026-10-06\", \"own_classes\": [\"4AHIF\"], \"time_grid\": [{\"start\": \"07:50\", \"end\": \"08:40\"}, {\"start\": \"08:45\", \"end\": \"09:35\"}, {\"start\": \"09:40\", \"end\": \"10:30\"}, {\"start\": \"10:45\", \"end\": \"11:35\"}, {\"start\": \"11:40\", \"end\": \"12:30\"}, {\"start\": \"12:35\", \"end\": \"13:25\"}, {\"start\": \"13:30\", \"end\": \"14:20\"}, {\"start\": \"14:20\", \"end\": \"15:10\"}, {\"start\": \"15:10\", \"end\": \"16:00\"}], \"days\": [{\"date\": \"2026-10-06\", \"status\": \"REGULAR\", \"entries\": [{\"start\": \"2026-10-06T07:50\", \"end\": \"2026-10-06T08:40\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"D\", \"long\": \"German\"}], \"teachers\": [{\"short\": \"TCH5\", \"long\": \"Emil Epsilon\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R101\", \"long\": \"Room 101\"}]}, {\"start\": \"2026-10-06T08:45\", \"end\": \"2026-10-06T09:35\", \"status\": \"CANCELLED\", \"is_cancelled\": true, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"ENG\", \"long\": \"English\"}], \"teachers\": [{\"short\": \"TCH3\", \"long\": \"Clara Gamma\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R102\", \"long\": \"Room 102\"}]}, {\"start\": \"2026-10-06T09:40\", \"end\": \"2026-10-06T10:30\", \"status\": \"CHANGED\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": true, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"MATH\", \"long\": \"Mathematics\"}], \"teachers\": [{\"short\": \"TCH9\", \"long\": \"Ida Iota\", \"status\": \"ADDED\", \"replaces\": \"TCH1\", \"replaces_long\": \"Anna Alpha\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"R101\", \"long\": \"Room 101\"}]}, {\"start\": \"2026-10-06T10:45\", \"end\": \"2026-10-06T11:35\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": true, \"no_teacher\": false, \"subjects\": [{\"short\": \"ETH\", \"long\": \"Ethics\"}], \"teachers\": [{\"short\": \"TCH5\", \"long\": \"Emil Epsilon\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\", \"status\": \"REMOVED\"}, {\"short\": \"4BHIF\", \"long\": \"4BHIF\"}], \"rooms\": [{\"short\": \"R102\", \"long\": \"Room 102\"}]}, {\"start\": \"2026-10-06T12:35\", \"end\": \"2026-10-06T13:25\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"PE\", \"long\": \"Physical Education\"}], \"teachers\": [{\"short\": \"TCH8\", \"long\": \"Hans Theta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"GYM\", \"long\": \"Gymnasium\"}]}, {\"start\": \"2026-10-06T13:30\", \"end\": \"2026-10-06T14:20\", \"status\": \"REGULAR\", \"is_cancelled\": false, \"is_exam\": false, \"is_substitution\": false, \"type\": \"NORMAL_TEACHING_PERIOD\", \"lesson_text\": \"\", \"substitution_text\": \"\", \"info\": \"\", \"notes\": \"\", \"is_event\": false, \"is_removed\": false, \"no_teacher\": false, \"subjects\": [{\"short\": \"PE\", \"long\": \"Physical Education\"}], \"teachers\": [{\"short\": \"TCH8\", \"long\": \"Hans Theta\"}], \"classes\": [{\"short\": \"4AHIF\", \"long\": \"4AHIF\"}], \"rooms\": [{\"short\": \"GYM\", \"long\": \"Gymnasium\"}]}]}]}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

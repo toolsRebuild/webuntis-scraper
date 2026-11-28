@@ -1,0 +1,15 @@
+usage: untis [-h] [-V] [--completion SHELL] [--config CONFIG] [--env ENV] [--no-headless]
+             [--form-login] [--transport {auto,http,browser}] [--clear-session]
+             [--keep-raw | --no-keep-raw] [--json [-]] [--no-json] [--keep N] [--days-back N]
+             [--days-forward N] [--calendar-days | --no-calendar-days] [--today | --tomorrow |
+             --next | --week | --next-week | --date DATE] [--from DAY] [--to DAY]
+             [-s | --short | --no-short] [--start [DAY] | --end [DAY] | --free [DAY]]
+             [--format {text,json,waybar}] [--now | --no-now] [--changes | --no-changes]
+             [--notify | --no-notify] [--live [INTERVAL]] [--idle-empty | --no-idle-empty]
+             [-t | --tests | --no-tests | --exams | --no-exams] [-H | --homework | --no-homework]
+             [-A | --absences | --no-absences] [--holidays | --no-holidays] [--only SUBJ]
+             [--except SUBJ] [--long | --no-long] [--who CODE] [--oneline | --no-oneline]
+             [--table | --no-table] [--color {auto,always,never}] [--lang {en,de}]
+             [--legend | --no-legend] [--offline | --no-offline] [--max-age DURATION]
+             [-v | --verbose | --no-verbose]
+untis: error: unrecognized arguments: -X

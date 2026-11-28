@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "--legend"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "language": "auto",
+      "locale": "de-AT"
+    }
+  }
+}

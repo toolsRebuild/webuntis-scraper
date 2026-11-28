@@ -1,0 +1,18 @@
+{
+  "args": [
+    false
+  ],
+  "kwargs": {
+    "calls": [
+      [
+        "bold",
+        "x"
+      ],
+      [
+        "role",
+        "gone",
+        "y"
+      ]
+    ]
+  }
+}

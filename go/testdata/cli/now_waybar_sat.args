@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "--now",
+    "--format",
+    "waybar"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    }
+  },
+  "now": "2026-10-10T12:00:00"
+}

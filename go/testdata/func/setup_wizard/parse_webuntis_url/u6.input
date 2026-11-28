@@ -1,0 +1,6 @@
+{
+  "args": [
+    "http://a.b.webuntis.com/?school=&school=x"
+  ],
+  "kwargs": {}
+}

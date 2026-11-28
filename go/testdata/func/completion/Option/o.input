@@ -1,0 +1,13 @@
+{
+  "args": [
+    {
+      "flags": [
+        "-s",
+        "--short",
+        "--no-short",
+        "-x-"
+      ]
+    }
+  ],
+  "kwargs": {}
+}

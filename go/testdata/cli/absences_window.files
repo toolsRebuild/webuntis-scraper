@@ -1,0 +1,99 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-10-06T10:05:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-10-06\", \"window\": {\"start\": \"2026-09-01\", \"end\": \"2026-09-30\"}}, \"absences\": {\"source\": \"api\", \"start\": \"2026-09-01\", \"end\": \"2026-09-30\", \"items\": [{\"id\": 1, \"start_date\": \"2026-09-15\", \"end_date\": \"2026-09-15\", \"start_time\": \"08:00\", \"end_time\": \"12:40\", \"reason\": \"Arzt\", \"text\": \"Arzttermin\", \"is_excused\": true, \"excuse_status\": \"entsch.\", \"excuse_text\": \"note from parents\", \"created_by\": \"TCH1\", \"created_at\": \"2025-09-15T08:00:00\"}, {\"id\": 2, \"start_date\": \"2026-09-25\", \"end_date\": \"2026-09-29\", \"start_time\": \"10:45\", \"end_time\": \"09:35\", \"reason\": \"Krankheit\", \"text\": \"Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber.\", \"is_excused\": false, \"excuse_status\": \"offen\", \"excuse_text\": \"\", \"created_by\": \"TCH2\", \"created_at\": \"2025-09-25T09:00:00\"}, {\"id\": 3, \"start_date\": \"2026-10-02\", \"end_date\": \"2026-10-02\", \"start_time\": \"13:30\", \"end_time\": \"15:10\", \"reason\": \"\", \"text\": \"\", \"is_excused\": false, \"excuse_status\": null, \"excuse_text\": \"\", \"created_by\": null, \"created_at\": null}, {\"id\": 4, \"start_date\": \"2026-10-06\", \"end_date\": \"2026-10-06\", \"start_time\": \"09:40\", \"end_time\": \"10:30\", \"reason\": \"Arzt\", \"text\": \"\", \"is_excused\": true, \"excuse_status\": null, \"excuse_text\": \"\", \"created_by\": \"TCH9\", \"created_at\": \"2026-10-06T07:50:00\"}], \"time_grid\": [{\"start\": \"07:50\", \"end\": \"08:40\"}, {\"start\": \"08:45\", \"end\": \"09:35\"}, {\"start\": \"09:40\", \"end\": \"10:30\"}, {\"start\": \"10:45\", \"end\": \"11:35\"}, {\"start\": \"11:40\", \"end\": \"12:30\"}, {\"start\": \"12:35\", \"end\": \"13:25\"}, {\"start\": \"13:30\", \"end\": \"14:20\"}, {\"start\": \"14:20\", \"end\": \"15:10\"}, {\"start\": \"15:10\", \"end\": \"16:00\"}]}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out/latest.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-09-01\",\n      \"end\": \"2026-09-30\"\n    }\n  },\n  \"absences\": {\n    \"source\": \"api\",\n    \"start\": \"2026-09-01\",\n    \"end\": \"2026-09-30\",\n    \"items\": [\n      {\n        \"id\": 1,\n        \"start_date\": \"2026-09-15\",\n        \"end_date\": \"2026-09-15\",\n        \"start_time\": \"08:00\",\n        \"end_time\": \"12:40\",\n        \"reason\": \"Arzt\",\n        \"text\": \"Arzttermin\",\n        \"is_excused\": true,\n        \"excuse_status\": \"entsch.\",\n        \"excuse_text\": \"note from parents\",\n        \"created_by\": \"TCH1\",\n        \"created_at\": \"2025-09-15T08:00:00\"\n      },\n      {\n        \"id\": 2,\n        \"start_date\": \"2026-09-25\",\n        \"end_date\": \"2026-09-29\",\n        \"start_time\": \"10:45\",\n        \"end_time\": \"09:35\",\n        \"reason\": \"Krankheit\",\n        \"text\": \"Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber.\",\n        \"is_excused\": false,\n        \"excuse_status\": \"offen\",\n        \"excuse_text\": \"\",\n        \"created_by\": \"TCH2\",\n        \"created_at\": \"2025-09-25T09:00:00\"\n      },\n      {\n        \"id\": 3,\n        \"start_date\": \"2026-10-02\",\n        \"end_date\": \"2026-10-02\",\n        \"start_time\": \"13:30\",\n        \"end_time\": \"15:10\",\n        \"reason\": \"\",\n        \"text\": \"\",\n        \"is_excused\": false,\n        \"excuse_status\": null,\n        \"excuse_text\": \"\",\n        \"created_by\": null,\n        \"created_at\": null\n      },\n      {\n        \"id\": 4,\n        \"start_date\": \"2026-10-06\",\n        \"end_date\": \"2026-10-06\",\n        \"start_time\": \"09:40\",\n        \"end_time\": \"10:30\",\n        \"reason\": \"Arzt\",\n        \"text\": \"\",\n        \"is_excused\": true,\n        \"excuse_status\": null,\n        \"excuse_text\": \"\",\n        \"created_by\": \"TCH9\",\n        \"created_at\": \"2026-10-06T07:50:00\"\n      }\n    ],\n    \"time_grid\": [\n      {\n        \"start\": \"07:50\",\n        \"end\": \"08:40\"\n      },\n      {\n        \"start\": \"08:45\",\n        \"end\": \"09:35\"\n      },\n      {\n        \"start\": \"09:40\",\n        \"end\": \"10:30\"\n      },\n      {\n        \"start\": \"10:45\",\n        \"end\": \"11:35\"\n      },\n      {\n        \"start\": \"11:40\",\n        \"end\": \"12:30\"\n      },\n      {\n        \"start\": \"12:35\",\n        \"end\": \"13:25\"\n      },\n      {\n        \"start\": \"13:30\",\n        \"end\": \"14:20\"\n      },\n      {\n        \"start\": \"14:20\",\n        \"end\": \"15:10\"\n      },\n      {\n        \"start\": \"15:10\",\n        \"end\": \"16:00\"\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/out/untis_20261006_100500.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-09-01\",\n      \"end\": \"2026-09-30\"\n    }\n  },\n  \"absences\": {\n    \"source\": \"api\",\n    \"start\": \"2026-09-01\",\n    \"end\": \"2026-09-30\",\n    \"items\": [\n      {\n        \"id\": 1,\n        \"start_date\": \"2026-09-15\",\n        \"end_date\": \"2026-09-15\",\n        \"start_time\": \"08:00\",\n        \"end_time\": \"12:40\",\n        \"reason\": \"Arzt\",\n        \"text\": \"Arzttermin\",\n        \"is_excused\": true,\n        \"excuse_status\": \"entsch.\",\n        \"excuse_text\": \"note from parents\",\n        \"created_by\": \"TCH1\",\n        \"created_at\": \"2025-09-15T08:00:00\"\n      },\n      {\n        \"id\": 2,\n        \"start_date\": \"2026-09-25\",\n        \"end_date\": \"2026-09-29\",\n        \"start_time\": \"10:45\",\n        \"end_time\": \"09:35\",\n        \"reason\": \"Krankheit\",\n        \"text\": \"Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber.\",\n        \"is_excused\": false,\n        \"excuse_status\": \"offen\",\n        \"excuse_text\": \"\",\n        \"created_by\": \"TCH2\",\n        \"created_at\": \"2025-09-25T09:00:00\"\n      },\n      {\n        \"id\": 3,\n        \"start_date\": \"2026-10-02\",\n        \"end_date\": \"2026-10-02\",\n        \"start_time\": \"13:30\",\n        \"end_time\": \"15:10\",\n        \"reason\": \"\",\n        \"text\": \"\",\n        \"is_excused\": false,\n        \"excuse_status\": null,\n        \"excuse_text\": \"\",\n        \"created_by\": null,\n        \"created_at\": null\n      },\n      {\n        \"id\": 4,\n        \"start_date\": \"2026-10-06\",\n        \"end_date\": \"2026-10-06\",\n        \"start_time\": \"09:40\",\n        \"end_time\": \"10:30\",\n        \"reason\": \"Arzt\",\n        \"text\": \"\",\n        \"is_excused\": true,\n        \"excuse_status\": null,\n        \"excuse_text\": \"\",\n        \"created_by\": \"TCH9\",\n        \"created_at\": \"2026-10-06T07:50:00\"\n      }\n    ],\n    \"time_grid\": [\n      {\n        \"start\": \"07:50\",\n        \"end\": \"08:40\"\n      },\n      {\n        \"start\": \"08:45\",\n        \"end\": \"09:35\"\n      },\n      {\n        \"start\": \"09:40\",\n        \"end\": \"10:30\"\n      },\n      {\n        \"start\": \"10:45\",\n        \"end\": \"11:35\"\n      },\n      {\n        \"start\": \"11:40\",\n        \"end\": \"12:30\"\n      },\n      {\n        \"start\": \"12:35\",\n        \"end\": \"13:25\"\n      },\n      {\n        \"start\": \"13:30\",\n        \"end\": \"14:20\"\n      },\n      {\n        \"start\": \"14:20\",\n        \"end\": \"15:10\"\n      },\n      {\n        \"start\": \"15:10\",\n        \"end\": \"16:00\"\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

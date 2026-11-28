@@ -1,0 +1,35 @@
+{
+  "id": null,
+  "date": "2026105",
+  "start_time": null,
+  "end_time": null,
+  "type": "Substitution",
+  "code": "",
+  "is_exam": true,
+  "is_substitution": true,
+  "is_cancelled": false,
+  "subjects": [],
+  "teachers": [],
+  "classes": [],
+  "rooms": [
+    {
+      "short": "R",
+      "long": "Raum"
+    }
+  ],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "date": 2026105,
+    "startTime": "",
+    "lstype": "ex",
+    "activityType": "Substitution",
+    "ro": [
+      {
+        "name": "R",
+        "displayname": "Raum"
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "args": [
+    [
+      "--url",
+      "x.webuntis.com",
+      "--username",
+      "u"
+    ],
+    [],
+    "pw\n",
+    {
+      "x": [
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s0",
+          "displayName": "School 0"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s1",
+          "displayName": "School 1"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s2",
+          "displayName": "School 2"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s3",
+          "displayName": "School 3"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s4",
+          "displayName": "School 4"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s5",
+          "displayName": "School 5"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s6",
+          "displayName": "School 6"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s7",
+          "displayName": "School 7"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s8",
+          "displayName": "School 8"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s9",
+          "displayName": "School 9"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s10",
+          "displayName": "School 10"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s11",
+          "displayName": "School 11"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s12",
+          "displayName": "School 12"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s13",
+          "displayName": "School 13"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s14",
+          "displayName": "School 14"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s15",
+          "displayName": "School 15"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s16",
+          "displayName": "School 16"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s17",
+          "displayName": "School 17"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s18",
+          "displayName": "School 18"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s19",
+          "displayName": "School 19"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s20",
+          "displayName": "School 20"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s21",
+          "displayName": "School 21"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s22",
+          "displayName": "School 22"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s23",
+          "displayName": "School 23"
+        },
+        {
+          "server": "x.webuntis.com",
+          "loginName": "s24",
+          "displayName": "School 24"
+        }
+      ]
+    },
+    {}
+  ],
+  "kwargs": {}
+}

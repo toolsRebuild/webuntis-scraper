@@ -1,0 +1,40 @@
+{
+  "args": [
+    {
+      "id": 7,
+      "date": 20260914,
+      "startTime": 1235,
+      "endTime": 1325,
+      "kl": [
+        {
+          "id": 1,
+          "name": "4AHIF",
+          "longname": "4AHIF"
+        }
+      ],
+      "te": [
+        {
+          "id": 9,
+          "name": "TCH6",
+          "longname": "Fritz Zeta"
+        }
+      ],
+      "su": [
+        {
+          "id": 3,
+          "name": "PROG",
+          "longname": "Programming"
+        }
+      ],
+      "ro": [
+        {
+          "id": 5,
+          "name": "R201",
+          "longname": "Lab 201"
+        }
+      ],
+      "activityType": "Unterricht"
+    }
+  ],
+  "kwargs": {}
+}

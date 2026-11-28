@@ -1,0 +1,194 @@
+[
+  [
+    {},
+    {
+      "$error": "CacheMiss",
+      "message": "cached data has only 2 school days in the next 14 days"
+    }
+  ],
+  [
+    {
+      "days_forward": 0
+    },
+    [
+      {
+        "$date": "2026-10-06"
+      },
+      {
+        "$date": "2026-10-06"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "days_forward": 2,
+      "days_back": 1
+    },
+    [
+      {
+        "$date": "2026-10-05"
+      },
+      {
+        "$date": "2026-10-08"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "days_forward": 30
+    },
+    {
+      "$error": "CacheMiss",
+      "message": "cached data has only 2 school days in the next 14 days"
+    }
+  ],
+  [
+    {
+      "calendar_days": true,
+      "days_forward": 3
+    },
+    [
+      {
+        "$date": "2026-10-06"
+      },
+      {
+        "$date": "2026-10-09"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "start_date": {
+        "$date": "2026-10-07"
+      }
+    },
+    [
+      {
+        "$date": "2026-10-07"
+      },
+      {
+        "$date": "2026-10-07"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "start_date": {
+        "$date": "2026-10-07"
+      },
+      "end_date": {
+        "$date": "2026-10-09"
+      }
+    },
+    [
+      {
+        "$date": "2026-10-07"
+      },
+      {
+        "$date": "2026-10-09"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "until_school_year_end": true
+    },
+    [
+      {
+        "$date": "2026-10-06"
+      },
+      {
+        "$date": "2026-10-20"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "until_school_year_end": true,
+      "from_school_year_start": true
+    },
+    [
+      {
+        "$date": "2026-10-01"
+      },
+      {
+        "$date": "2026-10-20"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "pick_day": "tomorrow"
+    },
+    [
+      {
+        "$date": "2026-10-07"
+      },
+      {
+        "$date": "2026-10-07"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "pick_day": "next"
+    },
+    [
+      {
+        "$date": "2026-10-06"
+      },
+      {
+        "$date": "2026-10-06"
+      },
+      ""
+    ]
+  ],
+  [
+    {
+      "pick_day": "other"
+    },
+    [
+      {
+        "$date": "2026-10-06"
+      },
+      {
+        "$date": "2026-10-06"
+      },
+      ""
+    ]
+  ],
+  [
+    "late",
+    [
+      {
+        "$date": "2026-10-07"
+      },
+      {
+        "$date": "2026-10-07"
+      },
+      "next school day"
+    ]
+  ],
+  [
+    "tomorrow",
+    {
+      "$error": "CacheMiss",
+      "message": "no school day after 07.10. in the cached data"
+    }
+  ],
+  [
+    "next",
+    {
+      "$error": "CacheMiss",
+      "message": "no school day after 06.10. in the cached data"
+    }
+  ]
+]

@@ -1,0 +1,6 @@
+{
+  "argv": [
+    "init"
+  ],
+  "stdin": "https://x.webuntis.com/WebUntis/?school=demo_school#/basic/login\n"
+}

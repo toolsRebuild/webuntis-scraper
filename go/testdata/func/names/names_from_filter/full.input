@@ -1,0 +1,85 @@
+{
+  "args": [
+    {
+      "rooms": [
+        {
+          "room": {
+            "id": 1,
+            "shortName": "R101",
+            "longName": "Room 101"
+          }
+        },
+        {
+          "room": {
+            "id": 2,
+            "shortName": "R205",
+            "displayName": "Room 205"
+          }
+        },
+        {
+          "room": {
+            "id": 3,
+            "shortName": "AULA",
+            "longName": "Festsaal"
+          }
+        },
+        "junk"
+      ],
+      "classes": [
+        {
+          "class": {
+            "id": 1,
+            "shortName": "4AHIF",
+            "longName": "4. Jahrgang Informatik"
+          },
+          "classTeacher1": {
+            "shortName": "TCH1",
+            "longName": "Anna Alpha"
+          },
+          "classTeacher2": {
+            "shortName": "TCH10",
+            "displayName": "Kurt Kappa"
+          }
+        },
+        {
+          "class": {
+            "id": 2,
+            "shortName": "4BHIF",
+            "longName": ""
+          }
+        }
+      ],
+      "subjects": [
+        {
+          "subject": {
+            "shortName": "M",
+            "longName": "Mathe"
+          }
+        },
+        {
+          "subject": {
+            "shortName": "M",
+            "longName": ""
+          }
+        },
+        {
+          "subject": {
+            "shortName": " E ",
+            "displayName": " English "
+          }
+        }
+      ],
+      "teachers": [
+        {
+          "teacher": {
+            "shortName": "TCH1"
+          }
+        },
+        {
+          "teacher": null
+        }
+      ]
+    }
+  ],
+  "kwargs": {}
+}

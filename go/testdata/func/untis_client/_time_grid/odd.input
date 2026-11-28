@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "currentSchoolYear": {
+        "timeGrid": {
+          "units": [
+            {
+              "startTime": 1000,
+              "endTime": 1050
+            },
+            {
+              "startTime": 5,
+              "endTime": null
+            },
+            {
+              "endTime": 100
+            },
+            {
+              "startTime": 0,
+              "endTime": 50
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "kwargs": {}
+}

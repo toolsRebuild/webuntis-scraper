@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "id": 5,
+      "examType": "SA",
+      "name": "Schularbeit 2 – Grammatik",
+      "examDate": 20270310,
+      "startTime": 750,
+      "endTime": 935,
+      "subject": "D",
+      "teachers": [
+        "TCH5"
+      ],
+      "rooms": [
+        "R101",
+        "R102"
+      ],
+      "studentClass": [
+        "4AHIF"
+      ],
+      "text": "",
+      "grade": ""
+    }
+  ],
+  "kwargs": {}
+}

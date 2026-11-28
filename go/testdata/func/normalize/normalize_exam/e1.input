@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "id": 2,
+      "examType": "SA",
+      "name": "Schularbeit 1",
+      "examDate": 20261007,
+      "startTime": 1045,
+      "endTime": 1135,
+      "subject": "MATH",
+      "teachers": [
+        "TCH1"
+      ],
+      "rooms": [
+        "R101"
+      ],
+      "studentClass": [
+        "4AHIF"
+      ],
+      "text": "",
+      "grade": ""
+    }
+  ],
+  "kwargs": {}
+}

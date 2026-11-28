@@ -1,0 +1,12 @@
+{
+  "args": [
+    {
+      "id": 5,
+      "name": "WF",
+      "longName": "Weihnachtsferien",
+      "start": "2026-12-24",
+      "end": "2027-01-06"
+    }
+  ],
+  "kwargs": {}
+}

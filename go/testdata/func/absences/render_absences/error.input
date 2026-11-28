@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "meta": {
+        "school": "demo_school",
+        "server": "x",
+        "user": "Erika Beispiel",
+        "generated_at": "2026-10-06",
+        "window": {
+          "start": "2026-10-05",
+          "end": "2026-10-09"
+        }
+      },
+      "absences": {
+        "error": "x"
+      }
+    }
+  ],
+  "kwargs": {
+    "color": true,
+    "today": {
+      "$date": "2026-10-06"
+    },
+    "width": 100
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "-s",
+    "--today",
+    "--config",
+    "$ROOT/home/c.json",
+    "--env",
+    "$ROOT/home/e.env"
+  ],
+  "files": {
+    "home/c.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika",
+      "days_forward": "x",
+      "headless": "no",
+      "unknown_key": 1,
+      "pretty_json": "0"
+    },
+    "home/e.env": "UNTIS_PASSWORD=s3cret\n"
+  }
+}

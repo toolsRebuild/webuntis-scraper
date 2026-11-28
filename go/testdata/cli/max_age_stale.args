@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "-s",
+    "--today",
+    "--max-age",
+    "10m"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    }
+  },
+  "prepare": [
+    {
+      "argv": [
+        "--week"
+      ],
+      "now": "2026-10-06T08:30:00"
+    }
+  ]
+}

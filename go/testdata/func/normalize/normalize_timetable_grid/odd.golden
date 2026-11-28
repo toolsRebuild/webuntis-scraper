@@ -1,0 +1,221 @@
+{
+  "days": [
+    {
+      "date": "2026-10-05",
+      "status": null,
+      "entries": [
+        {
+          "start": "",
+          "end": "",
+          "status": "CANCEL",
+          "is_cancelled": true,
+          "is_exam": false,
+          "is_substitution": false,
+          "type": "",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": true,
+          "no_teacher": false,
+          "subjects": [
+            {
+              "short": "M",
+              "long": "Mathe"
+            }
+          ],
+          "teachers": [],
+          "classes": [
+            {
+              "short": "4A",
+              "long": null,
+              "status": "REMOVED"
+            }
+          ],
+          "rooms": [
+            {
+              "short": "R",
+              "long": null,
+              "status": "ADDED",
+              "replaces": "Q"
+            }
+          ],
+          "raw": {
+            "status": "CANCEL",
+            "position1": null,
+            "position3": [
+              {
+                "removed": {
+                  "type": "CLASS",
+                  "shortName": "4A",
+                  "status": "REMOVED"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "STUDENT_GROUP",
+                  "shortName": "g"
+                }
+              },
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "M",
+                  "displayName": "Mathe",
+                  "status": "REGULAR"
+                }
+              },
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R",
+                  "status": "ADDED"
+                },
+                "removed": {
+                  "type": "ROOM",
+                  "shortName": "Q"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "start": "",
+          "end": "",
+          "status": null,
+          "is_cancelled": false,
+          "is_exam": true,
+          "is_substitution": false,
+          "type": "EXAM",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [],
+          "teachers": [],
+          "classes": [],
+          "rooms": [],
+          "raw": {
+            "duration": {},
+            "type": "EXAM",
+            "position5": [],
+            "position6": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "T",
+                  "longName": "TT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "start": "",
+          "end": "",
+          "status": null,
+          "is_cancelled": false,
+          "is_exam": false,
+          "is_substitution": false,
+          "type": "",
+          "lesson_text": "",
+          "substitution_text": "",
+          "info": "",
+          "notes": "",
+          "is_event": false,
+          "is_removed": false,
+          "no_teacher": false,
+          "subjects": [],
+          "teachers": [],
+          "classes": [],
+          "rooms": [],
+          "raw": {}
+        }
+      ]
+    },
+    {
+      "date": null,
+      "status": null,
+      "entries": []
+    },
+    {
+      "date": null,
+      "status": null,
+      "entries": []
+    }
+  ],
+  "raw": {
+    "days": [
+      {
+        "date": "2026-10-05",
+        "gridEntries": [
+          {
+            "status": "CANCEL",
+            "position1": null,
+            "position3": [
+              {
+                "removed": {
+                  "type": "CLASS",
+                  "shortName": "4A",
+                  "status": "REMOVED"
+                }
+              }
+            ],
+            "position2": [
+              {
+                "current": {
+                  "type": "STUDENT_GROUP",
+                  "shortName": "g"
+                }
+              },
+              {
+                "current": {
+                  "type": "SUBJECT",
+                  "shortName": "M",
+                  "displayName": "Mathe",
+                  "status": "REGULAR"
+                }
+              },
+              {
+                "current": {
+                  "type": "ROOM",
+                  "shortName": "R",
+                  "status": "ADDED"
+                },
+                "removed": {
+                  "type": "ROOM",
+                  "shortName": "Q"
+                }
+              }
+            ]
+          },
+          {
+            "duration": {},
+            "type": "EXAM",
+            "position5": [],
+            "position6": [
+              {
+                "current": {
+                  "type": "TEACHER",
+                  "shortName": "T",
+                  "longName": "TT"
+                }
+              }
+            ]
+          },
+          {}
+        ]
+      },
+      {
+        "gridEntries": null
+      },
+      {}
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "args": [
+    "Print a script, e.g. untis --x. More text here."
+  ],
+  "kwargs": {}
+}

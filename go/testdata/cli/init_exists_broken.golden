@@ -1,0 +1,4 @@
+→ server: x   school: demo_school
+Testing login…
+✓ logged in (Erika Beispiel, student)
+untis init: $ROOT/config/untis/config.json isn't valid JSON; fix or remove it first

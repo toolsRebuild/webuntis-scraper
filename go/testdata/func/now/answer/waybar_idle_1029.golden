@@ -1,0 +1,24 @@
+[
+  "{\"text\": \"MATH R101 · 1m\", \"tooltip\": \"now   MATH  TCH1  R101   until 10:30 (1 min)   exam\\nnext  PE  TCH1  GYM2 (for GYM)   11:40–12:30\", \"class\": \"exam\"}",
+  {
+    "now": {
+      "subject": "MATH",
+      "teachers": "TCH1",
+      "rooms": "R101",
+      "start": "09:40",
+      "end": "10:30",
+      "status": "exam",
+      "minutes_left": 1
+    },
+    "next": {
+      "subject": "PE",
+      "teachers": "TCH1",
+      "rooms": "GYM2 (for GYM)",
+      "start": "11:40",
+      "end": "12:30",
+      "status": "",
+      "date": "2026-10-06",
+      "starts_in": 71
+    }
+  }
+]

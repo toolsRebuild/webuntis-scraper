@@ -1,0 +1,20 @@
+{
+  "args": [
+    [
+      {
+        "server": "x.webuntis.com",
+        "loginName": "a"
+      },
+      {
+        "server": "X.WEBUNTIS.COM",
+        "loginName": "b"
+      },
+      {
+        "server": null
+      },
+      {}
+    ],
+    "x"
+  ],
+  "kwargs": {}
+}

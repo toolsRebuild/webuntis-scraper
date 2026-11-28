@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "school": "demo_school",
+    "server": "x",
+    "user": "Erika Beispiel",
+    "generated_at": "2026-10-06",
+    "window": {
+      "start": "2026-10-01",
+      "end": "2026-10-06"
+    },
+    "cached_at": "x"
+  },
+  "timetable": {
+    "source": "rest_v1",
+    "start": "2026-10-01",
+    "end": "2026-10-06",
+    "own_classes": [
+      "4AHIF"
+    ],
+    "time_grid": [
+      {
+        "start": "07:50",
+        "end": "08:40"
+      },
+      {
+        "start": "08:45",
+        "end": "09:35"
+      },
+      {
+        "start": "09:40",
+        "end": "10:30"
+      },
+      {
+        "start": "10:45",
+        "end": "11:35"
+      },
+      {
+        "start": "11:40",
+        "end": "12:30"
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-10-05",
+        "status": "REGULAR",
+        "entries": [
+          {
+            "start": "2026-10-05T07:50",
+            "end": "2026-10-05T08:40",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "MATH",
+                "long": "Math"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-05T08:45",
+            "end": "2026-10-05T09:35",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "MATH",
+                "long": "Math"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-05T09:40",
+            "end": "2026-10-05T10:30",
+            "status": "CHANGED",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "ENG",
+                "long": "Eng"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH4",
+                "status": "ADDED",
+                "replaces": "TCH3",
+                "replaces_long": "Teacher Three",
+                "long": "Teacher Four"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "Vertretung",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-05T10:45",
+            "end": "2026-10-05T11:35",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "GEO",
+                "long": "Geo"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "Karten",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          }
+        ]
+      },
+      {
+        "date": "2026-10-06",
+        "status": "REGULAR",
+        "entries": [
+          {
+            "start": "2026-10-06T07:50",
+            "end": "2026-10-06T08:40",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "NET",
+                "long": "Net"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R201",
+                "long": "Room R201"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-06T07:50",
+            "end": "2026-10-06T08:40",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "PROG",
+                "long": "Prog"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH2",
+                "long": "Teacher TCH2"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R202",
+                "long": "Room R202"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-06T08:45",
+            "end": "2026-10-06T09:35",
+            "status": "CANCELLED",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "GEO",
+                "long": "Geo"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": true,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-06T09:40",
+            "end": "2026-10-06T10:30",
+            "status": "EXAM",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "MATH",
+                "long": "Math"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": true,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-06T10:45",
+            "end": "2026-10-06T11:35",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "ETH",
+                "long": "Eth"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": true,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-06T11:40",
+            "end": "2026-10-06T12:30",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "PE",
+                "long": "Pe"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "GYM2",
+                "status": "ADDED",
+                "replaces": "GYM"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          }
+        ]
+      }
+    ]
+  },
+  "exams": {
+    "source": "api",
+    "exams": [
+      {
+        "id": 1,
+        "date": "2026-10-01",
+        "start_time": "07:50",
+        "end_time": "08:40",
+        "name": "Test 1",
+        "type": "TEST",
+        "text": "",
+        "grade": "1",
+        "subjects": [
+          {
+            "short": "MATH",
+            "long": null
+          }
+        ],
+        "teachers": [
+          {
+            "short": "TCH1",
+            "long": null
+          }
+        ],
+        "classes": [],
+        "rooms": [
+          {
+            "short": "R101",
+            "long": null
+          }
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "source": "api",
+    "items": [
+      {
+        "id": 1,
+        "date": "2026-09-29",
+        "due_date": "2026-10-06",
+        "text": "Read chapter three of the novel and write a well-structured summary of about two hundred words.\n\nBring it.",
+        "remark": " see  moodle ",
+        "completed": false,
+        "subjects": [
+          {
+            "short": "ENG",
+            "long": "English"
+          }
+        ],
+        "teachers": [
+          {
+            "short": "TCH3",
+            "long": null
+          }
+        ],
+        "attachments": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "date": "2026-09-28",
+        "due_date": "2026-10-01",
+        "text": "Exercises 4.1–4.7",
+        "remark": "",
+        "completed": false,
+        "subjects": [
+          {
+            "short": "MATH",
+            "long": null
+          }
+        ],
+        "teachers": [
+          {
+            "short": "TCH1",
+            "long": null
+          }
+        ],
+        "attachments": []
+      },
+      {
+        "id": 4,
+        "date": "2026-10-05",
+        "due_date": null,
+        "text": "",
+        "remark": "",
+        "completed": false,
+        "subjects": [],
+        "teachers": [],
+        "attachments": []
+      }
+    ]
+  },
+  "absences": {
+    "source": "api",
+    "start": "2026-09-07",
+    "end": "2027-07-02",
+    "time_grid": [
+      {
+        "start": "07:50",
+        "end": "08:40"
+      },
+      {
+        "start": "08:45",
+        "end": "09:35"
+      },
+      {
+        "start": "09:40",
+        "end": "10:30"
+      },
+      {
+        "start": "10:45",
+        "end": "11:35"
+      },
+      {
+        "start": "11:40",
+        "end": "12:30"
+      }
+    ],
+    "items": [
+      {
+        "id": 3,
+        "start_date": "2026-10-03",
+        "end_date": "2026-10-03",
+        "start_time": null,
+        "end_time": null,
+        "reason": "",
+        "text": "",
+        "is_excused": false,
+        "excuse_status": null,
+        "excuse_text": ""
+      },
+      {
+        "id": 4,
+        "start_date": "2026-10-06",
+        "end_date": null,
+        "start_time": "09:40",
+        "end_time": "",
+        "reason": "",
+        "text": "",
+        "is_excused": false,
+        "excuse_status": "  ",
+        "excuse_text": "x"
+      }
+    ]
+  },
+  "messages": {
+    "source": "rest_v1",
+    "items": [
+      {
+        "id": 1,
+        "read": false
+      },
+      {
+        "id": 2,
+        "read": true
+      },
+      {
+        "id": 3,
+        "read": false
+      }
+    ]
+  }
+}

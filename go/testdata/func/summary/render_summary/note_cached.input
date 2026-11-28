@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "meta": {
+        "user": "U",
+        "school": "S",
+        "window": {
+          "start": "2026-10-06",
+          "end": "2026-10-06",
+          "note": "next school day"
+        },
+        "cached_at": "2026-10-06T10:04:30"
+      },
+      "timetable": {
+        "$ref": "TT"
+      }
+    }
+  ],
+  "kwargs": {
+    "color": true,
+    "now": {
+      "$datetime": "2026-10-06T10:05:00"
+    }
+  }
+}

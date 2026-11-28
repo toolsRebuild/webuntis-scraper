@@ -1,0 +1,10 @@
+{
+  "args": [
+    "auto",
+    true,
+    {
+      "NO_COLOR": ""
+    }
+  ],
+  "kwargs": {}
+}

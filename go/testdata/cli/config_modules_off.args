@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "-s",
+    "--today"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika",
+      "scrape_exams": false,
+      "scrape_homework": "off",
+      "scrape_absences": 0,
+      "scrape_messages": "no",
+      "scrape_holidays": true
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    }
+  }
+}

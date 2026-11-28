@@ -1,0 +1,48 @@
+{
+  "argv": [
+    "-s",
+    "--today"
+  ],
+  "scenario": "expired",
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    },
+    "data/untis/sessions/storage_state.json": {
+      "cookies": [
+        {
+          "name": "JSESSIONID",
+          "value": "auth-old",
+          "domain": "x.webuntis.com",
+          "path": "/WebUntis",
+          "expires": -1,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "Lax"
+        },
+        {
+          "name": "gone",
+          "value": "1",
+          "domain": "x.webuntis.com",
+          "path": "/",
+          "expires": 1.0,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "Lax"
+        }
+      ],
+      "origins": [
+        {
+          "origin": "https://x.webuntis.com",
+          "localStorage": []
+        }
+      ]
+    }
+  }
+}

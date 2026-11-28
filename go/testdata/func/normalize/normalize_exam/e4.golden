@@ -1,0 +1,59 @@
+{
+  "id": 5,
+  "date": "2027-03-10",
+  "start_time": "07:50",
+  "end_time": "09:35",
+  "name": "Schularbeit 2 – Grammatik",
+  "type": "SA",
+  "text": "",
+  "grade": "",
+  "subjects": [
+    {
+      "short": "D",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH5",
+      "long": null
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": null
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R101",
+      "long": null
+    },
+    {
+      "short": "R102",
+      "long": null
+    }
+  ],
+  "raw": {
+    "id": 5,
+    "examType": "SA",
+    "name": "Schularbeit 2 – Grammatik",
+    "examDate": 20270310,
+    "startTime": 750,
+    "endTime": 935,
+    "subject": "D",
+    "teachers": [
+      "TCH5"
+    ],
+    "rooms": [
+      "R101",
+      "R102"
+    ],
+    "studentClass": [
+      "4AHIF"
+    ],
+    "text": "",
+    "grade": ""
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "code": 4,
+  "out": [
+    "→ server: x   school: a",
+    "Testing login…",
+    "untis init: couldn't reach WebUntis: HTTP 500. Nothing was saved."
+  ],
+  "asked": []
+}

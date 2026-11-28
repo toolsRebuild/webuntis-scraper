@@ -1,0 +1,9 @@
+{
+  "args": [
+    "due {day}",
+    "de"
+  ],
+  "kwargs": {
+    "day": "Mo"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "code": 2,
+  "out": [
+    "untis init: unexpected server in the search result: 'nope'"
+  ],
+  "asked": []
+}

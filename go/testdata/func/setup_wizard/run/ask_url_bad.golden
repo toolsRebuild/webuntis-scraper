@@ -1,0 +1,9 @@
+{
+  "code": 2,
+  "out": [
+    "untis init: not a WebUntis school URL: 'nope' (expected https://<server>.webuntis.com/…)"
+  ],
+  "asked": [
+    "Paste any WebUntis URL of your school: "
+  ]
+}

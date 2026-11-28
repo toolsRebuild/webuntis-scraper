@@ -1,0 +1,11 @@
+Legend
+  regular     MATH   TCH1             R101
+  cancelled   GEO    TCH2             R101             cancelled
+  removed     ETH    TCH5             R102             removed
+  substitute  ENG    TCH4 (for TCH3)  R101             changed
+  new room    PROG   TCH6             R205 (for R101)  changed
+  no teacher  NET    ~TCH7~           R103             no teacher
+  exam        MATH   TCH1             R101             exam
+  event       ★ EVENT  TCH8, TCH9  event
+  now         ▶ the running lesson, dimmed = already over
+  absent      [MATH] in --table: a lesson you were absent from

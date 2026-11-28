@@ -1,0 +1,2 @@
+→ server: x   school: demo_school
+Saved to $ROOT/home/conf/ (config.json, .env with mode 600). Try: untis -s --today

@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "date": "2026-10-05",
+      "startTime": "07:50",
+      "endTime": 12345,
+      "activityType": "Vertretung Entfall",
+      "code": "",
+      "su": [
+        {
+          "name": "M"
+        }
+      ]
+    }
+  ],
+  "kwargs": {}
+}

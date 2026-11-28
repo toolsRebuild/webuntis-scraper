@@ -1,0 +1,1 @@
+untis: config error: server and school must be set in $ROOT/config/untis/config.json or $ROOT/config/untis/.env (see config.example.json)

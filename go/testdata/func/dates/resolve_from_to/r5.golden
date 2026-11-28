@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "--to (01.10.2026) is before --from (12.10.2026)"
+}

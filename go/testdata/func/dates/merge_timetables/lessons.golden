@@ -1,0 +1,91 @@
+{
+  "source": "jsonrpc",
+  "lessons": [
+    {
+      "id": 1,
+      "date": "2026-10-05",
+      "start_time": "07:50",
+      "end_time": "08:40",
+      "type": "Unterricht",
+      "code": "",
+      "is_exam": false,
+      "is_substitution": false,
+      "is_cancelled": false,
+      "subjects": [
+        {
+          "short": "MATH",
+          "long": "Mathematik"
+        }
+      ],
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": null
+        }
+      ],
+      "classes": [],
+      "rooms": [
+        {
+          "short": "R1",
+          "long": null
+        }
+      ],
+      "info": "",
+      "text": "",
+      "substitution_text": ""
+    },
+    {
+      "id": 2,
+      "date": "2026-10-05",
+      "start_time": "08:45",
+      "end_time": "09:35",
+      "type": "Unterricht",
+      "code": "cancelled",
+      "is_exam": false,
+      "is_substitution": false,
+      "is_cancelled": true,
+      "subjects": [
+        {
+          "short": "ENG",
+          "long": null
+        }
+      ],
+      "teachers": [],
+      "classes": [],
+      "rooms": [],
+      "info": "",
+      "text": "lstext",
+      "substitution_text": ""
+    },
+    {
+      "id": 3,
+      "date": "2026-10-06",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "type": "Klausur",
+      "code": "irregular",
+      "is_exam": true,
+      "is_substitution": true,
+      "is_cancelled": false,
+      "subjects": [
+        {
+          "short": "D",
+          "long": null
+        }
+      ],
+      "teachers": [
+        {
+          "short": "TCH2",
+          "long": null
+        }
+      ],
+      "classes": [],
+      "rooms": [],
+      "info": "",
+      "text": "",
+      "substitution_text": "Supplierung"
+    }
+  ],
+  "start": "2026-10-05",
+  "end": "2026-10-06"
+}

@@ -1,0 +1,76 @@
+{
+  "args": [
+    {
+      "days": [
+        {
+          "date": "2026-10-05",
+          "gridEntries": [
+            {
+              "status": "CANCEL",
+              "position1": null,
+              "position3": [
+                {
+                  "removed": {
+                    "type": "CLASS",
+                    "shortName": "4A",
+                    "status": "REMOVED"
+                  }
+                }
+              ],
+              "position2": [
+                {
+                  "current": {
+                    "type": "STUDENT_GROUP",
+                    "shortName": "g"
+                  }
+                },
+                {
+                  "current": {
+                    "type": "SUBJECT",
+                    "shortName": "M",
+                    "displayName": "Mathe",
+                    "status": "REGULAR"
+                  }
+                },
+                {
+                  "current": {
+                    "type": "ROOM",
+                    "shortName": "R",
+                    "status": "ADDED"
+                  },
+                  "removed": {
+                    "type": "ROOM",
+                    "shortName": "Q"
+                  }
+                }
+              ]
+            },
+            {
+              "duration": {},
+              "type": "EXAM",
+              "position5": [],
+              "position6": [
+                {
+                  "current": {
+                    "type": "TEACHER",
+                    "shortName": "T",
+                    "longName": "TT"
+                  }
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "gridEntries": null
+        },
+        {}
+      ]
+    },
+    {
+      "$set": []
+    }
+  ],
+  "kwargs": {}
+}

@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "id": 3,
+      "examType": "TEST",
+      "name": "Vocabulary test",
+      "examDate": 20261015,
+      "startTime": 845,
+      "endTime": 935,
+      "subject": "ENG",
+      "teachers": [
+        "TCH3"
+      ],
+      "rooms": [
+        "R102"
+      ],
+      "studentClass": [
+        "4AHIF"
+      ],
+      "text": "Unit 3",
+      "grade": ""
+    }
+  ],
+  "kwargs": {}
+}

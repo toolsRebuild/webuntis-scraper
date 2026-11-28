@@ -1,0 +1,82 @@
+{
+  "day": "2026-10-06",
+  "current": [
+    {
+      "start": "07:50",
+      "end": "08:40",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "NET",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R201",
+          "long": "Room R201"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "07:50",
+      "end": "08:40",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "PROG",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH2",
+          "long": "Teacher TCH2"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R202",
+          "long": "Room R202"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    }
+  ],
+  "next": [
+    {
+      "start": "09:40",
+      "end": "10:30",
+      "status": "EXAM",
+      "is_cancelled": false,
+      "is_exam": true,
+      "subject": "MATH",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "extends": "school",
+ "routes": {
+  "GET /WebUntis/api/rest/view/v1/app/data": {
+   "json": {
+    "user": {
+     "person": {
+      "id": 4242
+     }
+    }
+   }
+  },
+  "GET /WebUntis/api/rest/view/v1/timetable/entries": {
+   "kind": "timetable_entries",
+   "days": []
+  },
+  "RPC getTimetable": {
+   "kind": "rpc_timetable",
+   "lessons": []
+  },
+  "GET /WebUntis/api/exams": {
+   "json": {
+    "data": {}
+   }
+  },
+  "GET /WebUntis/api/homeworks/lessons": {
+   "json": {}
+  },
+  "GET /WebUntis/api/classreg/absences/students": {
+   "json": {
+    "data": {}
+   }
+  },
+  "GET /WebUntis/api/rest/view/v1/messages": {
+   "json": {}
+  }
+ }
+}

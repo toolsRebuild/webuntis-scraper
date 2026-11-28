@@ -1,0 +1,7 @@
+{
+  "code": 2,
+  "out": [
+    "untis init: couldn't tell which school on x.webuntis.com you mean (25 found); paste the login page URL (with ?school=) or use --search NAME"
+  ],
+  "asked": []
+}

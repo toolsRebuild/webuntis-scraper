@@ -1,0 +1,16 @@
+[
+  "{\"text\": \"next: 09:40 MATH\", \"tooltip\": \"next  MATH  TCH1  R101   09:40–10:30   exam\", \"class\": \"idle\"}",
+  {
+    "now": null,
+    "next": {
+      "subject": "MATH",
+      "teachers": "TCH1",
+      "rooms": "R101",
+      "start": "09:40",
+      "end": "10:30",
+      "status": "exam",
+      "date": "2026-10-06",
+      "starts_in": 60
+    }
+  }
+]

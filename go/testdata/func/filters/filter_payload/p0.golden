@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "school": "demo_school",
+    "server": "x",
+    "user": "Erika Beispiel",
+    "generated_at": "2026-10-06",
+    "window": {
+      "start": "2026-10-05",
+      "end": "2026-10-09"
+    }
+  },
+  "timetable": {
+    "source": "rest_v1",
+    "start": "2026-10-05",
+    "end": "2026-10-09",
+    "own_classes": [
+      "4AHIF"
+    ],
+    "time_grid": [
+      {
+        "start": "07:50",
+        "end": "08:40"
+      },
+      {
+        "start": "08:45",
+        "end": "09:35"
+      },
+      {
+        "start": "09:40",
+        "end": "10:30"
+      },
+      {
+        "start": "10:45",
+        "end": "11:35"
+      },
+      {
+        "start": "11:40",
+        "end": "12:30"
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-10-05",
+        "status": "REGULAR",
+        "entries": [
+          {
+            "start": "2026-10-05T07:50",
+            "end": "2026-10-05T08:40",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "MATH",
+                "long": "Math"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          },
+          {
+            "start": "2026-10-05T08:45",
+            "end": "2026-10-05T09:35",
+            "status": "REGULAR",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "MATH",
+                "long": "Math"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": false,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          }
+        ]
+      },
+      {
+        "date": "2026-10-06",
+        "status": "REGULAR",
+        "entries": [
+          {
+            "start": "2026-10-06T09:40",
+            "end": "2026-10-06T10:30",
+            "status": "EXAM",
+            "type": "NORMAL_TEACHING_PERIOD",
+            "subjects": [
+              {
+                "short": "MATH",
+                "long": "Math"
+              }
+            ],
+            "teachers": [
+              {
+                "short": "TCH1",
+                "long": "Teacher TCH1"
+              }
+            ],
+            "rooms": [
+              {
+                "short": "R101",
+                "long": "Room R101"
+              }
+            ],
+            "info": "",
+            "lesson_text": "",
+            "substitution_text": "",
+            "notes": "",
+            "is_cancelled": false,
+            "is_exam": true,
+            "is_event": false,
+            "is_removed": false,
+            "no_teacher": false
+          }
+        ]
+      },
+      {
+        "date": "2026-10-07",
+        "status": "REGULAR",
+        "entries": []
+      },
+      {
+        "date": "2026-10-08",
+        "status": "REGULAR",
+        "entries": []
+      },
+      {
+        "date": "2026-10-10",
+        "status": "REGULAR",
+        "entries": []
+      }
+    ]
+  },
+  "exams": {
+    "source": "api",
+    "exams": [
+      {
+        "id": 1,
+        "date": "2026-10-01",
+        "start_time": "07:50",
+        "end_time": "08:40",
+        "name": "Test 1",
+        "type": "TEST",
+        "text": "",
+        "grade": "1",
+        "subjects": [
+          {
+            "short": "MATH",
+            "long": null
+          }
+        ],
+        "teachers": [
+          {
+            "short": "TCH1",
+            "long": null
+          }
+        ],
+        "classes": [],
+        "rooms": [
+          {
+            "short": "R101",
+            "long": null
+          }
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "source": "api",
+    "items": [
+      {
+        "id": 2,
+        "date": "2026-09-28",
+        "due_date": "2026-10-01",
+        "text": "Exercises 4.1–4.7",
+        "remark": "",
+        "completed": false,
+        "subjects": [
+          {
+            "short": "MATH",
+            "long": null
+          }
+        ],
+        "teachers": [
+          {
+            "short": "TCH1",
+            "long": null
+          }
+        ],
+        "attachments": []
+      }
+    ]
+  },
+  "absences": {
+    "source": "api",
+    "start": "2026-09-07",
+    "end": "2027-07-02",
+    "time_grid": [
+      {
+        "start": "07:50",
+        "end": "08:40"
+      },
+      {
+        "start": "08:45",
+        "end": "09:35"
+      },
+      {
+        "start": "09:40",
+        "end": "10:30"
+      },
+      {
+        "start": "10:45",
+        "end": "11:35"
+      },
+      {
+        "start": "11:40",
+        "end": "12:30"
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "start_date": "2026-09-15",
+        "end_date": "2026-09-15",
+        "start_time": "08:00",
+        "end_time": "10:40",
+        "reason": "Arzt",
+        "text": "Arzttermin",
+        "is_excused": true,
+        "excuse_status": "entsch.",
+        "excuse_text": "note from parents"
+      },
+      {
+        "id": 2,
+        "start_date": "2026-09-25",
+        "end_date": "2026-09-29",
+        "start_time": "10:45",
+        "end_time": "09:35",
+        "reason": "Krankheit",
+        "text": "Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber, insgesamt eine lange Zeit.",
+        "is_excused": false,
+        "excuse_status": "offen",
+        "excuse_text": ""
+      },
+      {
+        "id": 3,
+        "start_date": "2026-10-03",
+        "end_date": "2026-10-03",
+        "start_time": null,
+        "end_time": null,
+        "reason": "",
+        "text": "",
+        "is_excused": false,
+        "excuse_status": null,
+        "excuse_text": ""
+      },
+      {
+        "id": 4,
+        "start_date": "2026-10-06",
+        "end_date": null,
+        "start_time": "09:40",
+        "end_time": "",
+        "reason": "",
+        "text": "",
+        "is_excused": false,
+        "excuse_status": "  ",
+        "excuse_text": "x"
+      }
+    ]
+  },
+  "messages": {
+    "source": "rest_v1",
+    "items": [
+      {
+        "id": 1,
+        "read": false
+      },
+      {
+        "id": 2,
+        "read": true
+      },
+      {
+        "id": 3,
+        "read": false
+      }
+    ]
+  }
+}

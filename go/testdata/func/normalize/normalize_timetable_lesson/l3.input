@@ -1,0 +1,40 @@
+{
+  "args": [
+    {
+      "id": 9,
+      "date": 20260915,
+      "startTime": 750,
+      "endTime": 840,
+      "kl": [
+        {
+          "id": 1,
+          "name": "4AHIF",
+          "longname": "4AHIF"
+        }
+      ],
+      "te": [
+        {
+          "id": 9,
+          "name": "TCH5",
+          "longname": "Emil Epsilon"
+        }
+      ],
+      "su": [
+        {
+          "id": 3,
+          "name": "D",
+          "longname": "German"
+        }
+      ],
+      "ro": [
+        {
+          "id": 5,
+          "name": "R101",
+          "longname": "Room 101"
+        }
+      ],
+      "activityType": "Unterricht"
+    }
+  ],
+  "kwargs": {}
+}

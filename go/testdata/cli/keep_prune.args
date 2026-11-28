@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "--today",
+    "--keep",
+    "2"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    },
+    "data/untis/out/untis_20260101_000000.json": "{}",
+    "data/untis/out/untis_20260102_000000.json": "{}",
+    "data/untis/out/untis_20260103_000000.json": "{}",
+    "data/untis/out/untis_20260104_000000.json": "{}"
+  }
+}

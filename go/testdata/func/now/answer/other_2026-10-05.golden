@@ -1,0 +1,15 @@
+[
+  "next  MATH  TCH1  R101   Mon 05.10. 07:50–08:40",
+  {
+    "now": null,
+    "next": {
+      "subject": "MATH",
+      "teachers": "TCH1",
+      "rooms": "R101",
+      "start": "07:50",
+      "end": "08:40",
+      "status": "",
+      "date": "2026-10-05"
+    }
+  }
+]

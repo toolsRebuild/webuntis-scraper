@@ -1,0 +1,9 @@
+{
+ "extends": "school",
+ "routes": {
+  "GET /WebUntis/api/rest/view/v1/app/data": {
+   "kind": "connect_error",
+   "message": "All connection attempts failed"
+  }
+ }
+}

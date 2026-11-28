@@ -1,0 +1,13 @@
+{
+  "id": null,
+  "date": null,
+  "due_date": null,
+  "text": "",
+  "remark": "",
+  "completed": false,
+  "lesson_type": null,
+  "subjects": [],
+  "teachers": [],
+  "attachments": [],
+  "raw": {}
+}

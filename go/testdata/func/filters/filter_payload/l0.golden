@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "school": "demo_school",
+    "server": "x",
+    "user": "Erika Beispiel",
+    "generated_at": "2026-10-06",
+    "window": {
+      "start": "2026-10-05",
+      "end": "2026-10-09"
+    }
+  },
+  "timetable": {
+    "source": "jsonrpc",
+    "start": "2026-10-05",
+    "end": "2026-10-06",
+    "lessons": [
+      {
+        "id": 1,
+        "date": "2026-10-05",
+        "start_time": "07:50",
+        "end_time": "08:40",
+        "type": "Unterricht",
+        "code": "",
+        "is_exam": false,
+        "is_substitution": false,
+        "is_cancelled": false,
+        "subjects": [
+          {
+            "short": "MATH",
+            "long": "Mathematik"
+          }
+        ],
+        "teachers": [
+          {
+            "short": "TCH1",
+            "long": null
+          }
+        ],
+        "classes": [],
+        "rooms": [
+          {
+            "short": "R1",
+            "long": null
+          }
+        ],
+        "info": "",
+        "text": "",
+        "substitution_text": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 102,
+  "subject": "Schikurs",
+  "preview": "Anmeldung bis Freitag",
+  "from": "TCH8",
+  "date": "2026-09-20T12:30",
+  "read": true,
+  "has_attachments": false,
+  "raw": {
+    "id": 102,
+    "subject": "Schikurs",
+    "contentPreview": "Anmeldung bis Freitag",
+    "sender": {
+      "name": "TCH8"
+    },
+    "sentDateTime": "2026-09-20T12:30",
+    "isMessageRead": true,
+    "hasAttachments": false
+  }
+}

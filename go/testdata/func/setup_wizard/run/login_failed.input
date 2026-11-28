@@ -1,0 +1,18 @@
+{
+  "args": [
+    [
+      "--url",
+      "x.webuntis.com/?school=a",
+      "--username",
+      "u"
+    ],
+    [],
+    "pw\n",
+    {},
+    {
+      "raise": "login",
+      "message": "WebUntis rejected the username or password."
+    }
+  ],
+  "kwargs": {}
+}

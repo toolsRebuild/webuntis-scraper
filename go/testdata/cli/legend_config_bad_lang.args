@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "--legend"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "language": "xx"
+    }
+  }
+}

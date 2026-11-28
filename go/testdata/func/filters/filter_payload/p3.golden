@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "school": "demo_school",
+    "server": "x",
+    "user": "Erika Beispiel",
+    "generated_at": "2026-10-06",
+    "window": {
+      "start": "2026-10-05",
+      "end": "2026-10-09"
+    }
+  },
+  "timetable": {
+    "source": "rest_v1",
+    "start": "2026-10-05",
+    "end": "2026-10-09",
+    "own_classes": [
+      "4AHIF"
+    ],
+    "time_grid": [
+      {
+        "start": "07:50",
+        "end": "08:40"
+      },
+      {
+        "start": "08:45",
+        "end": "09:35"
+      },
+      {
+        "start": "09:40",
+        "end": "10:30"
+      },
+      {
+        "start": "10:45",
+        "end": "11:35"
+      },
+      {
+        "start": "11:40",
+        "end": "12:30"
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-10-05",
+        "status": "REGULAR",
+        "entries": []
+      },
+      {
+        "date": "2026-10-06",
+        "status": "REGULAR",
+        "entries": []
+      },
+      {
+        "date": "2026-10-07",
+        "status": "REGULAR",
+        "entries": []
+      },
+      {
+        "date": "2026-10-08",
+        "status": "REGULAR",
+        "entries": []
+      },
+      {
+        "date": "2026-10-10",
+        "status": "REGULAR",
+        "entries": []
+      }
+    ]
+  },
+  "exams": {
+    "source": "api",
+    "exams": [
+      {
+        "id": 2,
+        "date": "2026-10-07",
+        "start_time": "09:40",
+        "end_time": "10:30",
+        "name": "",
+        "type": "SA",
+        "text": "",
+        "grade": "",
+        "subjects": [
+          {
+            "short": "ENG",
+            "long": "English"
+          }
+        ],
+        "teachers": [],
+        "classes": [],
+        "rooms": []
+      }
+    ]
+  },
+  "homework": {
+    "source": "api",
+    "items": [
+      {
+        "id": 1,
+        "date": "2026-09-29",
+        "due_date": "2026-10-06",
+        "text": "Read chapter three of the novel and write a well-structured summary of about two hundred words.\n\nBring it.",
+        "remark": " see  moodle ",
+        "completed": false,
+        "subjects": [
+          {
+            "short": "ENG",
+            "long": "English"
+          }
+        ],
+        "teachers": [
+          {
+            "short": "TCH3",
+            "long": null
+          }
+        ],
+        "attachments": [
+          {
+            "id": 1
+          }
+        ]
+      }
+    ]
+  },
+  "absences": {
+    "source": "api",
+    "start": "2026-09-07",
+    "end": "2027-07-02",
+    "time_grid": [
+      {
+        "start": "07:50",
+        "end": "08:40"
+      },
+      {
+        "start": "08:45",
+        "end": "09:35"
+      },
+      {
+        "start": "09:40",
+        "end": "10:30"
+      },
+      {
+        "start": "10:45",
+        "end": "11:35"
+      },
+      {
+        "start": "11:40",
+        "end": "12:30"
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "start_date": "2026-09-15",
+        "end_date": "2026-09-15",
+        "start_time": "08:00",
+        "end_time": "10:40",
+        "reason": "Arzt",
+        "text": "Arzttermin",
+        "is_excused": true,
+        "excuse_status": "entsch.",
+        "excuse_text": "note from parents"
+      },
+      {
+        "id": 2,
+        "start_date": "2026-09-25",
+        "end_date": "2026-09-29",
+        "start_time": "10:45",
+        "end_time": "09:35",
+        "reason": "Krankheit",
+        "text": "Grippe, mehrere Tage zu Hause geblieben und dann noch einen Tag länger wegen Fieber, insgesamt eine lange Zeit.",
+        "is_excused": false,
+        "excuse_status": "offen",
+        "excuse_text": ""
+      },
+      {
+        "id": 3,
+        "start_date": "2026-10-03",
+        "end_date": "2026-10-03",
+        "start_time": null,
+        "end_time": null,
+        "reason": "",
+        "text": "",
+        "is_excused": false,
+        "excuse_status": null,
+        "excuse_text": ""
+      },
+      {
+        "id": 4,
+        "start_date": "2026-10-06",
+        "end_date": null,
+        "start_time": "09:40",
+        "end_time": "",
+        "reason": "",
+        "text": "",
+        "is_excused": false,
+        "excuse_status": "  ",
+        "excuse_text": "x"
+      }
+    ]
+  },
+  "messages": {
+    "source": "rest_v1",
+    "items": [
+      {
+        "id": 1,
+        "read": false
+      },
+      {
+        "id": 2,
+        "read": true
+      },
+      {
+        "id": 3,
+        "read": false
+      }
+    ]
+  }
+}

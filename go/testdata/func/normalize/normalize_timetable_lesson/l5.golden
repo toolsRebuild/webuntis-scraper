@@ -1,0 +1,73 @@
+{
+  "id": 11,
+  "date": "2026-09-15",
+  "start_time": "09:40",
+  "end_time": "10:30",
+  "type": "Unterricht",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [
+    {
+      "short": "MATH",
+      "long": "Mathematics"
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH1",
+      "long": "Anna Alpha"
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": "4AHIF"
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R101",
+      "long": "Room 101"
+    }
+  ],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "id": 11,
+    "date": 20260915,
+    "startTime": 940,
+    "endTime": 1030,
+    "kl": [
+      {
+        "id": 1,
+        "name": "4AHIF",
+        "longname": "4AHIF"
+      }
+    ],
+    "te": [
+      {
+        "id": 9,
+        "name": "TCH1",
+        "longname": "Anna Alpha"
+      }
+    ],
+    "su": [
+      {
+        "id": 3,
+        "name": "MATH",
+        "longname": "Mathematics"
+      }
+    ],
+    "ro": [
+      {
+        "id": 5,
+        "name": "R101",
+        "longname": "Room 101"
+      }
+    ],
+    "activityType": "Unterricht"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$dict": [
+    [
+      [
+        "subject",
+        "MATH"
+      ],
+      "Mathematik"
+    ],
+    [
+      [
+        "teacher",
+        "TCH1"
+      ],
+      ""
+    ],
+    [
+      [
+        "room",
+        "R1"
+      ],
+      ""
+    ],
+    [
+      [
+        "subject",
+        "ENG"
+      ],
+      ""
+    ],
+    [
+      [
+        "subject",
+        "D"
+      ],
+      ""
+    ],
+    [
+      [
+        "teacher",
+        "TCH2"
+      ],
+      ""
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "args": [
+    [
+      "--search",
+      "s"
+    ],
+    [],
+    "",
+    {
+      "s": {
+        "$raise": "setup",
+        "message": "school search failed: x"
+      }
+    },
+    {}
+  ],
+  "kwargs": {}
+}

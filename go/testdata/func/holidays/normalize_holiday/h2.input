@@ -1,0 +1,12 @@
+{
+  "args": [
+    {
+      "id": 3,
+      "name": "AS",
+      "longName": "Allerseelen",
+      "start": "2026-11-02T00:00:00",
+      "end": "2026-11-02T23:59:59"
+    }
+  ],
+  "kwargs": {}
+}

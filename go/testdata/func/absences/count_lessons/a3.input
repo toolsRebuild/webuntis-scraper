@@ -1,0 +1,39 @@
+{
+  "args": [
+    {
+      "id": 4,
+      "start_date": "2026-10-06",
+      "end_date": null,
+      "start_time": "09:40",
+      "end_time": "",
+      "reason": "",
+      "text": "",
+      "is_excused": false,
+      "excuse_status": "  ",
+      "excuse_text": "x"
+    },
+    [
+      {
+        "start": "07:50",
+        "end": "08:40"
+      },
+      {
+        "start": "08:45",
+        "end": "09:35"
+      },
+      {
+        "start": "09:40",
+        "end": "10:30"
+      },
+      {
+        "start": "10:45",
+        "end": "11:35"
+      },
+      {
+        "start": "11:40",
+        "end": "12:30"
+      }
+    ]
+  ],
+  "kwargs": {}
+}

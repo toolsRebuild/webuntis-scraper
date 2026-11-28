@@ -1,0 +1,9 @@
+{
+  "result": {
+    "$raised": "KeyboardInterrupt"
+  },
+  "timeouts": [
+    null
+  ],
+  "written": "\r\u001b[JSchool: \r\n"
+}

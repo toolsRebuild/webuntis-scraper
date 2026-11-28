@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "init",
+    "--url",
+    "https://x.webuntis.com/WebUntis/?school=demo_school#/basic/login",
+    "--username",
+    "erika",
+    "--force"
+  ],
+  "stdin": "s3cret\n",
+  "files": {
+    "config/untis/config.json": {
+      "server": "old",
+      "days_forward": 5,
+      "ä": "ö"
+    },
+    "config/untis/.env": "FOO=bar\nUNTIS_PASSWORD=old\n  UNTIS_PASSWORD=x\n"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "-s",
+    "--today",
+    "--offline"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "max"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    },
+    "home/erika.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    }
+  },
+  "prepare": [
+    {
+      "argv": [
+        "--week",
+        "--config",
+        "$ROOT/home/erika.json"
+      ],
+      "now": "2026-10-06T08:00:00"
+    }
+  ]
+}

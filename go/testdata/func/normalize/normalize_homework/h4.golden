@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "date": "2026-10-06",
+  "due_date": "2026-10-07",
+  "text": "",
+  "remark": "Erörterung: Einleitung",
+  "completed": false,
+  "lesson_type": "Unterricht",
+  "subjects": [
+    {
+      "short": "ENG",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH3",
+      "long": null
+    }
+  ],
+  "attachments": [],
+  "raw": {
+    "id": 5,
+    "lessonId": 13,
+    "date": 20261006,
+    "dueDate": 20261007,
+    "text": "   ",
+    "remark": "Erörterung: Einleitung",
+    "completed": false,
+    "attachments": [],
+    "lesson": {
+      "subject": "ENG",
+      "lessonType": "Unterricht"
+    },
+    "teacher": {
+      "name": "TCH3"
+    }
+  }
+}

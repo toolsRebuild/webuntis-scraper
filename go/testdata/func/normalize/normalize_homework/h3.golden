@@ -1,0 +1,53 @@
+{
+  "id": 4,
+  "date": "2026-10-05",
+  "due_date": "2026-10-12",
+  "text": "Vokabeln Unit 4 lernen 😀",
+  "remark": "",
+  "completed": false,
+  "lesson_type": "Unterricht",
+  "subjects": [
+    {
+      "short": "ENG",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH3",
+      "long": null
+    }
+  ],
+  "attachments": [
+    {
+      "id": 1
+    },
+    {
+      "id": 2
+    }
+  ],
+  "raw": {
+    "id": 4,
+    "lessonId": 10,
+    "date": 20261005,
+    "dueDate": 20261012,
+    "text": "Vokabeln Unit 4 lernen 😀",
+    "remark": "",
+    "completed": false,
+    "attachments": [
+      {
+        "id": 1
+      },
+      {
+        "id": 2
+      }
+    ],
+    "lesson": {
+      "subject": "ENG",
+      "lessonType": "Unterricht"
+    },
+    "teacher": {
+      "name": "TCH3"
+    }
+  }
+}

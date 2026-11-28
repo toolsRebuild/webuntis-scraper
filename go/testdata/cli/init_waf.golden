@@ -1,0 +1,3 @@
+→ server: x   school: demo_school
+Testing login…
+untis init: login failed: HTTP login failed: unexpected login response (HTTP 403 'blocked'). Nothing was saved (for 2FA/SSO accounts add --no-verify).

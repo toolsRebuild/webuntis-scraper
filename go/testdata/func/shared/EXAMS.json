@@ -1,0 +1,78 @@
+{
+  "source": "api",
+  "exams": [
+    {
+      "id": 1,
+      "date": "2026-10-01",
+      "start_time": "07:50",
+      "end_time": "08:40",
+      "name": "Test 1",
+      "type": "TEST",
+      "text": "",
+      "grade": "1",
+      "subjects": [
+        {
+          "short": "MATH",
+          "long": null
+        }
+      ],
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": null
+        }
+      ],
+      "classes": [],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2026-10-07",
+      "start_time": "09:40",
+      "end_time": "10:30",
+      "name": "",
+      "type": "SA",
+      "text": "",
+      "grade": "",
+      "subjects": [
+        {
+          "short": "ENG",
+          "long": "English"
+        }
+      ],
+      "teachers": [],
+      "classes": [],
+      "rooms": []
+    },
+    {
+      "id": 3,
+      "date": "2026-11-20",
+      "start_time": null,
+      "end_time": null,
+      "name": "Präsentation",
+      "type": null,
+      "text": "",
+      "grade": "",
+      "subjects": [],
+      "teachers": [],
+      "classes": [],
+      "rooms": [
+        {
+          "short": "AULA",
+          "long": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "date": null,
+      "name": "undated",
+      "subjects": []
+    }
+  ]
+}

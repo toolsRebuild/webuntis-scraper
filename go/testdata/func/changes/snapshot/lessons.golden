@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "saved_at": "2026-10-03T09:00:00",
+  "account": "a",
+  "window": {
+    "start": "2026-10-05",
+    "end": "2026-10-09"
+  },
+  "lessons": {
+    "2026-10-05|07:50|08:40|MATH": {
+      "status": "regular",
+      "teachers": "TCH1",
+      "rooms": "R1"
+    },
+    "2026-10-05|08:45|09:35|ENG": {
+      "status": "cancelled",
+      "teachers": "",
+      "rooms": ""
+    },
+    "2026-10-06|09:40|10:30|D": {
+      "status": "exam",
+      "teachers": "TCH2",
+      "rooms": ""
+    }
+  },
+  "exams": {},
+  "homework": {}
+}

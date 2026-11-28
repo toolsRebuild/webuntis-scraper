@@ -1,0 +1,39 @@
+{
+  "id": 3,
+  "date": "2026-09-30",
+  "due_date": "2026-10-14",
+  "text": "Implement the linked list (push, pop, peek) in C — with tests.",
+  "remark": "",
+  "completed": true,
+  "lesson_type": "Unterricht",
+  "subjects": [
+    {
+      "short": "ENG",
+      "long": null
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH3",
+      "long": null
+    }
+  ],
+  "attachments": [],
+  "raw": {
+    "id": 3,
+    "lessonId": 12,
+    "date": 20260930,
+    "dueDate": 20261014,
+    "text": "Implement the linked list (push, pop, peek) in C — with tests.",
+    "remark": "",
+    "completed": true,
+    "attachments": [],
+    "lesson": {
+      "subject": "ENG",
+      "lessonType": "Unterricht"
+    },
+    "teacher": {
+      "name": "TCH3"
+    }
+  }
+}

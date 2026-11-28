@@ -1,0 +1,4 @@
+→ server: x   school: only_school
+Testing login…
+✓ logged in (Erika Beispiel, student)
+Saved to $ROOT/config/untis/ (config.json, .env with mode 600). Try: untis -s --today

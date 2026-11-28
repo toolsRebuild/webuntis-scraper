@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "--changes",
+    "--notify"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0600"
+    }
+  },
+  "scenario": "changed",
+  "prepare": [
+    {
+      "argv": [
+        "--changes"
+      ],
+      "now": "2026-10-05T07:00:00",
+      "scenario": "school"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": null,
+  "subject": null,
+  "preview": null,
+  "from": "N",
+  "date": null,
+  "read": true,
+  "has_attachments": false,
+  "raw": {
+    "sender": {
+      "name": "N"
+    },
+    "isMessageRead": 1
+  }
+}

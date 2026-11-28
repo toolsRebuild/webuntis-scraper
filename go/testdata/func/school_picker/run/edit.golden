@@ -1,0 +1,21 @@
+{
+  "result": [
+    "school",
+    {
+      "server": "demo.webuntis.com",
+      "loginName": "school-1",
+      "displayName": "Demo School 1",
+      "address": "1001 Town"
+    }
+  ],
+  "timeouts": [
+    null,
+    0.25,
+    0.25,
+    null,
+    0.25,
+    0.25,
+    null
+  ],
+  "written": "\r\u001b[JSchool: \r\u001b[JSchool: demx\r\u001b[JSchool: dem\r\u001b[JNo school matches 'dem'\r\nSchool: dem\r\u001b[1A\u001b[JNo school matches 'dem'\r\nSchool: \r\u001b[1A\u001b[JNo school matches 'dem'\r\nSchool: one\r\u001b[1A\u001b[J▸ Demo School 1 (1001 Town)\r\n1 found · ↑/↓ choose · Enter select · Esc cancel\r\nSchool: one\r\n"
+}

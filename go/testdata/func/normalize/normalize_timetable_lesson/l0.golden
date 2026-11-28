@@ -1,0 +1,73 @@
+{
+  "id": 6,
+  "date": "2026-09-14",
+  "start_time": "11:40",
+  "end_time": "12:30",
+  "type": "Unterricht",
+  "code": "",
+  "is_exam": false,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [
+    {
+      "short": "NET",
+      "long": "Networks"
+    }
+  ],
+  "teachers": [
+    {
+      "short": "TCH7",
+      "long": "Gina Eta"
+    }
+  ],
+  "classes": [
+    {
+      "short": "4AHIF",
+      "long": "4AHIF"
+    }
+  ],
+  "rooms": [
+    {
+      "short": "R202",
+      "long": "Lab 202"
+    }
+  ],
+  "info": "",
+  "text": "",
+  "substitution_text": "",
+  "raw": {
+    "id": 6,
+    "date": 20260914,
+    "startTime": 1140,
+    "endTime": 1230,
+    "kl": [
+      {
+        "id": 1,
+        "name": "4AHIF",
+        "longname": "4AHIF"
+      }
+    ],
+    "te": [
+      {
+        "id": 9,
+        "name": "TCH7",
+        "longname": "Gina Eta"
+      }
+    ],
+    "su": [
+      {
+        "id": 3,
+        "name": "NET",
+        "longname": "Networks"
+      }
+    ],
+    "ro": [
+      {
+        "id": 5,
+        "name": "R202",
+        "longname": "Lab 202"
+      }
+    ],
+    "activityType": "Unterricht"
+  }
+}

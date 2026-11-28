@@ -1,0 +1,7 @@
+{
+  "argv": [
+    "--today",
+    "--days-forward",
+    "2"
+  ]
+}

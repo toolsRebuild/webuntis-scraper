@@ -1,0 +1,384 @@
+{
+  "2026-10-05": [
+    {
+      "start": "07:50",
+      "end": "08:40",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "MATH",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "08:45",
+      "end": "09:35",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "MATH",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "09:40",
+      "end": "10:30",
+      "status": "CHANGED",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "ENG",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH4",
+          "status": "ADDED",
+          "replaces": "TCH3",
+          "replaces_long": "Teacher Three",
+          "long": "Teacher Four"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "Vertretung",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "10:45",
+      "end": "11:35",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "GEO",
+      "title": "Karten",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "Karten",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    }
+  ],
+  "2026-10-06": [
+    {
+      "start": "07:50",
+      "end": "08:40",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "NET",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R201",
+          "long": "Room R201"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "07:50",
+      "end": "08:40",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "PROG",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH2",
+          "long": "Teacher TCH2"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R202",
+          "long": "Room R202"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "08:45",
+      "end": "09:35",
+      "status": "CANCELLED",
+      "is_cancelled": true,
+      "is_exam": false,
+      "subject": "GEO",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "09:40",
+      "end": "10:30",
+      "status": "EXAM",
+      "is_cancelled": false,
+      "is_exam": true,
+      "subject": "MATH",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "10:45",
+      "end": "11:35",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "ETH",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": true,
+      "no_teacher": false
+    },
+    {
+      "start": "11:40",
+      "end": "12:30",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "PE",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "GYM2",
+          "status": "ADDED",
+          "replaces": "GYM"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    }
+  ],
+  "2026-10-07": [
+    {
+      "start": "07:50",
+      "end": "10:30",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "",
+      "title": "Wandertag",
+      "teachers": [
+        {
+          "short": "TCH5",
+          "long": "Teacher TCH5"
+        }
+      ],
+      "rooms": [],
+      "note": "",
+      "is_event": true,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "10:45",
+      "end": "11:35",
+      "status": "REGULAR",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "NET",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH7",
+          "status": "REMOVED"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": true
+    },
+    {
+      "start": "11:40",
+      "end": "12:30",
+      "status": "ADDITIONAL",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "LAB",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    }
+  ],
+  "2026-10-08": [
+    {
+      "start": "07:50",
+      "end": "08:40",
+      "status": "CANCELLED",
+      "is_cancelled": true,
+      "is_exam": false,
+      "subject": "D",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    },
+    {
+      "start": "13:30",
+      "end": "14:20",
+      "status": "SUBSTITUTION",
+      "is_cancelled": false,
+      "is_exam": false,
+      "subject": "PROG",
+      "title": "Normal Teaching Period",
+      "teachers": [
+        {
+          "short": "TCH1",
+          "long": "Teacher TCH1"
+        }
+      ],
+      "rooms": [
+        {
+          "short": "R101",
+          "long": "Room R101"
+        }
+      ],
+      "note": "",
+      "is_event": false,
+      "is_removed": false,
+      "no_teacher": false
+    }
+  ]
+}

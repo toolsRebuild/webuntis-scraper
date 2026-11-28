@@ -1,0 +1,9 @@
+{
+  "args": [
+    "now · {left} left",
+    "de"
+  ],
+  "kwargs": {
+    "left": "5 min"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": null,
+  "date": null,
+  "start_time": "00:05",
+  "end_time": "12:30",
+  "type": "Prüfung",
+  "code": "",
+  "is_exam": true,
+  "is_substitution": false,
+  "is_cancelled": false,
+  "subjects": [],
+  "teachers": [],
+  "classes": [],
+  "rooms": [],
+  "info": "",
+  "text": "x",
+  "substitution_text": "",
+  "raw": {
+    "date": 0,
+    "startTime": 5,
+    "endTime": "1230",
+    "actType": "Prüfung",
+    "lsw": "x",
+    "info": null
+  }
+}

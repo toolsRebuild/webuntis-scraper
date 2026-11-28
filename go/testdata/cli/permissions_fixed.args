@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "--today",
+    "--no-json"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_PASSWORD=\"s3cret\"\n",
+      "mode": "0644"
+    },
+    "data/untis/out/old.json": {
+      "content": "{}",
+      "mode": "0644"
+    }
+  }
+}

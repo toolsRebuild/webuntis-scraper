@@ -1,0 +1,99 @@
+[
+  {
+    "path": "config",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "config/untis/.env",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "UNTIS_PASSWORD=\"s3cret\"\n"
+  },
+  {
+    "path": "config/untis/config.json",
+    "type": "file",
+    "mode": "0644",
+    "encoding": "text",
+    "content": "{\n  \"server\": \"x\",\n  \"school\": \"demo_school\",\n  \"username\": \"erika\"\n}"
+  },
+  {
+    "path": "cwd",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis",
+    "type": "dir",
+    "mode": "0755"
+  },
+  {
+    "path": "data/untis/cache",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/cache/last.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"version\": 1, \"saved_at\": \"2026-10-06T10:05:00\", \"account\": \"x/demo_school/erika\", \"payload\": {\"meta\": {\"school\": \"demo_school\", \"server\": \"x\", \"user\": \"Erika Beispiel\", \"generated_at\": \"2026-10-06\", \"window\": {\"start\": \"2026-10-06\", \"end\": \"2027-07-02\"}}, \"holidays\": {\"source\": \"rest_v1\", \"items\": [{\"id\": 2, \"name\": \"Nationalfeiertag\", \"start\": \"2026-10-26\", \"end\": \"2026-10-26\"}, {\"id\": 1, \"name\": \"Herbstferien\", \"start\": \"2026-10-27\", \"end\": \"2026-10-31\"}, {\"id\": 3, \"name\": \"Allerseelen\", \"start\": \"2026-11-02\", \"end\": \"2026-11-02\"}, {\"id\": 4, \"name\": \"Maria Empfängnis\", \"start\": \"2026-12-08\", \"end\": \"2026-12-08\"}, {\"id\": 5, \"name\": \"Weihnachtsferien\", \"start\": \"2026-12-24\", \"end\": \"2027-01-06\"}, {\"id\": 8, \"name\": \"SF\", \"start\": \"2027-02-08\", \"end\": \"2027-02-15\"}]}}}"
+  },
+  {
+    "path": "data/untis/logs",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/out/latest.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-10-06\",\n      \"end\": \"2027-07-02\"\n    }\n  },\n  \"holidays\": {\n    \"source\": \"rest_v1\",\n    \"items\": [\n      {\n        \"id\": 2,\n        \"name\": \"Nationalfeiertag\",\n        \"start\": \"2026-10-26\",\n        \"end\": \"2026-10-26\"\n      },\n      {\n        \"id\": 1,\n        \"name\": \"Herbstferien\",\n        \"start\": \"2026-10-27\",\n        \"end\": \"2026-10-31\"\n      },\n      {\n        \"id\": 3,\n        \"name\": \"Allerseelen\",\n        \"start\": \"2026-11-02\",\n        \"end\": \"2026-11-02\"\n      },\n      {\n        \"id\": 4,\n        \"name\": \"Maria Empfängnis\",\n        \"start\": \"2026-12-08\",\n        \"end\": \"2026-12-08\"\n      },\n      {\n        \"id\": 5,\n        \"name\": \"Weihnachtsferien\",\n        \"start\": \"2026-12-24\",\n        \"end\": \"2027-01-06\"\n      },\n      {\n        \"id\": 8,\n        \"name\": \"SF\",\n        \"start\": \"2027-02-08\",\n        \"end\": \"2027-02-15\"\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/out/untis_20261006_100500.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\n  \"meta\": {\n    \"school\": \"demo_school\",\n    \"server\": \"x\",\n    \"user\": \"Erika Beispiel\",\n    \"generated_at\": \"2026-10-06\",\n    \"window\": {\n      \"start\": \"2026-10-06\",\n      \"end\": \"2027-07-02\"\n    }\n  },\n  \"holidays\": {\n    \"source\": \"rest_v1\",\n    \"items\": [\n      {\n        \"id\": 2,\n        \"name\": \"Nationalfeiertag\",\n        \"start\": \"2026-10-26\",\n        \"end\": \"2026-10-26\"\n      },\n      {\n        \"id\": 1,\n        \"name\": \"Herbstferien\",\n        \"start\": \"2026-10-27\",\n        \"end\": \"2026-10-31\"\n      },\n      {\n        \"id\": 3,\n        \"name\": \"Allerseelen\",\n        \"start\": \"2026-11-02\",\n        \"end\": \"2026-11-02\"\n      },\n      {\n        \"id\": 4,\n        \"name\": \"Maria Empfängnis\",\n        \"start\": \"2026-12-08\",\n        \"end\": \"2026-12-08\"\n      },\n      {\n        \"id\": 5,\n        \"name\": \"Weihnachtsferien\",\n        \"start\": \"2026-12-24\",\n        \"end\": \"2027-01-06\"\n      },\n      {\n        \"id\": 8,\n        \"name\": \"SF\",\n        \"start\": \"2027-02-08\",\n        \"end\": \"2027-02-15\"\n      }\n    ]\n  }\n}"
+  },
+  {
+    "path": "data/untis/sessions",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "data/untis/sessions/storage_state.json",
+    "type": "file",
+    "mode": "0600",
+    "encoding": "text",
+    "content": "{\"cookies\": [{\"name\": \"JSESSIONID\", \"value\": \"auth-1\", \"domain\": \"x.webuntis.com\", \"path\": \"/WebUntis\", \"expires\": -1, \"httpOnly\": true, \"secure\": false, \"sameSite\": \"Lax\"}], \"origins\": []}"
+  },
+  {
+    "path": "data/untis/state",
+    "type": "dir",
+    "mode": "0700"
+  },
+  {
+    "path": "home",
+    "type": "dir",
+    "mode": "0755"
+  }
+]

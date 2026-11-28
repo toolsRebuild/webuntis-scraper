@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "init",
+    "--search",
+    "Bad",
+    "--username",
+    "erika"
+  ],
+  "stdin": "x\n"
+}

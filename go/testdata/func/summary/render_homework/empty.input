@@ -1,0 +1,21 @@
+{
+  "args": [
+    {
+      "meta": {
+        "cached_at": "2026-10-06T08:00:00"
+      },
+      "homework": {
+        "items": []
+      }
+    }
+  ],
+  "kwargs": {
+    "color": false,
+    "today": {
+      "$date": "2026-10-06"
+    },
+    "now": {
+      "$datetime": "2026-10-06T10:00:00"
+    }
+  }
+}

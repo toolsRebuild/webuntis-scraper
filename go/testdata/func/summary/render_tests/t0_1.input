@@ -1,0 +1,29 @@
+{
+  "args": [
+    {
+      "meta": {
+        "school": "demo_school",
+        "server": "x",
+        "user": "Erika Beispiel",
+        "generated_at": "2026-10-06",
+        "window": {
+          "start": "2026-10-05",
+          "end": "2026-10-09"
+        }
+      },
+      "exams": {
+        "$ref": "EXAMS"
+      }
+    }
+  ],
+  "kwargs": {
+    "color": true,
+    "today": {
+      "$date": "2026-10-06"
+    },
+    "now": {
+      "$datetime": "2026-10-06T10:00:00"
+    },
+    "upcoming_only": false
+  }
+}

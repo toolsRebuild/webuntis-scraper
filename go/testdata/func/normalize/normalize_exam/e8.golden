@@ -1,0 +1,27 @@
+{
+  "id": null,
+  "date": null,
+  "start_time": null,
+  "end_time": null,
+  "name": null,
+  "type": null,
+  "text": "",
+  "grade": "",
+  "subjects": [],
+  "teachers": [
+    {
+      "short": "A",
+      "long": null
+    },
+    {
+      "short": "B",
+      "long": null
+    }
+  ],
+  "classes": [],
+  "rooms": [],
+  "raw": {
+    "subject": "",
+    "teachers": "AB"
+  }
+}

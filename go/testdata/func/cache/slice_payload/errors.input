@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "meta": {
+        "school": "demo_school",
+        "server": "x",
+        "user": "Erika Beispiel",
+        "generated_at": "2026-10-06",
+        "window": {
+          "start": "2026-10-05",
+          "end": "2026-10-09"
+        }
+      },
+      "timetable": {
+        "error": "e"
+      },
+      "exams": {},
+      "homework": {
+        "error": 1
+      }
+    },
+    {
+      "$date": "2026-10-06"
+    },
+    {
+      "$date": "2026-10-06"
+    },
+    "",
+    "s"
+  ],
+  "kwargs": {}
+}

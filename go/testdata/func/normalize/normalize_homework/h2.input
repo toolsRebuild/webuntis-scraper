@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "id": 3,
+      "lessonId": 12,
+      "date": 20260930,
+      "dueDate": 20261014,
+      "text": "Implement the linked list (push, pop, peek) in C — with tests.",
+      "remark": "",
+      "completed": true,
+      "attachments": [],
+      "lesson": {
+        "subject": "ENG",
+        "lessonType": "Unterricht"
+      },
+      "teacher": {
+        "name": "TCH3"
+      }
+    }
+  ],
+  "kwargs": {}
+}

@@ -1,0 +1,146 @@
+{
+  "args": [
+    {
+      "demo": [
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-1",
+          "displayName": "Demo School 1",
+          "address": "1001 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-2",
+          "displayName": "Demo School 2",
+          "address": "1002 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-3",
+          "displayName": "Demo School 3",
+          "address": "1003 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-4",
+          "displayName": "Demo School 4",
+          "address": "1004 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-5",
+          "displayName": "Demo School 5",
+          "address": "1005 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-6",
+          "displayName": "Demo School 6",
+          "address": "1006 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-7",
+          "displayName": "Demo School 7",
+          "address": "1007 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-8",
+          "displayName": "Demo School 8",
+          "address": "1008 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-9",
+          "displayName": "Demo School 9",
+          "address": "1009 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-10",
+          "displayName": "Demo School 10",
+          "address": "1010 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-11",
+          "displayName": "Demo School 11",
+          "address": "1011 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-12",
+          "displayName": "Demo School 12",
+          "address": "1012 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-13",
+          "displayName": "Demo School 13",
+          "address": "1013 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-14",
+          "displayName": "Demo School 14",
+          "address": "1014 Town"
+        }
+      ],
+      "de": [
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-1",
+          "displayName": "Demo School 1",
+          "address": "1001 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-2",
+          "displayName": "Demo School 2",
+          "address": "1002 Town"
+        },
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-3",
+          "displayName": "Demo School 3",
+          "address": "1003 Town"
+        }
+      ],
+      "one": [
+        {
+          "server": "demo.webuntis.com",
+          "loginName": "school-1",
+          "displayName": "Demo School 1",
+          "address": "1001 Town"
+        }
+      ],
+      "broad": {
+        "$raise": "setup",
+        "message": "too many schools match 'broad'; be more specific"
+      },
+      "fail": {
+        "$raise": "setup",
+        "message": "school search failed: x"
+      },
+      "net": {
+        "$raise": "http",
+        "message": "down"
+      },
+      "val": {
+        "$raise": "value",
+        "message": "bad json"
+      }
+    },
+    "",
+    [
+      "\r",
+      "zz",
+      "\r",
+      null,
+      "\u0004"
+    ],
+    50
+  ],
+  "kwargs": {}
+}

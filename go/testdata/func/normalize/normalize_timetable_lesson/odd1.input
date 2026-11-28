@@ -1,0 +1,13 @@
+{
+  "args": [
+    {
+      "date": 0,
+      "startTime": 5,
+      "endTime": "1230",
+      "actType": "Prüfung",
+      "lsw": "x",
+      "info": null
+    }
+  ],
+  "kwargs": {}
+}

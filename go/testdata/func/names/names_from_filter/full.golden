@@ -1,0 +1,67 @@
+{
+  "$dict": [
+    [
+      [
+        "room",
+        "R101"
+      ],
+      "Room 101"
+    ],
+    [
+      [
+        "room",
+        "R205"
+      ],
+      "Room 205"
+    ],
+    [
+      [
+        "room",
+        "AULA"
+      ],
+      "Festsaal"
+    ],
+    [
+      [
+        "class",
+        "4AHIF"
+      ],
+      "4. Jahrgang Informatik"
+    ],
+    [
+      [
+        "teacher",
+        "TCH1"
+      ],
+      "Anna Alpha"
+    ],
+    [
+      [
+        "teacher",
+        "TCH10"
+      ],
+      "Kurt Kappa"
+    ],
+    [
+      [
+        "class",
+        "4BHIF"
+      ],
+      ""
+    ],
+    [
+      [
+        "subject",
+        "M"
+      ],
+      "Mathe"
+    ],
+    [
+      [
+        "subject",
+        "E"
+      ],
+      "English"
+    ]
+  ]
+}

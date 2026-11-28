@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "meta": {
+        "window": {
+          "start": "2026-10-05",
+          "end": "2026-10-09"
+        }
+      },
+      "timetable": {
+        "$ref": "TT"
+      },
+      "exams": {
+        "$ref": "EXAMS"
+      },
+      "homework": {
+        "$ref": "HOMEWORK"
+      }
+    },
+    "srv/school/user",
+    {
+      "$datetime": "2026-10-03T09:00:00"
+    }
+  ],
+  "kwargs": {}
+}

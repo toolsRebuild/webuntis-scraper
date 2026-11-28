@@ -1,0 +1,46 @@
+{
+  "args": [
+    {
+      "days": [
+        {
+          "entries": [
+            {
+              "start": "2026-10-05T07:50",
+              "end": "2026-10-05T08:40",
+              "status": "REGULAR",
+              "type": "NORMAL_TEACHING_PERIOD",
+              "subjects": [
+                {
+                  "short": "X",
+                  "long": "X"
+                }
+              ],
+              "teachers": [
+                {
+                  "short": "TCH1",
+                  "long": "Teacher TCH1"
+                }
+              ],
+              "rooms": [
+                {
+                  "short": "R101",
+                  "long": "Room R101"
+                }
+              ],
+              "info": "",
+              "lesson_text": "",
+              "substitution_text": "",
+              "notes": "",
+              "is_cancelled": false,
+              "is_exam": false,
+              "is_event": false,
+              "is_removed": false,
+              "no_teacher": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "kwargs": {}
+}

@@ -153,7 +153,7 @@ def run(tmp_path, argv, answers=(), password="s3cret", stdin=None, search=None, 
     out, asked = [], list(answers)
     calls = {}
 
-    async def fake_verify(server, school, user, pw):
+    async def fake_verify(server, school, user, pw, key):
         calls["verify"] = (server, school, user, pw)
         return "Max Muster, student"
     code = sw.run(

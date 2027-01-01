@@ -17,6 +17,7 @@ import (
 
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/config"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/logx"
+	"github.com/toolsRebuild/webuntis-scraper/go/internal/mobilekey"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/privacy"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/pyjson"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/pytext"
@@ -24,6 +25,9 @@ import (
 
 // LoginPath is the WebUntis login form endpoint.
 const LoginPath = "/WebUntis/j_spring_security_check"
+
+// KeyLoginPath is the endpoint the Untis Mobile app logs in to.
+const KeyLoginPath = "/WebUntis/jsonrpc_intern.do"
 
 // TransportError is an httpx.TransportError: the request didn't get an
 // answer. Kind is the httpx class name (ConnectError, ReadTimeout, …).
@@ -350,6 +354,41 @@ func (t *HTTPTransport) FormLogin(username, password string) (string, string, er
 		detail = pytext.Head(raw, 120)
 	}
 	return "unexpected", fmt.Sprintf("HTTP %d %s", resp.StatusCode, pyjson.StrRepr(detail)), nil
+}
+
+// KeyLogin logs in with a one-time code from the Untis Mobile key, like
+// the app does; the session cookie works for the web API as well. It
+// returns the same outcomes as FormLogin.
+func (t *HTTPTransport) KeyLogin(username, key string) (string, string, error) {
+	now := t.now()
+	code, err := mobilekey.OneTimeCode(key, now)
+	if err != nil {
+		return "", "", err
+	}
+	base := t.cfg.BaseURL
+	t.Jar.Clear()
+	if _, _, err := t.do("GET", base+"/WebUntis/", [][2]string{{"school", t.cfg.School}}, nil, nil); err != nil {
+		return "", "", err
+	}
+	body := pyjson.Obj("id", "untis", "jsonrpc", "2.0", "method", "getUserData2017", "params",
+		[]pyjson.Value{pyjson.Obj("auth", pyjson.Obj("clientTime", now.UnixMilli(), "user", username, "otp", code))})
+	resp, raw, err := t.do("POST", base+KeyLoginPath,
+		[][2]string{{"m", "getUserData2017"}, {"school", t.cfg.School}, {"v", "i2.2"}},
+		strings.NewReader(pyjson.Dumps(body, pyjson.Compact)), map[string]string{"Content-Type": "application/json"})
+	if err != nil {
+		return "", "", err
+	}
+	r := responseDict(resp, raw)
+	data, isObject := r.Data.(*pyjson.Object)
+	if isObject && pyjson.Truthy(data.Get("error")) {
+		e := pyjson.AsObject(data.Get("error"))
+		return "rejected", fmt.Sprintf("%s (%s)", pyjson.Str(pyjson.Or(e.Get("message"), "unknown error")),
+			pyjson.Str(e.Get("code"))), nil
+	}
+	if isObject && r.OK && data.Has("result") {
+		return "ok", "the key was accepted, but there is no web session", nil
+	}
+	return "unexpected", fmt.Sprintf("HTTP %d", r.Status), nil
 }
 
 func (t *HTTPTransport) loadCookies() {

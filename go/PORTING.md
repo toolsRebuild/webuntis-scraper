@@ -41,7 +41,8 @@ behaviour are listed in parentheses):
 | `cache` | `CacheMiss`, `parse_duration`, `account_key`, `save`, `load`, `age_seconds`, `offline_window`, `slice_payload`, `from_cache` |
 | `live` | `parse_interval`, `color_mode`, `format_interval`, `footer`, `frame`, `DEFAULT_INTERVAL`, `MIN_INTERVAL`, `CLEAR` |
 | `completion` | `Option`, `short_help`, `options`, `bash_script`, `zsh_script`, `fish_script`, `script`, `SHELLS` |
-| `http_transport` | `HttpTransport` (`get`, `post_json`, `form_login`, `save_cookies`, `aclose`) |
+| `mobile_key` | `one_time_code`, `parse` |
+| `http_transport` | `HttpTransport` (`get`, `post_json`, `form_login`, `key_login`, `save_cookies`, `aclose`) |
 | `untis_client` | `WebUntisClient` (`login`, `get_schoolyears`, `get_timetable_grid`, `get_own_classes`, `get_filter`, `get_timetable`, `get_exams`, `get_homework`, `get_absences`, `get_messages`, `close`, `user_display`), `WebUntisError`, `LoginError`, `AUTH_ERRORS`; (`_weeks`, `_decode_jwt_claims`, `_time_grid`, `_with_reasons`, `_school_year_bound`) |
 | `scraper` | `Scraper.run` (window logic, school-day counting, `--tomorrow`/`--next` look-ahead, module fallbacks) |
 | `browser` | `BrowserSession`, `chromium_args` (Playwright + stealth) |
@@ -89,6 +90,7 @@ go/
   internal/cache             # cache.py
   internal/live              # live.py
   internal/completion        # completion.py
+  internal/mobilekey         # mobile_key.py
   internal/client            # http_transport.py + untis_client.py (HTTP transport only)
   internal/scraper           # scraper.py
   internal/setup             # setup_wizard.py + school_picker.py

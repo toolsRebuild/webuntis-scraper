@@ -22,6 +22,7 @@ from urllib.parse import parse_qs, quote, urlsplit
 
 import httpx
 
+from . import mobile_key
 from .config import XDG_CONFIG_DIR, ScraperConfig
 from .privacy import ensure_private_dir, write_private_text
 
@@ -116,25 +117,29 @@ def update_config(directory: Path, server: str, school: str, username: str) -> P
     return path
 
 
-def update_env(directory: Path, password: str) -> Path:
-    """Set UNTIS_PASSWORD in .env (mode 600), keeping other lines."""
+def update_env(directory: Path, secret: str, name: str = "UNTIS_PASSWORD") -> Path:
+    """Set UNTIS_PASSWORD or UNTIS_MOBILE_KEY in .env (mode 600), keeping
+    other lines. The other one of the two is removed: only one is used, and
+    with the key the password shouldn't stay on disk."""
     path = Path(directory) / ".env"
     lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
-    lines = [l for l in lines if not l.strip().startswith("UNTIS_PASSWORD=")]
-    quoted = '"' + password.replace("\\", "\\\\").replace('"', '\\"') + '"'
-    lines.append(f"UNTIS_PASSWORD={quoted}")
+    lines = [l for l in lines if not l.strip().startswith(("UNTIS_PASSWORD=", "UNTIS_MOBILE_KEY="))]
+    quoted = '"' + secret.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    lines.append(f"{name}={quoted}")
     write_private_text(path, "\n".join(lines) + "\n")
     return path
 
 
-async def verify_login(server: str, school: str, username: str, password: str) -> str:
+async def verify_login(server: str, school: str, username: str, password: str,
+                       mobile_key: str = "") -> str:
     """Log in once over plain HTTP with a throwaway session file and
     return "<name>, <role>". Raises LoginError / WebUntisError / httpx errors."""
     from .browser import BrowserSession
     from .untis_client import WebUntisClient
     with tempfile.TemporaryDirectory(prefix="untis-init-") as tmp:
         cfg = ScraperConfig(server=server, school=school, username=username, password=password,
-                            transport="http", storage_state_path=str(Path(tmp) / "state.json"))
+                            mobile_key=mobile_key, transport="http",
+                            storage_state_path=str(Path(tmp) / "state.json"))
         cfg.derived_urls()
         async with BrowserSession(cfg) as session:            # never started (HTTP only)
             client = WebUntisClient(cfg, session)
@@ -155,6 +160,9 @@ def _parser() -> argparse.ArgumentParser:
     ap.add_argument("--search", metavar="NAME", help="Find the school by name instead of a URL.")
     ap.add_argument("--username", help="Your WebUntis username (non-interactive). "
                                        "The password is then read from stdin.")
+    ap.add_argument("--mobile-key", action="store_true",
+                    help="Log in with the Untis Mobile key instead of the password: the key or "
+                         "untis:// link of the QR code in your WebUntis profile (Data access).")
     ap.add_argument("--dir", type=Path, default=XDG_CONFIG_DIR,
                     help=f"Where to write config.json and .env (default: {XDG_CONFIG_DIR}).")
     ap.add_argument("--force", action="store_true",
@@ -233,30 +241,42 @@ def run(
                 return EXIT_OK
 
         # --- credentials ----------------------------------------------------
-        username = args.username or ask("Username: ").strip()
+        username = args.username or ("" if args.mobile_key else ask("Username: ").strip())
+        prompt = ("Untis Mobile key or untis:// link (stays hidden, then Enter): "
+                  if args.mobile_key else "Password: ")
         if args.username and not (stdin.isatty() if hasattr(stdin, "isatty") else False):
-            password = stdin.readline().rstrip("\n")
+            secret = stdin.readline().rstrip("\n")
         else:
-            password = ask_secret("Password: ")
-        if not username or not password:
-            raise SetupError("username and password are required")
+            secret = ask_secret(prompt)
+        password, key = secret, ""
+        if args.mobile_key:
+            try:
+                secret, key_user = mobile_key.parse(secret)
+            except ValueError as exc:
+                raise SetupError(str(exc)) from None
+            out(f"✓ key read ({len(secret)} characters)")
+            password, key = "", secret
+            username = username or key_user or ask("Username: ").strip()
+        if not username or not secret:
+            raise SetupError("username and %s are required"
+                             % ("Untis Mobile key" if args.mobile_key else "password"))
 
         # --- test + save ----------------------------------------------------
         if not args.no_verify:
             out("Testing login…")
-            who = asyncio.run(verify(server, school, username, password))
+            who = asyncio.run(verify(server, school, username, password, key))
             out(f"✓ logged in ({who})")
         ensure_private_dir(Path(args.dir))
         update_config(args.dir, server, school, username)
-        update_env(args.dir, password)
+        update_env(args.dir, secret, "UNTIS_MOBILE_KEY" if args.mobile_key else "UNTIS_PASSWORD")
         out(f"Saved to {args.dir}/ (config.json, .env with mode 600). Try: untis -s --today")
         return EXIT_OK
     except SetupError as exc:
         out(f"untis init: {exc}")
         return EXIT_USAGE
     except LoginError as exc:
-        out(f"untis init: login failed: {str(exc).rstrip('.')}. Nothing was saved "
-            "(for 2FA/SSO accounts add --no-verify).")
+        hint = "" if args.mobile_key else " (for 2FA/SSO accounts add --no-verify)"
+        out(f"untis init: login failed: {str(exc).rstrip('.')}. Nothing was saved{hint}.")
         return EXIT_LOGIN
     except (WebUntisError, httpx.HTTPError) as exc:
         out(f"untis init: couldn't reach WebUntis: {exc}. Nothing was saved.")

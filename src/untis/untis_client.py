@@ -254,6 +254,12 @@ class WebUntisClient:
         if self._logged_in and not force:
             return
         mode = self._transport_mode()
+        if self.cfg.mobile_key:
+            # The browser login form needs the password, so there's no fallback.
+            if mode == "browser":
+                raise LoginError("the Untis Mobile key doesn't work with the browser; "
+                                 "use --transport http (without --no-headless)")
+            mode = "http"
         if mode != "browser":
             try:
                 await self._login_http(force)
@@ -277,7 +283,19 @@ class WebUntisClient:
             log.info("Reusing existing session (HTTP)")
             self._logged_in = True
             return
-        outcome, detail = await self._http.form_login(self.cfg.username, self.cfg.password)
+        if self.cfg.mobile_key:
+            try:
+                outcome, detail = await self._http.key_login(
+                    self.cfg.username, self.cfg.mobile_key)
+            except ValueError as exc:
+                raise LoginError(f"UNTIS_MOBILE_KEY is {exc}") from None
+            if outcome == "rejected":
+                raise LoginError(
+                    f"WebUntis rejected the Untis Mobile key: {detail}. Check the username, "
+                    "this computer's clock, and whether the key was reset in your profile"
+                )
+        else:
+            outcome, detail = await self._http.form_login(self.cfg.username, self.cfg.password)
         if outcome == "rejected":
             raise LoginError(
                 "WebUntis rejected the username or password. If your account "

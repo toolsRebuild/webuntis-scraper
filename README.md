@@ -37,7 +37,8 @@ Every [release](https://github.com/toolsRebuild/webuntis-scraper/releases/latest
 `untis` as a single binary for Linux, Windows, macOS and the BSDs
 (`untis-VERSION-OS-ARCH.tar.gz`, `.zip` on Windows). Unpack it, put `untis` in your
 `PATH` and run `untis init`. It works like the Python version, but only over plain
-HTTP: accounts that need the browser login (2FA, SSO) need the Python version.
+HTTP: accounts that need the browser login (2FA, SSO) need the Python
+version, or can try the [Untis Mobile key](#without-your-password-the-untis-mobile-key).
 
 ### As a Go library
 
@@ -222,12 +223,14 @@ The script is generated from the installed version: after an update, run the com
 your school (the login page, or any page of the new UI such as `…/today`; the school is then
 looked up via the public WebUntis school search), your username and password, tests the
 login, and writes `config.json` and `.env` for you (mode `600`). Existing files are updated,
-not replaced, and the password is never shown. For 2FA/SSO accounts, add `--no-verify`.
+not replaced, and the password is never shown. For 2FA/SSO accounts, add
+`--no-verify` or try the [Untis Mobile key](#without-your-password-the-untis-mobile-key).
 
 ```bash
 untis init                                         # interactive: find your school while typing, username, password, login test
 untis init --search "School name"                  # start the live search with this name
 untis init --url URL --username NAME < password    # for scripts (password from stdin)
+untis init --mobile-key                            # with the Untis Mobile key instead of the password
 untis init --search "School name" --list           # matching schools as JSON (name, server, school, url), changes nothing
 ```
 
@@ -237,6 +240,18 @@ Config files live in `~/.config/untis/` (or `$XDG_CONFIG_HOME/untis/`). Sessions
 debug screenshots then go to `~/.local/share/untis/`, so `untis` works from any directory.
 Without `~/.config/untis/config.json`, the project folder is used for everything instead
 (handy on Windows or for development).
+
+### Without your password: the Untis Mobile key
+
+`untis init --mobile-key` logs in with the key the Untis Mobile app uses, so your password
+isn't stored at all. You find it in WebUntis in your profile under **Data access → Access via
+Untis Mobile → Display** (German: **Freigaben → Zugriff über Untis Mobile → Anzeigen**). Paste
+the key, or the whole `untis://…` link of the QR code.
+
+- The key is saved as `UNTIS_MOBILE_KEY` in `.env` (mode `600`), and a saved `UNTIS_PASSWORD` is removed.
+- **Keep it as safe as a password:** whoever has the key can log in to your account.
+- It works over plain HTTP only, not with `--transport browser`.
+- The login code depends on the time, so the computer's clock has to be right.
 
 <details>
 <summary><strong>Configure by hand instead</strong></summary>
@@ -524,7 +539,7 @@ page`) even though your credentials are correct, check:
 
 `untis` stores personal data, so it keeps it private to your user account:
 
-- **Password:** `~/.config/untis/.env`. Made readable only by you (`chmod 600`) automatically by `untis init`. `untis` warns if other users can read it.
+- **Password or Untis Mobile key:** `~/.config/untis/.env`. Made readable only by you (`chmod 600`) automatically by `untis init`. `untis` warns if other users can read it.
 - **Login session:** the cookies in `~/.local/share/untis/sessions/storage_state.json` let anyone with the file act as you until the session expires. The file is created with mode `600` in a `700` directory.
 - **Output and debug files:** `out/`, `cache/`, `state/` (your name, timetable, absences) and `logs/` (screenshots of the WebUntis page) are private as well, and files from older versions are fixed on the next run. Check screenshots before sharing them.
 - **Browser sandbox:** Chromium runs with its sandbox enabled. Only in Docker or similar setups that need it, set `"browser_no_sandbox": true` in `config.json` (it is enabled automatically when running as root).

@@ -53,6 +53,7 @@ complete -c untis -n 'not __fish_seen_subcommand_from init' -s v -l verbose -l n
 complete -c untis -n '__fish_seen_subcommand_from init' -l url -x -d 'Any WebUntis page of your school (non-interactive)'
 complete -c untis -n '__fish_seen_subcommand_from init' -l search -x -d 'Find the school by name instead of a URL'
 complete -c untis -n '__fish_seen_subcommand_from init' -l username -x -d 'Your WebUntis username (non-interactive)'
+complete -c untis -n '__fish_seen_subcommand_from init' -l mobile-key -d 'Log in with the Untis Mobile key instead of the password: the key or…'
 complete -c untis -n '__fish_seen_subcommand_from init' -l dir -x -a '(__fish_complete_directories)' -d 'Where to write config.json and .env'
 complete -c untis -n '__fish_seen_subcommand_from init' -l force -d 'Overwrite server/school/username of an existing config without asking'
 complete -c untis -n '__fish_seen_subcommand_from init' -l no-verify -d 'Save without testing the login (e.g. for 2FA/SSO accounts)'

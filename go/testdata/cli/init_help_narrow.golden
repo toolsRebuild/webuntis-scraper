@@ -1,8 +1,9 @@
 usage: untis init [-h] [--url URL]
                   [--search NAME]
                   [--username USERNAME]
-                  [--dir DIR] [--force]
-                  [--no-verify] [--list]
+                  [--mobile-key] [--dir DIR]
+                  [--force] [--no-verify]
+                  [--list]
 
 Set up ~/.config/untis/config.json and .env from
 any WebUntis URL of your school. The login is
@@ -19,6 +20,12 @@ options:
                        (non-interactive). The
                        password is then read
                        from stdin.
+  --mobile-key         Log in with the Untis
+                       Mobile key instead of the
+                       password: the key or
+                       untis:// link of the QR
+                       code in your WebUntis
+                       profile (Data access).
   --dir DIR            Where to write
                        config.json and .env
                        (default: /home/user/.con

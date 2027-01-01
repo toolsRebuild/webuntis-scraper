@@ -1,0 +1,4 @@
+{
+  "$error": "ValueError",
+  "message": "not a valid Untis Mobile key (expected letters A-Z and digits 2-7)"
+}

@@ -300,6 +300,9 @@ type Account struct {
 	URL      string
 	Username string
 	Password string
+	// MobileKey is the Untis Mobile key (or the QR code's untis:// link);
+	// if set, it is used and saved instead of the password.
+	MobileKey string
 	// Dir is where config.json and .env go; empty uses the default
 	// (~/.config/untis).
 	Dir string
@@ -315,19 +318,26 @@ func Login(ctx context.Context, a Account) (string, error) {
 // Login is the package-level [Login] with r's environment.
 func (r *Runner) Login(ctx context.Context, a Account) (string, error) {
 	a.URL, a.Username = strings.TrimSpace(a.URL), strings.TrimSpace(a.Username)
+	secret, what := a.Password, "password"
+	if a.MobileKey != "" {
+		secret, what = a.MobileKey, "mobile key"
+	}
 	switch {
 	case a.URL == "":
 		return "", &Error{Kind: KindBadRequest, Msg: "choose your school first", ExitCode: ExitConfig}
-	case a.Username == "" || a.Password == "":
-		return "", &Error{Kind: KindBadRequest, Msg: "username and password are required", ExitCode: ExitConfig}
-	case strings.ContainsAny(a.Password, "\r\n"):
-		return "", &Error{Kind: KindBadRequest, Msg: "the password must not contain line breaks", ExitCode: ExitConfig}
+	case a.Username == "" || secret == "":
+		return "", &Error{Kind: KindBadRequest, Msg: "username and " + what + " are required", ExitCode: ExitConfig}
+	case strings.ContainsAny(secret, "\r\n"):
+		return "", &Error{Kind: KindBadRequest, Msg: "the " + what + " must not contain line breaks", ExitCode: ExitConfig}
 	}
 	args := []string{"init", "--url", a.URL, "--username", a.Username, "--force"}
+	if a.MobileKey != "" {
+		args = append(args, "--mobile-key")
+	}
 	if a.Dir != "" {
 		args = append(args, "--dir", a.Dir)
 	}
-	res, err := r.call(ctx, args, []byte(a.Password+"\n"), true)
+	res, err := r.call(ctx, args, []byte(secret+"\n"), true)
 	if err != nil {
 		return "", err
 	}

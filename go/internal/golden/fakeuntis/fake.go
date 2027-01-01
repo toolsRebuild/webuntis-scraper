@@ -12,8 +12,10 @@ import (
 	"path/filepath"
 	"sort"
 	"strings"
+	"time"
 
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/client"
+	"github.com/toolsRebuild/webuntis-scraper/go/internal/mobilekey"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/pyjson"
 )
 
@@ -185,6 +187,20 @@ func (f *Fake) RoundTrip(req *http.Request) (*http.Response, error) {
 			return respond(req, 302, "", map[string]string{"Location": "/WebUntis/index.do", "Set-Cookie": authCookie}), nil
 		}
 		return respond(req, 302, "", map[string]string{"Location": "/WebUntis/"}), nil
+	}
+	if path == "/WebUntis/jsonrpc_intern.do" {
+		if st, ok := f.S.Get("login_status").(int64); ok && st != 0 {
+			return respond(req, int(st), "blocked", nil), nil
+		}
+		v, _ := pyjson.Loads(body)
+		auth := pyjson.AsObject(pyjson.AsList(pyjson.AsObject(v).Get("params"))[0]).GetObj("auth")
+		code, _ := mobilekey.OneTimeCode(f.S.GetStr("mobile_key"), time.UnixMilli(intOf(auth.Get("clientTime"))))
+		if auth.GetStr("user") != f.S.GetStr("username") || code == "" || auth.GetStr("otp") != code {
+			return jsonResp(req, 200, pyjson.Obj("error", pyjson.Obj("code", int64(-8504), "message", "bad credentials"))), nil
+		}
+		resp := jsonResp(req, 200, pyjson.Obj("result", pyjson.NewObject()))
+		resp.Header.Set("Set-Cookie", authCookie)
+		return resp, nil
 	}
 	expired := false
 	for _, e := range f.S.GetList("expired") {

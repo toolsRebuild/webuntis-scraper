@@ -6,6 +6,8 @@ Paths: the sandbox root is $ROOT, with $ROOT/home (HOME), $ROOT/config
 """
 from __future__ import annotations
 
+from .scenarios import MOBILE_KEY
+
 CFG = "config/untis/config.json"
 ENV = "config/untis/.env"
 BASE_CFG = {"server": "x", "school": "demo_school", "username": "erika"}
@@ -332,6 +334,17 @@ def cases() -> dict[str, dict]:
         ENV: {"content": GOOD_ENV, "mode": "0644"},
         "data/untis/out/old.json": {"content": "{}", "mode": "0644"}}))
 
+    # --- Untis Mobile key -------------------------------------------------------
+    key_env = f'UNTIS_MOBILE_KEY="{MOBILE_KEY}"\n'
+    wrong_env = 'UNTIS_MOBILE_KEY="AAAAAAAAAAAAAAAA"\n'
+    add("key_login", ["-s", "--today"], files=configured(env=key_env))
+    add("key_before_password", ["-s", "--today"], files=configured(env=GOOD_ENV + wrong_env))
+    add("key_invalid", ["-s", "--today"], files=configured(env='UNTIS_MOBILE_KEY="n0pe"\n'))
+    add("key_waf", ["-s", "--today"], files=configured(env=GOOD_ENV + key_env), scenario="waf")
+    add("key_browser", ["-s", "--today", "--transport", "browser"],
+        files=configured(env=key_env))
+    add("key_no_headless", ["-s", "--today", "--no-headless"], files=configured(env=key_env))
+
     # --- untis init ------------------------------------------------------------
     login_url = "https://x.webuntis.com/WebUntis/?school=demo_school#/basic/login"
     add("init_url", ["init", "--url", login_url, "--username", "erika"], stdin="s3cret\n")
@@ -374,6 +387,18 @@ def cases() -> dict[str, dict]:
     add("init_teacher", ["init", "--url", login_url, "--username", "erika"], stdin="s3cret\n",
         scenario="teacher")
     add("init_missing_password", ["init", "--url", login_url, "--username", "erika"])
+    key_args = ["init", "--url", login_url, "--username", "erika", "--mobile-key"]
+    add("init_key", key_args, stdin=MOBILE_KEY + "\n")
+    add("init_key_link", key_args,
+        stdin=f"untis://setschool?url=x.webuntis.com&school=demo_school&user=other&key={MOBILE_KEY}\n")
+    add("init_key_replaces_password", [*key_args, "--force"], stdin=MOBILE_KEY + "\n",
+        files={CFG: {"server": "old"}, ENV: "FOO=bar\nUNTIS_PASSWORD=old\n"})
+    add("init_password_replaces_key", ["init", "--url", login_url, "--username", "erika",
+                                       "--force"], stdin="s3cret\n",
+        files={CFG: {"server": "old"}, ENV: key_env})
+    add("init_key_wrong", key_args, stdin="AAAAAAAAAAAAAAAA\n")
+    add("init_key_invalid", key_args, stdin="my-password!\n")
+    add("init_key_missing", key_args)
     add("init_list", ["init", "--search", "HTL", "--list"])
     add("init_list_one", ["init", "--search", "Demo", "--list"])
     add("init_list_quoted", ["init", "--search", "Space", "--list"])

@@ -187,12 +187,14 @@ untis --completion fish > ~/.config/fish/completions/untis.fish
 **`untis init` 是推荐的设置方式**——它会询问你学校的任意一个 WebUntis 网址（登录页面，或新界面
 的任意页面，例如 `…/today`；这时会通过 WebUntis 公开的学校搜索找到学校）、用户名和密码，测试
 登录，然后写入 `config.json` 和 `.env`（权限 `600`）。已有的文件会被更新而不是替换，密码永远
-不会显示。如果账户使用双重验证或 SSO，请加上 `--no-verify`。
+不会显示。如果账户使用双重验证或 SSO，请加上 `--no-verify`，
+或尝试使用 [Untis Mobile 密钥](#不使用密码untis-mobile-密钥)。
 
 ```bash
 untis init                                         # 交互式：边输入边查找学校、用户名、密码、登录测试
 untis init --search "School name"                  # 用这个名称开始实时搜索
 untis init --url URL --username NAME < password    # 用于脚本（密码从 stdin 读取）
+untis init --mobile-key                            # 使用 Untis Mobile 密钥代替密码
 ```
 
 在终端中，`untis init` 会像 fzf 一样边输入边查找你的学校：稍作停顿后会调用 WebUntis 公开的学校搜索，匹配结果列在输入框下方，用 ↑/↓（或 Ctrl-P/Ctrl-N）选择，Enter 确认，Esc 取消。很短的名称（"h"、"htl"）对搜索来说匹配的学校太多，这时会提示继续输入，直到列表足够短；加上城市名会有帮助（"gymnasium graz"）。也可以在同一个输入框中粘贴 WebUntis 网址。没有终端时（通过管道输入、Windows），仍会像以前一样询问网址。
@@ -200,6 +202,17 @@ untis init --url URL --username NAME < password    # 用于脚本（密码从 st
 程序会在 `~/.config/untis/`（或 `$XDG_CONFIG_HOME/untis/`）中查找配置文件。会话、输出文件和调试截图
 会保存到 `~/.local/share/untis/`，所以可以在任何目录下运行 `untis`。如果没有
 `~/.config/untis/config.json`，所有文件都会使用项目文件夹（适合 Windows 或开发时使用）。
+
+### 不使用密码：Untis Mobile 密钥
+
+`untis init --mobile-key` 使用 Untis Mobile 应用的密钥登录，这样完全不会保存你的密码。密钥位于 WebUntis
+个人资料中的 **Data access → Access via Untis Mobile → Display**（英文界面的名称）。粘贴密钥，或二维码中完整的
+`untis://…` 链接即可。
+
+- 密钥以 `UNTIS_MOBILE_KEY` 保存在 `.env` 中（权限 `600`），已保存的 `UNTIS_PASSWORD` 会被删除。
+- **请像密码一样妥善保管：** 任何拥有密钥的人都可以登录你的账户。
+- 只能通过普通 HTTP 使用，不支持 `--transport browser`。
+- 登录验证码取决于时间，因此电脑的时钟必须准确。
 
 <details>
 <summary><strong>改为手动配置</strong></summary>
@@ -480,7 +493,7 @@ systemctl --user enable --now untis-changes.timer
 
 `untis` 会保存个人数据，因此只允许你的用户账户读取这些数据：
 
-- **密码：** `~/.config/untis/.env`。`untis init` 会自动设置为只有你能读取（`chmod 600`）。如果其他用户可以读取，`untis` 会发出警告。
+- **密码或 Untis Mobile 密钥：** `~/.config/untis/.env`。`untis init` 会自动设置为只有你能读取（`chmod 600`）。如果其他用户可以读取，`untis` 会发出警告。
 - **登录会话：** 任何拿到 `~/.local/share/untis/sessions/storage_state.json` 的人，都可以在会话过期前冒充你。该文件以 `600` 权限创建，所在目录为 `700`。
 - **输出和调试文件：** `out/`、`cache/`、`state/`（你的姓名、课表、缺勤记录）和 `logs/`（WebUntis 页面截图）同样是私有的，旧版本留下的文件会在下次运行时自动修正。分享截图前请先检查。
 - **浏览器沙箱：** Chromium 默认启用沙箱。只有在 Docker 等需要的环境中，才在 `config.json` 中设置 `"browser_no_sandbox": true`（以 root 运行时会自动启用）。

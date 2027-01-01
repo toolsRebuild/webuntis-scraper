@@ -38,7 +38,7 @@ Jedes [Release](https://github.com/toolsRebuild/webuntis-scraper/releases/latest
 (`untis-VERSION-OS-ARCH.tar.gz`, `.zip` unter Windows). Entpacken, `untis` in den
 `PATH` legen und `untis init` ausführen. Es verhält sich wie die Python-Version, spricht
 aber nur über normales HTTP mit WebUntis: Konten mit Browser-Login (2FA, SSO) brauchen
-die Python-Version.
+die Python-Version oder können den [Untis-Mobile-Key](#ohne-passwort-der-untis-mobile-key) versuchen.
 
 ### Als Go-Bibliothek
 
@@ -215,12 +215,14 @@ Schule (der Login-Seite oder einer Seite der neuen Oberfläche wie `…/today`; 
 dann über die öffentliche WebUntis-Schulsuche ermittelt), nach Benutzername und Passwort,
 testet den Login und schreibt `config.json` und `.env` für dich (Rechte `600`). Bestehende
 Dateien werden aktualisiert, nicht ersetzt, und das Passwort wird nie angezeigt. Bei
-2FA/SSO-Accounts `--no-verify` anhängen.
+2FA/SSO-Accounts `--no-verify` anhängen oder den
+[Untis-Mobile-Key](#ohne-passwort-der-untis-mobile-key) versuchen.
 
 ```bash
 untis init                                         # interaktiv: Schule beim Tippen finden, Benutzername, Passwort, Login-Test
 untis init --search "School name"                  # die Live-Suche mit diesem Namen starten
 untis init --url URL --username NAME < password    # für Skripte (Passwort über stdin)
+untis init --mobile-key                            # mit dem Untis-Mobile-Key statt des Passworts
 untis init --search "School name" --list           # passende Schulen als JSON (name, server, school, url), ändert nichts
 ```
 
@@ -230,6 +232,18 @@ Die Config wird in `~/.config/untis/` (bzw. `$XDG_CONFIG_HOME/untis/`) gesucht. 
 Output und Debug-Screenshots landen dann in `~/.local/share/untis/` — `untis` funktioniert so
 aus jedem Ordner. Ohne `~/.config/untis/config.json` wird für alles der Projektordner
 verwendet (z.B. unter Windows oder zum Entwickeln).
+
+### Ohne Passwort: der Untis-Mobile-Key
+
+`untis init --mobile-key` meldet sich mit dem Key an, den auch die Untis-Mobile-App verwendet.
+Dein Passwort wird dann gar nicht gespeichert. Du findest den Key in WebUntis in deinem Profil
+unter **Freigaben → Zugriff über Untis Mobile → Anzeigen**. Füge den Key oder den ganzen
+`untis://…`-Link des QR-Codes ein.
+
+- Der Key wird als `UNTIS_MOBILE_KEY` in `.env` gespeichert (Rechte `600`), ein gespeichertes `UNTIS_PASSWORD` wird entfernt.
+- **Bewahre ihn so sicher auf wie ein Passwort:** Wer den Key hat, kann sich in deinem Account anmelden.
+- Er funktioniert nur über normales HTTP, nicht mit `--transport browser`.
+- Der Login-Code hängt von der Uhrzeit ab, die Uhr des Computers muss also stimmen.
 
 <details>
 <summary><strong>Stattdessen von Hand konfigurieren</strong></summary>
@@ -518,7 +532,7 @@ login page`), obwohl die Credentials stimmen, prüfe:
 
 `untis` speichert persönliche Daten und hält sie deshalb nur für dein Benutzerkonto lesbar:
 
-- **Passwort:** `~/.config/untis/.env`. Wird von `untis init` automatisch nur für dich lesbar gemacht (`chmod 600`). `untis` warnt, wenn andere Nutzer die Datei lesen können.
+- **Passwort oder Untis-Mobile-Key:** `~/.config/untis/.env`. Wird von `untis init` automatisch nur für dich lesbar gemacht (`chmod 600`). `untis` warnt, wenn andere Nutzer die Datei lesen können.
 - **Login-Session:** Mit den Cookies in `~/.local/share/untis/sessions/storage_state.json` kann jeder, der die Datei hat, bis zum Ablauf der Session als du auftreten. Die Datei wird mit Rechten `600` in einem `700`-Ordner angelegt.
 - **Output und Debug-Dateien:** `out/`, `cache/`, `state/` (dein Name, Stundenplan, Abwesenheiten) und `logs/` (Screenshots der WebUntis-Seite) sind ebenfalls privat, Dateien älterer Versionen werden beim nächsten Lauf korrigiert. Screenshots vor dem Teilen prüfen.
 - **Browser-Sandbox:** Chromium läuft mit eingeschalteter Sandbox. Nur in Docker oder ähnlichen Umgebungen, die es brauchen, `"browser_no_sandbox": true` in `config.json` setzen (als root wird es automatisch aktiviert).

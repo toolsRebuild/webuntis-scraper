@@ -112,6 +112,7 @@ class ScraperConfig:
     # Credentials (sourced from .env)
     username: str = ""
     password: str = ""
+    mobile_key: str = ""           # Untis Mobile key, used instead of the password
 
     # Date range for timetable scraping
     days_back: int = 0
@@ -251,6 +252,7 @@ def load_config(
         "UNTIS_SCHOOL": "school",
         "UNTIS_USERNAME": "username",
         "UNTIS_PASSWORD": "password",
+        "UNTIS_MOBILE_KEY": "mobile_key",
     }
 
     for k, v in {**json_data, **env_data}.items():
@@ -313,23 +315,23 @@ def load_config(
             "(see config.example.json)"
         )
 
-    if cfg.username and not cfg.password:
+    if cfg.username and not (cfg.password or cfg.mobile_key):
         log.warning(
             "Username is set (%r) but password is empty — "
             "check UNTIS_PASSWORD in .env",
             cfg.username,
         )
-    elif cfg.password and not cfg.username:
-        log.warning("Password is set but username is empty")
+    elif (cfg.password or cfg.mobile_key) and not cfg.username:
+        log.warning("%s is set but username is empty",
+                    "Mobile key" if cfg.mobile_key else "Password")
 
     _secure_data_dirs(cfg, Path(env_path))
 
-    pw_set = bool(cfg.password)
     log.info(
-        "Config loaded: server=%s school=%s user=%s password=%s "
+        "Config loaded: server=%s school=%s user=%s login=%s "
         "days_back=%d days_forward=%d",
         cfg.server, cfg.school, cfg.username or "<empty>",
-        "<set>" if pw_set else "<MISSING>",
+        "mobile key" if cfg.mobile_key else "password" if cfg.password else "<MISSING>",
         cfg.days_back, cfg.days_forward,
     )
     return cfg

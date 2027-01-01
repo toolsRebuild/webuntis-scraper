@@ -1,0 +1,1 @@
+untis: login failed: the Untis Mobile key doesn't work with the browser; use --transport http (without --no-headless) (username: $ROOT/config/untis/config.json, password: $ROOT/config/untis/.env)

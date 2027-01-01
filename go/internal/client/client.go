@@ -4,6 +4,7 @@ import (
 	"crypto/rand"
 	"encoding/base64"
 	"encoding/hex"
+	"errors"
 	"fmt"
 	"net/http"
 	"slices"
@@ -272,6 +273,14 @@ func (c *Client) Login(force bool) error {
 		return nil
 	}
 	mode := c.transportMode()
+	if c.cfg.MobileKey != "" {
+		// The browser login form needs the password, so there's no fallback.
+		if mode == "browser" {
+			return &LoginError{"the Untis Mobile key doesn't work with the browser; " +
+				"use --transport http (without --no-headless)"}
+		}
+		mode = "http"
+	}
 	if mode != "browser" {
 		err := c.loginHTTP(force)
 		if err == nil {
@@ -309,7 +318,21 @@ func (c *Client) loginHTTP(force bool) error {
 			return nil
 		}
 	}
-	outcome, detail, err := c.http.FormLogin(c.cfg.Username, c.cfg.Password)
+	var outcome, detail string
+	var err error
+	if c.cfg.MobileKey != "" {
+		outcome, detail, err = c.http.KeyLogin(c.cfg.Username, c.cfg.MobileKey)
+		var invalid *config.ValueError
+		if errors.As(err, &invalid) {
+			return &LoginError{"UNTIS_MOBILE_KEY is " + invalid.Msg}
+		}
+		if outcome == "rejected" {
+			return &LoginError{"WebUntis rejected the Untis Mobile key: " + detail + ". Check the username, " +
+				"this computer's clock, and whether the key was reset in your profile"}
+		}
+	} else {
+		outcome, detail, err = c.http.FormLogin(c.cfg.Username, c.cfg.Password)
+	}
 	if err != nil {
 		return err
 	}

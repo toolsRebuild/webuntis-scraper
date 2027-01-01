@@ -873,6 +873,7 @@ def cases():
                               link + "#x", link.replace("max", "a%20b+c"),
                               link.replace("user=max", "user="), "untis://setschool",
                               "untis://setschool?user=max", "untis://setschool?key=n0pe",
+                              "untis://[", link.replace("user=max", "user=&user=max"),
                               "https://x.webuntis.com/", "", "s3cret!"]):
         add("mobile_key", "parse", f"p{i}", text)
 

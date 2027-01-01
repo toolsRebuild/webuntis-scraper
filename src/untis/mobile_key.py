@@ -11,7 +11,7 @@ import binascii
 import hashlib
 import hmac
 import struct
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs
 
 
 def _decode(key: str) -> bytes:
@@ -40,7 +40,7 @@ def parse(text: str) -> tuple[str, str | None]:
     text = text.strip()
     username = None
     if text.lower().startswith("untis://"):
-        query = parse_qs(urlsplit(text).query)
+        query = parse_qs(text.partition("#")[0].partition("?")[2])
         text = query.get("key", [""])[0]
         username = query.get("user", [None])[0]
     _decode(text)

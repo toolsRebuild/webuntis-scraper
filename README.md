@@ -37,8 +37,8 @@ Every [release](https://github.com/toolsRebuild/webuntis-scraper/releases/latest
 `untis` as a single binary for Linux, Windows, macOS and the BSDs
 (`untis-VERSION-OS-ARCH.tar.gz`, `.zip` on Windows). Unpack it, put `untis` in your
 `PATH` and run `untis init`. It works like the Python version, but only over plain
-HTTP: accounts that need the browser login (2FA, SSO) need the
-[Untis Mobile key](#without-your-password-the-untis-mobile-key) or the Python version.
+HTTP: accounts that need the browser login (2FA, SSO) need the Python
+version, or can try the [Untis Mobile key](#without-your-password-the-untis-mobile-key).
 
 ### As a Go library
 
@@ -223,13 +223,14 @@ The script is generated from the installed version: after an update, run the com
 your school (the login page, or any page of the new UI such as `…/today`; the school is then
 looked up via the public WebUntis school search), your username and password, tests the
 login, and writes `config.json` and `.env` for you (mode `600`). Existing files are updated,
-not replaced, and the password is never shown. For 2FA/SSO accounts, use the
-[Untis Mobile key](#without-your-password-the-untis-mobile-key) or add `--no-verify`.
+not replaced, and the password is never shown. For 2FA/SSO accounts, add
+`--no-verify` or try the [Untis Mobile key](#without-your-password-the-untis-mobile-key).
 
 ```bash
 untis init                                         # interactive: find your school while typing, username, password, login test
 untis init --search "School name"                  # start the live search with this name
 untis init --url URL --username NAME < password    # for scripts (password from stdin)
+untis init --mobile-key                            # with the Untis Mobile key instead of the password
 untis init --search "School name" --list           # matching schools as JSON (name, server, school, url), changes nothing
 ```
 

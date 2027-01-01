@@ -1,6 +1,6 @@
 {
   "args": [
-    "https://x.webuntis.com/"
+    "untis://["
   ],
   "kwargs": {}
 }

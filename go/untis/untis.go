@@ -326,7 +326,7 @@ func (r *Runner) Login(ctx context.Context, a Account) (string, error) {
 	case a.URL == "":
 		return "", &Error{Kind: KindBadRequest, Msg: "choose your school first", ExitCode: ExitConfig}
 	case a.Username == "" || secret == "":
-		return "", &Error{Kind: KindBadRequest, Msg: "username and password are required", ExitCode: ExitConfig}
+		return "", &Error{Kind: KindBadRequest, Msg: "username and " + what + " are required", ExitCode: ExitConfig}
 	case strings.ContainsAny(secret, "\r\n"):
 		return "", &Error{Kind: KindBadRequest, Msg: "the " + what + " must not contain line breaks", ExitCode: ExitConfig}
 	}

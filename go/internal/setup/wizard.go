@@ -348,8 +348,11 @@ func Run(argv []string, x IO) int {
 		x.Out("untis init: " + se.Msg)
 		return ExitUsage
 	case errors.As(err, &le):
-		x.Out("untis init: login failed: " + strings.TrimRight(le.Msg, ".") +
-			". Nothing was saved (for 2FA/SSO accounts add --no-verify).")
+		hint := " (for 2FA/SSO accounts add --no-verify)"
+		if useKey {
+			hint = ""
+		}
+		x.Out("untis init: login failed: " + strings.TrimRight(le.Msg, ".") + ". Nothing was saved" + hint + ".")
 		return ExitLogin
 	case errors.As(err, &we), errors.As(err, &te), errors.As(err, &he):
 		x.Out("untis init: couldn't reach WebUntis: " + err.Error() + ". Nothing was saved.")
@@ -460,7 +463,11 @@ func run(x IO, urlArg, search, username, dir string, force, noVerify, useKey, in
 		}
 	}
 	if user == "" || secret == "" {
-		return 0, &SetupError{"username and password are required"}
+		what := "password"
+		if useKey {
+			what = "Untis Mobile key"
+		}
+		return 0, &SetupError{"username and " + what + " are required"}
 	}
 	if !noVerify {
 		x.Out("Testing login…")

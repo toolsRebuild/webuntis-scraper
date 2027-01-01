@@ -4,7 +4,7 @@
     "→ server: x   school: a",
     "✓ key read (32 characters)",
     "Testing login…",
-    "untis init: login failed: WebUntis rejected the Untis Mobile key. Nothing was saved (for 2FA/SSO accounts add --no-verify)."
+    "untis init: login failed: WebUntis rejected the Untis Mobile key. Nothing was saved."
   ],
   "asked": [
     "(secret) Untis Mobile key or untis:// link (stays hidden, then Enter): ",

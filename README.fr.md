@@ -200,12 +200,14 @@ Le script est généré à partir de la version installée : après une mise à 
 est alors trouvée via la recherche publique d'écoles de WebUntis), ton identifiant et ton
 mot de passe, teste la connexion et écrit `config.json` et `.env` pour toi (mode `600`). Les
 fichiers existants sont mis à jour, pas remplacés, et le mot de passe n'est jamais affiché.
-Pour les comptes 2FA/SSO, ajoute `--no-verify`.
+Pour les comptes 2FA/SSO, ajoute `--no-verify` ou essaie la
+[clé Untis Mobile](#sans-mot-de-passe--la-clé-untis-mobile).
 
 ```bash
 untis init                                         # interactif : trouver l'école en tapant, identifiant, mot de passe, test de connexion
 untis init --search "School name"                  # lancer la recherche en direct avec ce nom
 untis init --url URL --username NAME < password    # pour les scripts (mot de passe via stdin)
+untis init --mobile-key                            # avec la clé Untis Mobile au lieu du mot de passe
 ```
 
 Dans un terminal, `untis init` trouve ton école pendant que tu tapes, comme fzf : après une courte pause, la recherche publique d'écoles WebUntis est lancée, les résultats s'affichent sous la saisie, ↑/↓ (ou Ctrl-P/Ctrl-N) en choisit un, Entrée le prend, Échap annule. Les noms très courts ("h", "htl") correspondent à trop d'écoles pour la recherche ; elle indique alors de continuer à taper jusqu'à ce que la liste soit assez courte ; ajouter la ville aide ("gymnasium graz"). Une URL WebUntis peut être collée dans le même champ. Sans terminal (entrée via un pipe, Windows), l'URL est demandée comme avant.
@@ -215,6 +217,18 @@ Les fichiers de configuration sont cherchés dans `~/.config/untis/` (ou
 de débogage vont alors dans `~/.local/share/untis/`, si bien que `untis` fonctionne
 depuis n'importe quel dossier. Sans `~/.config/untis/config.json`, c'est le dossier du
 projet qui est utilisé pour tout (pratique sous Windows ou pour le développement).
+
+### Sans mot de passe : la clé Untis Mobile
+
+`untis init --mobile-key` se connecte avec la clé qu'utilise l'application Untis Mobile : ton mot
+de passe n'est alors pas enregistré du tout. Tu la trouves dans WebUntis, dans ton profil, sous
+**Data access → Access via Untis Mobile → Display** (libellés de l'interface anglaise). Colle la
+clé, ou le lien `untis://…` complet du code QR.
+
+- La clé est enregistrée dans `.env` sous `UNTIS_MOBILE_KEY` (mode `600`), et un `UNTIS_PASSWORD` enregistré est supprimé.
+- **Protège-la comme un mot de passe :** quiconque possède la clé peut se connecter à ton compte.
+- Elle fonctionne uniquement en HTTP simple, pas avec `--transport browser`.
+- Le code de connexion dépend de l'heure : l'horloge de l'ordinateur doit donc être à l'heure.
 
 <details>
 <summary><strong>Configurer à la main</strong></summary>
@@ -502,7 +516,7 @@ que tes identifiants sont corrects, vérifie :
 
 `untis` enregistre des données personnelles et les garde donc lisibles uniquement par ton compte :
 
-- **Mot de passe :** `~/.config/untis/.env`. Rendu lisible uniquement par toi (`chmod 600`) automatiquement par `untis init`. `untis` avertit si d'autres utilisateurs peuvent le lire.
+- **Mot de passe ou clé Untis Mobile :** `~/.config/untis/.env`. Rendu lisible uniquement par toi (`chmod 600`) automatiquement par `untis init`. `untis` avertit si d'autres utilisateurs peuvent le lire.
 - **Session de connexion :** avec les cookies de `~/.local/share/untis/sessions/storage_state.json`, toute personne qui possède le fichier peut agir en ton nom jusqu'à l'expiration de la session. Le fichier est créé avec le mode `600` dans un dossier `700`.
 - **Sorties et fichiers de débogage :** `out/`, `cache/`, `state/` (ton nom, emploi du temps, absences) et `logs/` (captures de la page WebUntis) sont aussi privés, et les fichiers des anciennes versions sont corrigés à la prochaine exécution. Vérifie les captures avant de les partager.
 - **Sandbox du navigateur :** Chromium tourne avec sa sandbox activée. Seulement dans Docker ou des environnements similaires qui en ont besoin, mets `"browser_no_sandbox": true` dans `config.json` (activé automatiquement en tant que root).

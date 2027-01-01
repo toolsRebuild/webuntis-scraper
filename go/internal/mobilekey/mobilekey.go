@@ -18,7 +18,7 @@ import (
 )
 
 func decode(key string) ([]byte, error) {
-	key = strings.ReplaceAll(strings.Join(strings.Fields(key), ""), "-", "")
+	key = strings.ReplaceAll(strings.Join(pytext.Split(key), ""), "-", "")
 	key = strings.TrimRight(strings.ToUpper(key), "=")
 	secret, err := base32.StdEncoding.WithPadding(base32.NoPadding).DecodeString(key)
 	// Lengths that no padding can complete; Python's b32decode refuses them.
@@ -44,6 +44,16 @@ func OneTimeCode(key string, t time.Time) (string, error) {
 	return fmt.Sprintf("%06d", number%1_000_000), nil
 }
 
+// firstNonBlank is parse_qs(…).get(name)[0]: Python drops blank values.
+func firstNonBlank(values []string) string {
+	for _, v := range values {
+		if v != "" {
+			return v
+		}
+	}
+	return ""
+}
+
 // Parse returns the key and the username from the key itself or from the
 // QR code's untis:// link; the username is "" for a plain key.
 func Parse(text string) (key, username string, err error) {
@@ -53,7 +63,7 @@ func Parse(text string) (key, username string, err error) {
 		_, query, _ := strings.Cut(link, "?")
 		// A malformed pair is skipped, the others are still returned.
 		values, _ := url.ParseQuery(query)
-		key, username = values.Get("key"), values.Get("user")
+		key, username = firstNonBlank(values["key"]), firstNonBlank(values["user"])
 	}
 	if _, err := decode(key); err != nil {
 		return "", "", err

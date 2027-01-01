@@ -40,7 +40,8 @@ class FakeKeyUntis(FakeUntis):
             return self.answer
         now = time.time()
         if auth["otp"] not in {mobile_key.one_time_code(KEY, t) for t in (now, now - 30)}:
-            return httpx.Response(200, json={"error": {"code": -8504, "message": "bad credentials"}})
+            return httpx.Response(200, json={
+                "error": {"code": -8504, "message": "bad credentials"}})
         self.valid.add("key-session")
         return httpx.Response(200, json={"result": {}}, headers={
             "set-cookie": "JSESSIONID=key-session; Path=/WebUntis; HttpOnly"})
@@ -71,7 +72,8 @@ def test_unpadded_lowercase_and_grouped_keys():
         mobile_key.one_time_code("GEZDGNBVGY3TQOJQ", 59)
 
 
-@pytest.mark.parametrize("text", ["", "my-pässword1", "untis://setschool?user=max", "s3cret!"])
+@pytest.mark.parametrize("text", ["", "my-pässword1", "untis://setschool?user=max", "untis://[",
+                                  "s3cret!"])
 def test_invalid_keys_are_rejected_without_showing_them(text):
     with pytest.raises(ValueError, match="not a valid Untis Mobile key") as exc:
         mobile_key.parse(text)

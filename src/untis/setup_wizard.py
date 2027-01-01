@@ -248,21 +248,23 @@ def run(
             secret = stdin.readline().rstrip("\n")
         else:
             secret = ask_secret(prompt)
+        password, key = secret, ""
         if args.mobile_key:
             try:
                 secret, key_user = mobile_key.parse(secret)
             except ValueError as exc:
                 raise SetupError(str(exc)) from None
             out(f"✓ key read ({len(secret)} characters)")
+            password, key = "", secret
             username = username or key_user or ask("Username: ").strip()
         if not username or not secret:
-            raise SetupError("username and password are required")
+            raise SetupError("username and %s are required"
+                             % ("Untis Mobile key" if args.mobile_key else "password"))
 
         # --- test + save ----------------------------------------------------
         if not args.no_verify:
             out("Testing login…")
-            who = asyncio.run(verify(
-                server, school, username, *(("", secret) if args.mobile_key else (secret,))))
+            who = asyncio.run(verify(server, school, username, password, key))
             out(f"✓ logged in ({who})")
         ensure_private_dir(Path(args.dir))
         update_config(args.dir, server, school, username)
@@ -273,8 +275,8 @@ def run(
         out(f"untis init: {exc}")
         return EXIT_USAGE
     except LoginError as exc:
-        out(f"untis init: login failed: {str(exc).rstrip('.')}. Nothing was saved "
-            "(for 2FA/SSO accounts add --no-verify).")
+        hint = "" if args.mobile_key else " (for 2FA/SSO accounts add --no-verify)"
+        out(f"untis init: login failed: {str(exc).rstrip('.')}. Nothing was saved{hint}.")
         return EXIT_LOGIN
     except (WebUntisError, httpx.HTTPError) as exc:
         out(f"untis init: couldn't reach WebUntis: {exc}. Nothing was saved.")

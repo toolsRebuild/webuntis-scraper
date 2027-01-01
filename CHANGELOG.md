@@ -4,6 +4,15 @@ All notable changes to this project. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `untis init --mobile-key`: log in with the Untis Mobile key from your
+  WebUntis profile instead of the password (`UNTIS_MOBILE_KEY` in `.env`).
+  The password is then no longer stored. Python and Go; the Go library has
+  `Account.MobileKey`.
+
 ## [1.3.0] - 2026-11-28
 
 ### Added

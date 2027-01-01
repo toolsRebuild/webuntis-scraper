@@ -15,6 +15,7 @@ import (
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/client"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/config"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/logx"
+	"github.com/toolsRebuild/webuntis-scraper/go/internal/mobilekey"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/privacy"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/pyjson"
 	"github.com/toolsRebuild/webuntis-scraper/go/internal/pytext"
@@ -212,25 +213,34 @@ func UpdateConfig(dir, server string, school pyjson.Value, username string) (str
 	return path, privacy.WritePrivateText(path, pyjson.Dumps(data, pyjson.Pretty)+"\n")
 }
 
-// UpdateEnv sets UNTIS_PASSWORD in .env (mode 600), keeping other lines.
-func UpdateEnv(dir, password string) (string, error) {
+// The secrets `untis init` can save in .env.
+const (
+	passwordVar  = "UNTIS_PASSWORD"
+	mobileKeyVar = "UNTIS_MOBILE_KEY"
+)
+
+// UpdateEnv sets name (UNTIS_PASSWORD or UNTIS_MOBILE_KEY) in .env (mode
+// 600), keeping other lines. The other one of the two is removed: only one
+// is used, and with the key the password shouldn't stay on disk.
+func UpdateEnv(dir, secret, name string) (string, error) {
 	path := config.Join(dir, ".env")
 	var lines []string
 	if raw, err := os.ReadFile(path); err == nil {
 		for _, l := range pytext.Splitlines(string(raw)) {
-			if !strings.HasPrefix(pytext.Strip(l), "UNTIS_PASSWORD=") {
+			s := pytext.Strip(l)
+			if !strings.HasPrefix(s, passwordVar+"=") && !strings.HasPrefix(s, mobileKeyVar+"=") {
 				lines = append(lines, l)
 			}
 		}
 	}
-	quoted := `"` + strings.ReplaceAll(strings.ReplaceAll(password, `\`, `\\`), `"`, `\"`) + `"`
-	lines = append(lines, "UNTIS_PASSWORD="+quoted)
+	quoted := `"` + strings.ReplaceAll(strings.ReplaceAll(secret, `\`, `\\`), `"`, `\"`) + `"`
+	lines = append(lines, name+"="+quoted)
 	return path, privacy.WritePrivateText(path, strings.Join(lines, "\n")+"\n")
 }
 
 // VerifyLogin logs in once over plain HTTP with a throwaway session file
-// and returns "<name>, <role>".
-func VerifyLogin(server string, school pyjson.Value, username, password string, rt http.RoundTripper, log *logx.Logger) (string, error) {
+// and returns "<name>, <role>". With a mobileKey the password is unused.
+func VerifyLogin(server string, school pyjson.Value, username, password, mobileKey string, rt http.RoundTripper, log *logx.Logger) (string, error) {
 	tmp, err := os.MkdirTemp("", "untis-init-")
 	if err != nil {
 		return "", err
@@ -238,6 +248,7 @@ func VerifyLogin(server string, school pyjson.Value, username, password string, 
 	defer os.RemoveAll(tmp)
 	cfg := config.Defaults(config.NewPaths(func(string) string { return "" }))
 	cfg.Server, cfg.School, cfg.Username, cfg.Password = server, pyjson.Str(school), username, password
+	cfg.MobileKey = mobileKey
 	cfg.Transport, cfg.StorageStatePath = "http", config.Join(tmp, "state.json")
 	cfg.DerivedURLs()
 	c := client.New(cfg, client.Options{HTTP: rt, Log: log, MinInterval: 300 * time.Millisecond})
@@ -263,6 +274,9 @@ func Parser(xdgConfigDir string) *argparse.Parser {
 		Help: "Find the school by name instead of a URL."})
 	add(&argparse.Action{Flags: []string{"--username"}, Default: argparse.NoDefault,
 		Help: "Your WebUntis username (non-interactive). The password is then read from stdin."})
+	add(&argparse.Action{Flags: []string{"--mobile-key"}, Kind: argparse.StoreTrue, Default: argparse.NoDefault,
+		Help: "Log in with the Untis Mobile key instead of the password: the key or untis:// link " +
+			"of the QR code in your WebUntis profile (Data access)."})
 	add(&argparse.Action{Flags: []string{"--dir"}, Default: xdgConfigDir, TypeName: "Path",
 		Type: func(s string) (any, error) { return config.PyPath(s), nil },
 		Help: "Where to write config.json and .env (default: " + xdgConfigDir + ")."})
@@ -280,7 +294,7 @@ func Parser(xdgConfigDir string) *argparse.Parser {
 type IO struct {
 	// Ask prints a prompt and reads a line (input()); io.EOF at the end.
 	Ask func(prompt string) (string, error)
-	// AskSecret reads the password without echo (getpass).
+	// AskSecret reads the password or key without echo (getpass).
 	AskSecret func(prompt string) (string, error)
 	// ReadStdinLine reads the password from a non-terminal stdin.
 	ReadStdinLine func() string
@@ -289,7 +303,7 @@ type IO struct {
 	Stdout        io.Writer
 	Stderr        io.Writer
 	Search        SearchFunc
-	Verify        func(server string, school pyjson.Value, username, password string) (string, error)
+	Verify        func(server string, school pyjson.Value, username, password, mobileKey string) (string, error)
 	// Pick is the live school search; nil when not on a terminal.
 	Pick         func(search SearchFunc, query string) (string, pyjson.Value, error)
 	XDGConfigDir string
@@ -313,12 +327,13 @@ func Run(argv []string, x IO) int {
 	urlArg, search, username := strArg(ns, "url"), strArg(ns, "search"), strArg(ns, "username")
 	dir := strArg(ns, "dir")
 	force, noVerify := ns.Get("force") == true, ns.Get("no_verify") == true
+	useKey := ns.Get("mobile_key") == true
 	interactive := (urlArg == "" && search == "") || username == ""
 	var code int
 	if ns.Get("list") == true {
 		code, err = list(x, search)
 	} else {
-		code, err = run(x, urlArg, search, username, dir, force, noVerify, interactive)
+		code, err = run(x, urlArg, search, username, dir, force, noVerify, useKey, interactive)
 	}
 	if err == nil {
 		return code
@@ -347,7 +362,7 @@ func Run(argv []string, x IO) int {
 	return 1
 }
 
-func run(x IO, urlArg, search, username, dir string, force, noVerify, interactive bool) (int, error) {
+func run(x IO, urlArg, search, username, dir string, force, noVerify, useKey, interactive bool) (int, error) {
 	kind := ""
 	var value pyjson.Value
 	if x.Pick != nil && urlArg == "" && !(search != "" && username != "") {
@@ -409,26 +424,47 @@ func run(x IO, urlArg, search, username, dir string, force, noVerify, interactiv
 			return ExitOK, nil
 		}
 	}
-	user := username
-	if user == "" {
-		a, err := x.Ask("Username: ")
-		if err != nil {
-			return 0, err
+	user, prompt, envVar := username, "Password: ", passwordVar
+	askUser := func() error {
+		if user != "" {
+			return nil
 		}
+		a, err := x.Ask("Username: ")
 		user = pytext.Strip(a)
+		return err
 	}
-	var password string
-	if username != "" && !x.StdinIsTTY {
-		password = strings.TrimRight(x.ReadStdinLine(), "\n")
-	} else if password, err = x.AskSecret("Password: "); err != nil {
+	if useKey { // the link may contain the username, so ask for that later
+		prompt, envVar = "Untis Mobile key or untis:// link (stays hidden, then Enter): ", mobileKeyVar
+	} else if err := askUser(); err != nil {
 		return 0, err
 	}
-	if user == "" || password == "" {
+	var secret string
+	if username != "" && !x.StdinIsTTY {
+		secret = strings.TrimRight(x.ReadStdinLine(), "\n")
+	} else if secret, err = x.AskSecret(prompt); err != nil {
+		return 0, err
+	}
+	password, key := secret, ""
+	if useKey {
+		var keyUser string
+		if secret, keyUser, err = mobilekey.Parse(secret); err != nil {
+			return 0, &SetupError{err.Error()}
+		}
+		x.Out(fmt.Sprintf("✓ key read (%d characters)", len([]rune(secret))))
+		password, key = "", secret
+		if user == "" {
+			user = keyUser
+		}
+		if err := askUser(); err != nil {
+			return 0, err
+		}
+	}
+	if user == "" || secret == "" {
 		return 0, &SetupError{"username and password are required"}
 	}
 	if !noVerify {
 		x.Out("Testing login…")
-		who, err := x.Verify(server, school, user, password)
+		who, err := x.Verify(server, school, user, password, key)
 		if err != nil {
 			return 0, err
 		}
@@ -440,7 +476,7 @@ func run(x IO, urlArg, search, username, dir string, force, noVerify, interactiv
 	if _, err := UpdateConfig(dir, server, school, user); err != nil {
 		return 0, err
 	}
-	if _, err := UpdateEnv(dir, password); err != nil {
+	if _, err := UpdateEnv(dir, secret, envVar); err != nil {
 		return 0, err
 	}
 	x.Out("Saved to " + dir + "/ (config.json, .env with mode 600). Try: untis -s --today")

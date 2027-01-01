@@ -1,0 +1,12 @@
+{
+  "code": 130,
+  "out": [
+    "→ server: x   school: a",
+    "✓ key read (32 characters)",
+    "\nAborted, nothing was saved."
+  ],
+  "asked": [
+    "(secret) Untis Mobile key or untis:// link (stays hidden, then Enter): ",
+    "Username: "
+  ]
+}

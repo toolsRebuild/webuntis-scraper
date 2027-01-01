@@ -93,6 +93,26 @@ func TestLoginRejectedSavesNothing(t *testing.T) {
 	}
 }
 
+func TestLoginWithTheMobileKey(t *testing.T) {
+	const key = "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ"
+	r, root := sandbox(t, "school")
+	who, err := r.Login(context.Background(), Account{URL: loginURL, Username: "erika", Password: "unused", MobileKey: key})
+	if err != nil || !strings.Contains(who, "Erika Beispiel") {
+		t.Fatalf("login: %q, %v", who, err)
+	}
+	env, err := os.ReadFile(filepath.Join(root, "config", "untis", ".env"))
+	if err != nil || string(env) != `UNTIS_MOBILE_KEY="`+key+"\"\n" {
+		t.Fatalf(".env = %q, %v", env, err)
+	}
+	if _, err := r.Fetch(context.Background(), Options{}, day, day); err != nil {
+		t.Error(err)
+	}
+	_, err = r.Login(context.Background(), Account{URL: loginURL, Username: "erika", MobileKey: "AAAAAAAAAAAAAAAA"})
+	if KindOf(err) != KindLogin || strings.Contains(err.Error(), "AAAA") {
+		t.Errorf("wrong key: %v (%s)", err, KindOf(err))
+	}
+}
+
 func TestLoginIntoAFolder(t *testing.T) {
 	r, root := sandbox(t, "school")
 	dir := filepath.Join(root, "elsewhere")

@@ -8,6 +8,9 @@ stateless, so the Go tests can implement exactly the same rules
 * POST /WebUntis/j_spring_security_check   -> scenario "login_status" if set (body "blocked");
   correct username/password and a JSESSIONID cookie -> 302 /WebUntis/index.do and
   Set-Cookie JSESSIONID=auth-1; otherwise 302 /WebUntis/
+* POST /WebUntis/jsonrpc_intern.do         -> scenario "login_status" if set (body "blocked");
+  correct username and the one-time code of "mobile_key" at the sent clientTime
+  -> 200 and Set-Cookie JSESSIONID=auth-1; otherwise error -8504
 * any other WebUntis path without a JSESSIONID starting with "auth-" (or one
   listed in "expired") -> 302 to the login page
 * GET /WebUntis/api/token/new              -> the JWT built from "claims"
@@ -106,6 +109,18 @@ class FakeUntis:
                 return httpx.Response(302, headers={"location": "/WebUntis/index.do",
                                                     "set-cookie": AUTH_COOKIE})
             return httpx.Response(302, headers={"location": "/WebUntis/"})
+        if path == "/WebUntis/jsonrpc_intern.do":
+            from untis.mobile_key import one_time_code
+            if self.s.get("login_status"):
+                return httpx.Response(self.s["login_status"], text="blocked")
+            auth = json.loads(request.content)["params"][0]["auth"]
+            if (auth["user"] != self.s.get("username")
+                    or auth["otp"] != one_time_code(self.s["mobile_key"],
+                                                    auth["clientTime"] / 1000)):
+                return self._json(200, {"error": {"code": -8504, "message": "bad credentials"}})
+            response = self._json(200, {"result": {}})
+            response.headers["set-cookie"] = AUTH_COOKIE
+            return response
         if not sid or not sid.startswith("auth-") or sid in (self.s.get("expired") or []):
             return httpx.Response(302, headers={
                 "location": f"https://{url.host}/WebUntis/index.do"})

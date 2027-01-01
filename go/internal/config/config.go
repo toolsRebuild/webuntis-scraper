@@ -133,6 +133,8 @@ type ScraperConfig struct {
 	BaseURL, LoginURL string
 	Username          string
 	Password          string
+	// MobileKey is the Untis Mobile key, used instead of the password.
+	MobileKey string
 
 	DaysBack, DaysForward int
 	// Set by the CLI date shortcuts; HasStart/HasEnd say whether they are set.
@@ -316,7 +318,8 @@ func LoadJSON(path string, log logx.Named) (*pyjson.Object, error) {
 }
 
 var envAliases = map[string]string{"UNTIS_SERVER": "server", "UNTIS_SCHOOL": "school",
-	"UNTIS_USERNAME": "username", "UNTIS_PASSWORD": "password"}
+	"UNTIS_USERNAME": "username", "UNTIS_PASSWORD": "password",
+	"UNTIS_MOBILE_KEY": "mobile_key"}
 
 var boolFields = []string{"headless", "pretty_json", "include_raw", "scrape_timetable",
 	"scrape_exams", "scrape_homework", "scrape_absences", "scrape_messages",
@@ -386,6 +389,8 @@ func (c *ScraperConfig) strField(name string) *string {
 		return &c.Username
 	case "password":
 		return &c.Password
+	case "mobile_key":
+		return &c.MobileKey
 	case "transport":
 		return &c.Transport
 	case "language":
@@ -528,25 +533,29 @@ func Load(configPath, envPath string, env Env) (*ScraperConfig, error) {
 		return nil, &ConfigError{fmt.Sprintf("server and school must be set in %s or %s "+
 			"(see config.example.json)", configPath, envPath)}
 	}
-	if cfg.Username != "" && cfg.Password == "" {
+	if cfg.Username != "" && cfg.Password == "" && cfg.MobileKey == "" {
 		log.Warnf("Username is set (%s) but password is empty — check UNTIS_PASSWORD in .env",
 			pyjson.StrRepr(cfg.Username))
-	} else if cfg.Password != "" && cfg.Username == "" {
+	} else if cfg.Username == "" && cfg.MobileKey != "" {
+		log.Warnf("Mobile key is set but username is empty")
+	} else if cfg.Username == "" && cfg.Password != "" {
 		log.Warnf("Password is set but username is empty")
 	}
 	if err := secureDataDirs(cfg, envPath, env.Paths, log); err != nil {
 		return nil, err
 	}
-	pw := "<MISSING>"
-	if cfg.Password != "" {
-		pw = "<set>"
+	login := "<MISSING>"
+	if cfg.MobileKey != "" {
+		login = "mobile key"
+	} else if cfg.Password != "" {
+		login = "password"
 	}
 	user := cfg.Username
 	if user == "" {
 		user = "<empty>"
 	}
-	log.Infof("Config loaded: server=%s school=%s user=%s password=%s days_back=%d days_forward=%d",
-		cfg.Server, cfg.School, user, pw, cfg.DaysBack, cfg.DaysForward)
+	log.Infof("Config loaded: server=%s school=%s user=%s login=%s days_back=%d days_forward=%d",
+		cfg.Server, cfg.School, user, login, cfg.DaysBack, cfg.DaysForward)
 	return cfg, nil
 }
 

@@ -21,11 +21,13 @@ from urllib.parse import urlsplit
 import httpx
 
 from .config import ScraperConfig
+from .mobile_key import one_time_code
 from .privacy import write_private_text
 
 log = logging.getLogger(__name__)
 
 LOGIN_PATH = "/WebUntis/j_spring_security_check"
+KEY_LOGIN_PATH = "/WebUntis/jsonrpc_intern.do"
 
 LoginOutcome = Literal["ok", "rejected", "unexpected"]
 
@@ -95,6 +97,29 @@ class HttpTransport:
         if r.is_redirect and location.rstrip("/") == "/WebUntis":
             return "rejected", location
         return "unexpected", f"HTTP {r.status_code} {location or r.text[:120]!r}"
+
+    async def key_login(self, username: str, key: str) -> tuple[LoginOutcome, str]:
+        """Log in with a one-time code from the Untis Mobile key, like the
+        app does. The session cookie works for the web API as well."""
+        now = time.time()
+        code = one_time_code(key, now)
+        base = self.cfg.base_url
+        self._client.cookies.clear()
+        await self._client.get(f"{base}/WebUntis/", params={"school": self.cfg.school})
+        r = _response_dict(await self._client.post(
+            f"{base}{KEY_LOGIN_PATH}",
+            params={"m": "getUserData2017", "school": self.cfg.school, "v": "i2.2"},
+            json={"id": "untis", "jsonrpc": "2.0", "method": "getUserData2017",
+                  "params": [{"auth": {"clientTime": int(now * 1000), "user": username,
+                                       "otp": code}}]},
+        ))
+        data = r["data"] if isinstance(r["data"], dict) else {}
+        if data.get("error"):
+            error = data["error"] if isinstance(data["error"], dict) else {}
+            return "rejected", f"{error.get('message') or 'unknown error'} ({error.get('code')})"
+        if r["ok"] and "result" in data:
+            return "ok", "the key was accepted, but there is no web session"
+        return "unexpected", f"HTTP {r['status']}"
 
     # --- cookies -------------------------------------------------------
     def _load_cookies(self) -> None:

@@ -1,0 +1,19 @@
+{
+  "args": [
+    [
+      "--url",
+      "x.webuntis.com/?school=a",
+      "--mobile-key",
+      "--dir",
+      "/dev/null/x"
+    ],
+    [],
+    "",
+    {},
+    {
+      "raise": "login",
+      "message": "WebUntis rejected the Untis Mobile key."
+    }
+  ],
+  "kwargs": {}
+}

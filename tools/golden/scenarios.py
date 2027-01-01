@@ -12,6 +12,7 @@ PERSON = 4242
 CLASS = "4AHIF"
 USER = "erika"
 PASSWORD = "s3cret"
+MOBILE_KEY = "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ"     # RFC 6238 test secret
 
 UNITS = [(750, 840), (845, 935), (940, 1030), (1045, 1135), (1140, 1230),
          (1235, 1325), (1330, 1420), (1420, 1510), (1510, 1600)]
@@ -316,6 +317,7 @@ def _base() -> dict:
     s = {
         "username": USER,
         "password": PASSWORD,
+        "mobile_key": MOBILE_KEY,
         "claims": {"person_id": PERSON, "roles": "STUDENT", "username": USER,
                    "tenant_id": "123"},
         "routes": {

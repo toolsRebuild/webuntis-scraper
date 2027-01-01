@@ -1,0 +1,1 @@
+untis: login failed: UNTIS_MOBILE_KEY is not a valid Untis Mobile key (expected letters A-Z and digits 2-7) (username: $ROOT/config/untis/config.json, password: $ROOT/config/untis/.env)

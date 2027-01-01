@@ -1,0 +1,12 @@
+{
+  "code": 2,
+  "out": [
+    "→ server: x   school: a",
+    "✓ key read (32 characters)",
+    "untis init: username and password are required"
+  ],
+  "asked": [
+    "(secret) Untis Mobile key or untis:// link (stays hidden, then Enter): ",
+    "Username: "
+  ]
+}

@@ -797,8 +797,8 @@ func (r *runner) runInit(argv []string) int {
 		Stdout:        r.out,
 		Stderr:        r.env.Stderr,
 		Search:        func(term string) ([]*pyjson.Object, error) { return setup.SearchSchools(term, r.env.HTTP) },
-		Verify: func(server string, school pyjson.Value, username, password string) (string, error) {
-			return setup.VerifyLogin(server, school, username, password, r.env.HTTP, r.log)
+		Verify: func(server string, school pyjson.Value, username, password, mobileKey string) (string, error) {
+			return setup.VerifyLogin(server, school, username, password, mobileKey, r.env.HTTP, r.log)
 		},
 		Pick:         pick,
 		XDGConfigDir: r.paths.XDGConfigDir,

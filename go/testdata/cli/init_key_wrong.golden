@@ -1,0 +1,4 @@
+→ server: x   school: demo_school
+✓ key read (16 characters)
+Testing login…
+untis init: login failed: WebUntis rejected the Untis Mobile key: bad credentials (-8504). Check the username, this computer's clock, and whether the key was reset in your profile. Nothing was saved (for 2FA/SSO accounts add --no-verify).

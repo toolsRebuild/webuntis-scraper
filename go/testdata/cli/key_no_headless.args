@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "-s",
+    "--today",
+    "--no-headless"
+  ],
+  "files": {
+    "config/untis/config.json": {
+      "server": "x",
+      "school": "demo_school",
+      "username": "erika"
+    },
+    "config/untis/.env": {
+      "content": "UNTIS_MOBILE_KEY=\"GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ\"\n",
+      "mode": "0600"
+    }
+  }
+}

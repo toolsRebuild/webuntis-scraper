@@ -6,6 +6,7 @@ _untis() {
             '--url[Any WebUntis page of your school (non-interactive)]:value: ' \
             '--search[Find the school by name instead of a URL]:value: ' \
             '--username[Your WebUntis username (non-interactive)]:value: ' \
+            '--mobile-key[Log in with the Untis Mobile key instead of the password - the key or…]' \
             '--dir[Where to write config.json and .env]:value:_files -/' \
             '--force[Overwrite server/school/username of an existing config without asking]' \
             '--no-verify[Save without testing the login (e.g. for 2FA/SSO accounts)]' \

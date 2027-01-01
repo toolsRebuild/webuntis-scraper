@@ -1,6 +1,7 @@
 {
  "username": "erika",
  "password": "s3cret",
+ "mobile_key": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
  "claims": {
   "person_id": 4242,
   "roles": "STUDENT",

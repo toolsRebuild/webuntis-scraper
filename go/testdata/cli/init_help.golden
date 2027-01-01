@@ -1,5 +1,5 @@
-usage: untis init [-h] [--url URL] [--search NAME] [--username USERNAME] [--dir DIR] [--force]
-                  [--no-verify] [--list]
+usage: untis init [-h] [--url URL] [--search NAME] [--username USERNAME] [--mobile-key]
+                  [--dir DIR] [--force] [--no-verify] [--list]
 
 Set up ~/.config/untis/config.json and .env from any WebUntis URL of your school. The login is
 tested before anything is saved.
@@ -10,6 +10,8 @@ options:
   --search NAME        Find the school by name instead of a URL.
   --username USERNAME  Your WebUntis username (non-interactive). The password is then read from
                        stdin.
+  --mobile-key         Log in with the Untis Mobile key instead of the password: the key or
+                       untis:// link of the QR code in your WebUntis profile (Data access).
   --dir DIR            Where to write config.json and .env (default: /home/user/.config/untis).
   --force              Overwrite server/school/username of an existing config without asking.
   --no-verify          Save without testing the login (e.g. for 2FA/SSO accounts).

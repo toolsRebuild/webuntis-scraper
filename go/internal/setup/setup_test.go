@@ -100,7 +100,7 @@ func TestGolden(t *testing.T) {
 			},
 			Out:    func(l string) { outs = append(outs, l) },
 			Search: search(pyjson.AsObject(c.Arg(3)), nil),
-			Verify: func(string, pyjson.Value, string, string) (string, error) {
+			Verify: func(string, pyjson.Value, string, string, string) (string, error) {
 				switch verify.GetStr("raise") {
 				case "login":
 					return "", &client.LoginError{Msg: verify.GetStr("message")}

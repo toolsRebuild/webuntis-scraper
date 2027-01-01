@@ -10,6 +10,8 @@ from __future__ import annotations
 import copy
 import importlib
 
+from .scenarios import MOBILE_KEY
+
 D = lambda s: {"$date": s}                      # noqa: E731
 DT = lambda s: {"$datetime": s}                 # noqa: E731
 
@@ -257,7 +259,7 @@ def _wizard_run(argv, asks, stdin, search_answers, verify):
             raise EOFError
         return asks.pop(0)
 
-    async def fake_verify(server, school, username, password):
+    async def fake_verify(server, school, username, password, mobile_key=""):
         if verify.get("raise") == "login":
             raise LoginError(verify["message"])
         if verify.get("raise") == "webuntis":
@@ -847,8 +849,32 @@ def cases():
         ("bad_school_target", ["--search", "s", "--username", "u"], [], "",
          {"s": [{"server": "nope", "loginName": "z"}]}, {}),
     ]
+    link = f"untis://setschool?url=x.webuntis.com&school=a&user=max&key={MOBILE_KEY}"
+    key_argv = ["--url", "x.webuntis.com/?school=a", "--mobile-key", "--dir", "/dev/null/x"]
+    bad = {"raise": "login", "message": "WebUntis rejected the Untis Mobile key."}
+    w += [
+        ("key_link", key_argv, [link], "", {}, bad),
+        ("key_asks_username", key_argv, [MOBILE_KEY, " max "], "", {}, bad),
+        ("key_username_eof", key_argv, [MOBILE_KEY], "", {}, bad),
+        ("key_username_empty", key_argv, [MOBILE_KEY, " "], "", {}, bad),
+        ("key_invalid", key_argv, ["pässword"], "", {}, bad),
+        ("key_eof", key_argv, [], "", {}, bad),
+    ]
     for name, argv, asks, stdin, ans, ver in w:
         c.append(("setup_wizard", "run", name, [argv, asks, stdin, ans, ver], {}))
+
+    # --- mobile_key ---------------------------------------------------------
+    for t in (0, 59, 1111111109, 1234567890, 20000000000):
+        add("mobile_key", "one_time_code", f"t{t}", MOBILE_KEY, t)
+    for i, k in enumerate(["GEZDGNBVGY3TQOJQ", "gezd gnbv-gy3t qojq", "GEZA====", "GEZDG", "GE",
+                           "", "A", "ABC", "ABCDEF", "A=BC", "01890189", "ä", "===="]):
+        add("mobile_key", "one_time_code", f"k{i}", k, 59)
+    for i, text in enumerate([f" {MOBILE_KEY}\n", link, link.replace("untis", "UNTIS", 1),
+                              link + "#x", link.replace("max", "a%20b+c"),
+                              link.replace("user=max", "user="), "untis://setschool",
+                              "untis://setschool?user=max", "untis://setschool?key=n0pe",
+                              "https://x.webuntis.com/", "", "s3cret!"]):
+        add("mobile_key", "parse", f"p{i}", text)
 
     # --- school_picker ------------------------------------------------------
     for i, t in enumerate(["https://demo.webuntis.com/today", "demo.webuntis.com/WebUntis",
